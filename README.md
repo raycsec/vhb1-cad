@@ -10,7 +10,11 @@
 
 
 
-## G7 底装电池座
+## G7R 底装电池座
+
+[矩形针罩](https://raycsec.github.io/vhb1-cad/g7/#nose) · [A01、A03、C02 配套修订](docs/g7/G7_RECT.zip)
+
+C02 为 6.60 × 15.00 mm 的圆角矩形，四角 R1.30，A03 窗口单边外扩 0.18 mm。将 A01 过插止挡从 1.60 调至 0.80 mm，配套调整两处弹簧座开口。最小名义轴向净空 0.205 mm，越肩后余 0.30 mm。真实装配误差与锁钩响应速度待测。文件名沿用 G7。[轮廓校核对照表](docs/g7/C02check.md)。
 
 [交互机构与动作演示](https://raycsec.github.io/vhb1-cad/g7/) · [齐平针座](https://raycsec.github.io/vhb1-cad/g7/#nose) · [底装](https://raycsec.github.io/vhb1-cad/g7/#service) · [双面软板](https://raycsec.github.io/vhb1-cad/g7/#kelvin) · [离线包与源码](G7/G7-kit.zip)
 

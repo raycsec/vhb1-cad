@@ -1,0 +1,66 @@
+[
+  {
+    "name": "B01_s=0.82_g=0.5",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "E01_shoulder_gate"
+  },
+  {
+    "name": "B01_s=0.819_g=0.5",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.001125,
+    "obstacle": "E01_shoulder_gate"
+  },
+  {
+    "name": "B01_s=0.82_g=0.201",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "E01_shoulder_gate"
+  },
+  {
+    "name": "B01_s=0.819_g=0.201",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 3.75e-06,
+    "obstacle": "E01_shoulder_gate"
+  },
+  {
+    "name": "B01_s=0.819_g=0.2",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "E01_shoulder_gate"
+  },
+  {
+    "name": "B01_s=0.819_g=0.199",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.001,
+    "common_mm3": 0,
+    "obstacle": "E01_shoulder_gate"
+  },
+  {
+    "name": "B01_s=0.8_g=0",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.2,
+    "common_mm3": 0,
+    "obstacle": "E01_shoulder_gate"
+  },
+  {
+    "name": "B01_s=0.0_g=0",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.2,
+    "common_mm3": 0,
+    "obstacle": "E01_shoulder_gate"
+  }
+]

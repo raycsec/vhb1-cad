@@ -1,0 +1,266 @@
+[
+  {
+    "name": "old_relief_lock",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.21,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_relief",
+    "e": 1.6,
+    "t": 0.58,
+    "minimum_mm": 0.38,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_relief_sweep",
+    "e": 1.6,
+    "t": 0.58,
+    "minimum_mm": 0.38,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_rect_lock",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.21,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_rect",
+    "e": 0.905,
+    "t": 0.58,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_rect",
+    "e": 0.906,
+    "t": 0.58,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.000858811,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_rect",
+    "e": 1.6,
+    "t": 0.58,
+    "minimum_mm": 0.0,
+    "common_mm3": 1.804862478,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_rect_sweep",
+    "e": 1.6,
+    "t": 0.58,
+    "minimum_mm": 0.0,
+    "common_mm3": 1.813806107,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "old_rect_withdraw",
+    "e": 1.6,
+    "t": 1.44,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect_lock",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.21,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect",
+    "e": 0.5,
+    "t": 0.58,
+    "minimum_mm": 0.4,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect",
+    "e": 0.57,
+    "t": 0.58,
+    "minimum_mm": 0.4,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect",
+    "e": 0.8,
+    "t": 0.58,
+    "minimum_mm": 0.205,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect",
+    "e": 1.005,
+    "t": 0.58,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect",
+    "e": 1.006,
+    "t": 0.58,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.000858626,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect",
+    "e": 1.6,
+    "t": 0.58,
+    "minimum_mm": 0.0,
+    "common_mm3": 1.473513308,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "new_rect_sweep",
+    "e": 0.8,
+    "t": 0.58,
+    "minimum_mm": 0.205,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "front_stroke",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.21,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "at_early_close",
+    "e": 0.2,
+    "t": 0,
+    "minimum_mm": 0.21,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "A03",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.18,
+    "common_mm3": 0,
+    "obstacle": "A03_flat_contact_mask"
+  },
+  {
+    "name": "pin_clearance",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.035,
+    "common_mm3": 0,
+    "obstacle": "B_J01_P_F_land"
+  },
+  {
+    "name": "A01_stop",
+    "e": 0.799,
+    "t": 0,
+    "minimum_mm": 0.001,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "A01_stop",
+    "e": 0.8,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "A01_stop",
+    "e": 0.801,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.62447987,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "spring_vs_case",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "A01_open_back_PA12_frame"
+  },
+  {
+    "name": "spring_vs_cell",
+    "e": 0.8,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "spring_vs_case",
+    "e": 0,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "A01_open_back_PA12_frame"
+  },
+  {
+    "name": "spring_vs_cell",
+    "e": 0.8,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "D01_q_0.0",
+    "e": 0.499,
+    "t": 0.0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.001254541,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "D01_q_0.722",
+    "e": 0.499,
+    "t": 0.722,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "D01_q_0",
+    "e": 0.5,
+    "t": 0,
+    "minimum_mm": 0.0,
+    "common_mm3": 0.0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "D01_q_0",
+    "e": 0.57,
+    "t": 0,
+    "minimum_mm": 0.07,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  },
+  {
+    "name": "D01_q_0",
+    "e": 0.8,
+    "t": 0,
+    "minimum_mm": 0.3,
+    "common_mm3": 0,
+    "obstacle": "01__Front_moulding__|__keyed_track"
+  }
+]

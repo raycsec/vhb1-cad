@@ -3,17 +3,17 @@
     {
       "name": "retracted_insert",
       "interference": [],
-      "clearance": 0.3799999999999999
+      "clearance": 0.2049999999999983
     },
     {
       "name": "locked",
       "interference": [],
-      "clearance": 0.20999999999999908
+      "clearance": 0.21000000000000085
     },
     {
       "name": "ret_to_lock",
       "interference": [],
-      "clearance": 0.20999999999999908
+      "clearance": 0.21000000000000085
     },
     {
       "name": "tip_1_fullstroke",
@@ -48,12 +48,12 @@
     {
       "name": "true_lock",
       "interference": [],
-      "clearance": 0.20999999999999908
+      "clearance": 0.21000000000000085
     },
     {
       "name": "true_over",
       "interference": [],
-      "clearance": 0.3799999999999999
+      "clearance": 0.2049999999999983
     }
   ],
   "pins": [
