@@ -11,15 +11,15 @@
     ],
     [
       "Back_Albedo",
-      "fcf20ab6f300e4f0f2e388dea0aac77dc503eb4eddab099538d4af33299a28f0"
+      "0a075fdba02af92fbbd6206110e61370916d3c24f519227db7440fba1315949c"
     ],
     [
       "Back_Normal",
-      "3b5c9cc59b60ab92ff04e7c9de2b1f15109520134495ba8ffbbb0a3c8c443889"
+      "5dca03297dfa2832f7a7819dc1469fb4c635ccf515c569b6701ad55cbd49e3fc"
     ],
     [
       "Back_ORM",
-      "b6063e655aa90bd5024f44171f71a765a5cbe6176c689277478847e4ef16311b"
+      "c27d432ef64778a3ebfe632d02254f6478c4581e43649abf1ffded21ac213064"
     ],
     [
       "DJ27_PCB",
@@ -27,7 +27,7 @@
     ],
     [
       "DJ27_FPC",
-      "59a31310b31f8ff274556245d8c4ef04a158543f7243738fdbbf6c4f106c6d2d"
+      "1bada99170d0e1920b6bea8a0dc3e8374962629bf42157b2716bf96ef8b69a35"
     ],
     [
       "GA",
@@ -41,5 +41,20 @@
   "embeddedGLBMatches": true,
   "pcb_fpc_vector_glyphs": true,
   "source_photographs_in_materials": 0,
-  "signal_traces_in_artwork": 0
+  "signal_traces_in_artwork": 0,
+  "plate07_sha256": "f69bc56492b123ad10fcf8816249875b7e5a98749863f8dea727ce97c65ad001",
+  "symbols": 11,
+  "plate07_NCC": {
+    "Li-ion": 0.866,
+    "R39121": 0.8836,
+    "BatteryReturn": 0.8907,
+    "PSE": 0.9013,
+    "PCT": 0.911,
+    "KC": 0.9427,
+    "CE": 0.9534,
+    "BIS": 0.9263,
+    "WEEE": 0.9381
+  },
+  "UR_NCC_approx": 0.953,
+  "offline_matches_online_model": true
 }

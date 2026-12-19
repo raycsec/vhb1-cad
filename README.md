@@ -1,8 +1,14 @@
-# Hasselblad VHB1 • A3
+# Hasselblad VHB1 • A3.1
 
 哈苏 X 系列 3400 mAh 电池的独立机械复原。模型覆盖四件外壳、两节圆柱电芯、连续支架、软板与补强、主板、插座和镍片。设计依据包括多视角商品照、维修样件和公开规格。没有原厂机械图或 CT 数据。
 
-![模型分解视图](Renders/exploded.png)
+[**在线查看三维装配与爆炸图**](https://raycsec.github.io/vhb1-cad/)　·　[下载离线网页](https://raw.githubusercontent.com/raycsec/vhb1-cad/main/A3_view.html)　·　[图 07 铭牌](https://raycsec.github.io/vhb1-cad/#label)　·　[FPC 丝印](https://raycsec.github.io/vhb1-cad/#fpc)
+
+![三维装配浏览器](Renders/viewer.png)
+
+点选或搜索 95 个零件，可单独查看、隐藏、聚焦和读取装配包围盒。拖动滑块控制爆炸距离，也可播放合拢动画。平铺视图会逐件放大，不能据此比较相对大小。可在本机打开 STEP、GLB、STL 或 OBJ。详见 [浏览器操作及构建](Web)。
+
+
 
 ## 打开模型
 
@@ -12,7 +18,7 @@
 | [A3.step](A3.step) | 直接编辑、装配与测量 |
 | [A3_marked.step](A3_marked.step) | 后壳带主要字样浅刻，深度为表现值 |
 | [A3_PBR.glb](A3_PBR.glb) | 自绘丝印、多语言铭牌、材料和细纹 |
-| [A3_view.html](A3_view.html) | 下载后在支持 WebGL 2 的浏览器离线打开，20 个视角，可单独查看零件组 |
+| [A3_view.html](A3_view.html) | 下载后在支持 WebGL 2 的浏览器离线打开，27 个预设，支持分组和逐件操作 |
 | [Shell](Shell) | 前壳、后壳、顶部铝片、密封圈、拆盖及合盖状态 |
 | [Parts](Parts) | 独立支架、FPC 与补强、主 PCB、镍片 |
 | [尺寸依据](Report/parameters.csv) · [零件明细](parts.csv) | 外形、内腔、支架、板件、折弯和压头参数 |
@@ -31,6 +37,12 @@ CAD 单位为毫米，glTF 使用米。原点在顶部贴片外表面中心，+Z
 
 ## 丝印与外观
 
+[11 组矢量图形与来源](Source/Marks/SOURCES.md)　·　[九组图形的图 07 对位记录](Report/mark_alignment.csv)
+
+采用公开矢量校准 KC、CE、BIS、圆形 PSE、四向回收标、划叉垃圾桶、UR 和 UKCA。BSMI 依据官方图例重建。锂电回收箭头和 PCT 按样件版本重绘。被遮挡区域没有作为精度依据。UR 位于软板第二行，UKCA 只在产品图批次出现。铭牌及丝印的修订进入 SVG、GLB 和浏览器，STEP 和 FreeCAD 的机械形状保持不变。
+
+![图 07 铭牌](Renders/label07.png)
+
 ![FPC 矢量字形](Renders/flex_label.png)
 
 板面由矢量路径、圆形与圆角矩形生成，仅包含阻焊底色、焊盘、孔位和丝印。无需原始照片即可生成材质。主板和 FPC 的字符使用独立的笔画和间距参数，无铜层走线。字形依据局部字框重绘。原厂字库、个别反光字符及批次码无法由影像完全确认。
@@ -45,7 +57,7 @@ CAD 单位为毫米，glTF 使用米。原点在顶部贴片外表面中心，+Z
 2. Python 3.13 与 build123d 0.13.0 下执行 `python assembly.py` 生成 STEP、零件表、焊印表和原生建模所需的中间文件。刻字使用 Arial，缺少该字体时可能发生字体替换。
 3. 使用 FreeCAD 1.1.4 的 FreeCADCmd 依次运行 `native.py`、`gui.py`、`testfeatures.py`。第二步需要可用的 FreeCAD GUI 库。原生文档有 39 个草图与 77 个圆角特征，部分截面圆弧需改草图半径。修改参数后重新检查相邻实体与相切关系。
 4. 执行 `python check.py A3.step A3_marked.step` 和 `python sections.py`。另可用 `python seam.py` 导出贴合面，需 ezdxf、NumPy。
-5. [lettering.py](Source/lettering.py) 定义板面笔画，[artboards.py](Source/artboards.py) 生成两块板的图层。执行 `python surface.py` 生成 GLB，需 numpy、opencv-python、Pillow、resvg-py。再用 `npm ci` 和 `python packview.py` 创建独立查看器。Three.js 许可见 [Third-party notice](Source/ThreeJS-LICENSE.txt)。
+5. [lettering.py](Source/lettering.py) 定义板面笔画，[artboards.py](Source/artboards.py) 生成两块板的图层。执行 `python marks.py` 写回两版铭牌，然后执行 `python surface.py` 生成 GLB，需 numpy、opencv-python、Pillow、resvg-py。使用 `npm ci` 和 `python packview.py` 可生成旧版分组视图 A3_classic.html。新版逐件查看器的生成流程见 [Web](Web)。Three.js 许可见 [Third-party notice](Source/ThreeJS-LICENSE.txt)。
 
 随附 [检测记录](Checks) 包括 STEP 重读、实体有效性和体积干涉、FreeCAD 参数回算、GLB 材质校验。[37 组界面间距](Report/fit_check.csv) 为导入几何的最短距离。[压印坐标表](Report/welds.csv) 标注各组依据。零间距只表示接触，不能证明导电、粘接或承载性能。
 
