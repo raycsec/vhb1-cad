@@ -1,0 +1,2 @@
+(footprint "RFQ-S035" (version 20240108) (generator "vhb1_dock") (layer "F.Cu")
+         (attr smd) (pad "1" smd circle (at 0 0) (size 0.8 0.8) (layers "F.Cu" "F.Mask" "F.Paste") ))

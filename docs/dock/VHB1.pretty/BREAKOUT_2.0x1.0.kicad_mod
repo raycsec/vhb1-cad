@@ -1,0 +1,2 @@
+(footprint "BREAKOUT_2.0x1.0" (version 20240108) (generator "vhb1_dock") (layer "F.Cu")
+         (attr smd) (pad "1" smd roundrect (at 0 0) (size 2.0 1.0) (layers "F.Cu" "F.Mask" ) (roundrect_rratio .12)))

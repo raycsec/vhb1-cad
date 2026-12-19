@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" font-family="Microsoft YaHei,system-ui,sans-serif">
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#294858"/></marker>
+<g id="base"><path d="M-47 0H47V-264H54.5V-320H-54.5V-264H-47Z" fill="#d9e1e5" stroke="#49616a" stroke-width="1.6"/>
+<rect x="-55" y="-326" width="110" height="6" fill="#b77726"/></g>
+<g id="F"><use href="#base"/><path d="M-24.5 0V26.3a24.5 24.5 0 0 0 49 0V0Z" fill="#eaa845" stroke="#ad691b"/></g>
+<g id="S"><use href="#base"/><path d="M-17.5 0V33.3a17.5 17.5 0 0 0 35 0V0Z" fill="#1ba3af" stroke="#036e78"/></g></defs>
+<rect width="1200" height="820" fill="#f6f8f9"/><path d="M0 0H1200V92H0Z" fill="#153644"/><g fill="white"><text x="39" y="42" font-size="25" font-weight="700">VHB1　S8　中置采样针询样图</text><text x="40" y="71" font-size="15">J02 / J05　·　单颗直立贴片　·　尺寸单位 mm　·　工作状态示意</text><text x="1157" y="54" text-anchor="end" font-size="18">RFQ　/　待供应商确认</text></g>
+<rect x="28" y="113" width="598" height="673" rx="12" fill="#fff"/>
+<g font-size="16" fill="#163d4b"><text x="54" y="147" font-size="19" font-weight="bold">一个电源极的三针剖面</text>
+<g transform="translate(321 582)"><rect x="-222" y="-386" width="444" height="60" rx="3" fill="#116b60"/><text x="0" y="-350" fill="white" text-anchor="middle">0.60 mm 针板</text>
+<use href="#F" x="-132"/><use href="#S"/><use href="#F" x="132"/>
+<rect x="-222" y="50.8" width="444" height="40" rx="3" fill="#e4b25c"/><text y="77" text-anchor="middle">同一块长圆铜触点　4.44 × 2.04</text>
+<g stroke="#819ba5" stroke-dasharray="7,4"><path d="M-132-320V28M0-320V28M132-320V28"/></g>
+<g stroke="#294858" marker-start="url(#arr)" marker-end="url(#arr)"><path d="M-131-212H-1"/><path d="M1-212H131"/><path d="M-246-319V50"/><path d="M-54-67H54"/></g>
+<path d="M-253-320H-185M-253 50.8H-222" fill="none" stroke="#294858"/>
+<g text-anchor="middle" font-size="16"><text x="-66" y="-223">1.32</text><text x="66" y="-223">1.32</text><text y="-80">Ø1.09 上限</text>
+<text transform="translate(-255 -134) rotate(-90)">工作高 3.708</text>
+<text x="-132" y="-142" font-size="20" font-weight="bold">F1</text><text y="-142" fill="#007482" font-size="20" font-weight="bold">S</text><text x="132" y="-142" font-size="20" font-weight="bold">F2</text>
+<text x="-132" y="-21">Ø0.49</text><text y="-21" fill="#007482" font-weight="bold">Ø0.35</text><text x="132" y="-21">Ø0.49</text>
+<text y="140">金色为载流针　　青色为采样针</text><text y="166" font-size="14">底座、限位结构及铜块厚度仅示意，标注尺寸优先。</text></g></g>
+<rect x="646" y="113" width="524" height="673" rx="12" fill="white"/>
+<text x="677" y="149" font-size="20" font-weight="bold">采样针目标条件</text>
+<g font-size="17"><text x="677" y="194">针头　Ø0.35，建议 ±0.02，圆头、无锐边</text>
+<text x="677" y="236">自由高度　4.216，工作高度　3.708</text>
+<text x="677" y="278">工作压缩　0.508，建议总行程 ≥ 1.00</text>
+<text x="677" y="320">外包络　最大 Ø1.09，焊盘 Ø1.10</text>
+<text x="677" y="362">弹力目标　35 ± 10 gf @ 工作高</text>
+<text x="677" y="404">用途　高阻差分采样，无负载电流</text>
+<text x="677" y="446">贴装　同面回流，成对使用，针间距 1.32</text></g>
+<path d="M677 471H1136" stroke="#ddd"/>
+<text x="677" y="508" font-weight="bold" font-size="19">请回传尺寸图与验证条件</text>
+<text x="677" y="547">· 焊后高度、公差、底面尺寸和推荐钢网</text>
+<text x="677" y="582">· 弹力曲线、有效工作行程和压缩寿命</text>
+<text x="677" y="617">· 镀层材料和厚度、低电平接触稳定性</text>
+<text x="677" y="652">· 小批样品数量、交期与可替代标准型号</text>
+<rect x="671" y="681" width="474" height="80" fill="#fff3dc" rx="7"/><g fill="#865016" font-size="15"><text x="687" y="713">RFQ-ONLY-035 是询样占位符，尚无核实的现货号。</text><text x="687" y="738">两侧载流针参照 Mill-Max 0950，保留标准底座空间。</text></g></g></svg>

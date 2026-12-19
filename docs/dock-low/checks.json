@@ -1,0 +1,304 @@
+{
+  "L6": {
+    "LOCK": {
+      "count": 60,
+      "booleans": 77,
+      "collisions": []
+    },
+    "OPEN": {
+      "count": 60,
+      "booleans": 80,
+      "collisions": []
+    },
+    "PRESS": {
+      "count": 60,
+      "booleans": 78,
+      "collisions": []
+    },
+    "EJECT": {
+      "count": 68,
+      "booleans": 118,
+      "collisions": []
+    },
+    "WITH_VHB1": {
+      "count": 68,
+      "booleans": 118,
+      "collisions": []
+    },
+    "axial_sweep_clearance_mm": {
+      "key": 0.54,
+      "P_F1": 0.64,
+      "P_S": 0.64,
+      "N_F1": 0.64,
+      "N_S": 0.64,
+      "SCL": 0.64,
+      "SDA": 0.64,
+      "open_tooth": 0.21
+    },
+    "margin_on_flat_Cu_mm": [
+      {
+        "net": "P_F1",
+        "nom": 0.4395,
+        "xy18_20": 0.2232,
+        "xy25_30": 0.1065,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "P_S",
+        "nom": 0.4395,
+        "xy18_20": 0.2232,
+        "xy25_30": 0.1065,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "N_F1",
+        "nom": 0.4395,
+        "xy18_20": 0.2232,
+        "xy25_30": 0.1065,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "N_S",
+        "nom": 0.4395,
+        "xy18_20": 0.2232,
+        "xy25_30": 0.1065,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "SCL",
+        "nom": 0.4395,
+        "xy18_20": 0.1704,
+        "xy25_30": 0.049,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "SDA",
+        "nom": 0.4395,
+        "xy18_20": 0.1704,
+        "xy25_30": 0.049,
+        "sleeve_18_20": null
+      }
+    ],
+    "pad_gap_mm": 0.26,
+    "smallest_wall_above_below_cam_mm": 0.225,
+    "follower_path_error_mm": 2.2326554453295497e-15,
+    "carrier_displacement_mm": 1.15,
+    "tooth_overlap_at_first_contact_mm": 0.59,
+    "opening_at_contact_loss_mm": 1.3513,
+    "opening_at_tooth_clear_mm": 3.1983,
+    "opening_at_shoe_clear_mm": 3.8557,
+    "nominal_cam_backdrive_excl_friction_N": 1.327
+  },
+  "H8": {
+    "LOCK": {
+      "count": 64,
+      "booleans": 83,
+      "collisions": []
+    },
+    "OPEN": {
+      "count": 64,
+      "booleans": 86,
+      "collisions": []
+    },
+    "PRESS": {
+      "count": 64,
+      "booleans": 84,
+      "collisions": []
+    },
+    "EJECT": {
+      "count": 72,
+      "booleans": 128,
+      "collisions": []
+    },
+    "WITH_VHB1": {
+      "count": 72,
+      "booleans": 128,
+      "collisions": []
+    },
+    "axial_sweep_clearance_mm": {
+      "key": 0.54,
+      "P_F1": 0.405,
+      "P_S": 0.405,
+      "P_F2": 0.405,
+      "N_F1": 0.405,
+      "N_S": 0.405,
+      "N_F2": 0.405,
+      "SCL": 0.405,
+      "SDA": 0.405,
+      "open_tooth": 0.21
+    },
+    "margin_on_flat_Cu_mm": [
+      {
+        "net": "P_F1",
+        "nom": 0.453,
+        "xy18_20": 0.2161,
+        "xy25_30": 0.096,
+        "sleeve_18_20": 0.0781
+      },
+      {
+        "net": "P_S",
+        "nom": 0.673,
+        "xy18_20": 0.493,
+        "xy25_30": 0.423,
+        "sleeve_18_20": 0.355
+      },
+      {
+        "net": "P_F2",
+        "nom": 0.453,
+        "xy18_20": 0.2161,
+        "xy25_30": 0.096,
+        "sleeve_18_20": 0.0781
+      },
+      {
+        "net": "N_F1",
+        "nom": 0.453,
+        "xy18_20": 0.2161,
+        "xy25_30": 0.096,
+        "sleeve_18_20": 0.0781
+      },
+      {
+        "net": "N_S",
+        "nom": 0.673,
+        "xy18_20": 0.493,
+        "xy25_30": 0.423,
+        "sleeve_18_20": 0.355
+      },
+      {
+        "net": "N_F2",
+        "nom": 0.453,
+        "xy18_20": 0.2161,
+        "xy25_30": 0.096,
+        "sleeve_18_20": 0.0781
+      },
+      {
+        "net": "SCL",
+        "nom": 0.673,
+        "xy18_20": 0.4039,
+        "xy25_30": 0.2825,
+        "sleeve_18_20": 0.2659
+      },
+      {
+        "net": "SDA",
+        "nom": 0.673,
+        "xy18_20": 0.4039,
+        "xy25_30": 0.2825,
+        "sleeve_18_20": 0.2659
+      }
+    ],
+    "pad_gap_mm": 0.22,
+    "smallest_wall_above_below_cam_mm": 0.225,
+    "follower_path_error_mm": 2.2326554453295497e-15,
+    "carrier_displacement_mm": 1.15,
+    "tooth_overlap_at_first_contact_mm": 0.355,
+    "opening_at_contact_loss_mm": 2.087,
+    "opening_at_tooth_clear_mm": 3.1983,
+    "opening_at_shoe_clear_mm": 3.8557,
+    "nominal_cam_backdrive_excl_friction_N": 1.738
+  },
+  "M8": {
+    "LOCK": {
+      "count": 64,
+      "booleans": 83,
+      "collisions": []
+    },
+    "OPEN": {
+      "count": 64,
+      "booleans": 86,
+      "collisions": []
+    },
+    "PRESS": {
+      "count": 64,
+      "booleans": 84,
+      "collisions": []
+    },
+    "EJECT": {
+      "count": 72,
+      "booleans": 128,
+      "collisions": []
+    },
+    "WITH_VHB1": {
+      "count": 72,
+      "booleans": 128,
+      "collisions": []
+    },
+    "axial_sweep_clearance_mm": {
+      "key": 0.54,
+      "P_F1": 0.405,
+      "P_S": 0.405,
+      "P_F2": 0.405,
+      "N_F1": 0.405,
+      "N_S": 0.405,
+      "N_F2": 0.405,
+      "SCL": 0.405,
+      "SDA": 0.405,
+      "open_tooth": 0.21
+    },
+    "margin_on_flat_Cu_mm": [
+      {
+        "net": "P_F1",
+        "nom": 0.453,
+        "xy18_20": 0.2058,
+        "xy25_30": 0.0842,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "P_S",
+        "nom": 0.438,
+        "xy18_20": 0.258,
+        "xy25_30": 0.188,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "P_F2",
+        "nom": 0.453,
+        "xy18_20": 0.2058,
+        "xy25_30": 0.0842,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "N_F1",
+        "nom": 0.453,
+        "xy18_20": 0.2058,
+        "xy25_30": 0.0842,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "N_S",
+        "nom": 0.438,
+        "xy18_20": 0.258,
+        "xy25_30": 0.188,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "N_F2",
+        "nom": 0.453,
+        "xy18_20": 0.2058,
+        "xy25_30": 0.0842,
+        "sleeve_18_20": null
+      },
+      {
+        "net": "SCL",
+        "nom": 0.673,
+        "xy18_20": 0.4039,
+        "xy25_30": 0.2825,
+        "sleeve_18_20": 0.2659
+      },
+      {
+        "net": "SDA",
+        "nom": 0.673,
+        "xy18_20": 0.4039,
+        "xy25_30": 0.2825,
+        "sleeve_18_20": 0.2659
+      }
+    ],
+    "pad_gap_mm": 0.2182,
+    "smallest_wall_above_below_cam_mm": 0.225,
+    "follower_path_error_mm": 2.2326554453295497e-15,
+    "carrier_displacement_mm": 1.15,
+    "tooth_overlap_at_first_contact_mm": 0.355,
+    "opening_at_contact_loss_mm": 2.087,
+    "opening_at_tooth_clear_mm": 3.1983,
+    "opening_at_shoe_clear_mm": 3.8557,
+    "nominal_cam_backdrive_excl_friction_N": 1.68
+  }
+}

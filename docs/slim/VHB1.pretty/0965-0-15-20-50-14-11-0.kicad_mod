@@ -1,0 +1,2 @@
+(footprint "0965-0-15-20-50-14-11-0" (version 20240108) (generator "vhb1_dock") (layer "F.Cu")
+         (attr smd) (pad "1" smd circle (at 0 0) (size 1.98 1.98) (layers "F.Cu" "F.Mask" "F.Paste") ))
