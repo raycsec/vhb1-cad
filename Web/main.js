@@ -41,7 +41,7 @@ meta.art.forEach(([,svg],i)=>{let b=document.createElement('button');b.dataset.i
 chooseArt(0);$('atlas').onclick=()=>$('art').showModal();$('quit').onclick=()=>$('art').close();
 $('art').onclick=e=>{const b=$('art').getBoundingClientRect();if(e.clientX<b.left||e.clientY<b.top||e.clientX>b.right||e.clientY>b.bottom)$('art').close()};
 const groups=[['外壳组件','box','#516578'],['左电芯','cell','#68922d'],['右电芯','cell','#68922d'],['FPC 与触点','fpc','#a16b2f'],['主板与插座','pcb','#08766e'],['连续支架','holder','#556577'],['镍片组件','link','#77828e']];
-const names={'01':'前壳 · 导向槽','02':'后壳 · 插孔','03':'顶部铝片','04':'周向密封圈',P1:'圆触点 1 · 直焊铜块',P2:'圆触点 2 · 直焊铜块',P3:'长圆触点 1 · 直焊铜块',P4:'长圆触点 2 · 直焊铜块',F01:'折返软板 FPC',F02:'FR4 补强板',F05:'定位圆点',J1:'插座绝缘体',J2:'插孔内衬',J3:'插座中心针',R01:'主板 PCB · U 形槽',R04:'定位点 1',R05:'定位点 2',R08:'金属罩与弹舌',R09:'插座焊脚 1',R10:'插座焊脚 2',T01:'主板遮挡区包络',T02:'内侧可见器件组',W01:'连续支架与四压头',L1:'开槽跨接片与 B1',L2:'正极圆头引片',L3:'负极错台引片',L4:'软板正极连接片',L5:'正极搭接段',L6:'KT15 包覆段'};
+const names={'01':'前壳 · 导向槽','02':'后壳 · 插孔','03':'等厚铝片 · 无凸台','04':'圆截面密封圈',P1:'圆触点 1 · 直焊铜块',P2:'圆触点 2 · 直焊铜块',P3:'长圆触点 1 · 直焊铜块',P4:'长圆触点 2 · 直焊铜块',F01:'折返软板 FPC',F02:'FR4 补强板',F05:'定位圆点',J1:'插座绝缘体',J2:'插孔内衬',J3:'插座中心针',R01:'主板 PCB · U 形槽',R04:'定位点 1',R05:'定位点 2',R08:'金属罩与弹舌',R09:'插座焊脚 1',R10:'插座焊脚 2',T01:'主板遮挡区包络',T02:'内侧可见器件组',W01:'连续支架与四压头',L1:'开槽跨接片与 B1',L2:'正极圆头引片',L3:'负极错台引片',L4:'软板正极连接片',L5:'正极搭接段',L6:'KT15 包覆段'};
 function partName(id){
  if(names[id])return names[id];let n=+id.slice(1);
  if(id[0]==='C')return ['电芯钢壳','热缩套膜','底部圆片','端子垫圈','冲压端子','卷边','环形绝缘片','套膜折边'][id[2]-1];
@@ -177,7 +177,7 @@ function restore(){for(const [o,m] of highlights){for(const temp of [].concat(o.
 function decorate(){
  restore();for(const [obj,alt,base]of materialPairs)obj.material=altLabel?alt:base;
  for(const a of parts){
-  let lit=inSelection(a),ghost=transparent&&a.key==='A';
+  let lit=inSelection(a)&&!(original&&visible().length===1),ghost=transparent&&a.key==='A';
   if(!lit&&!ghost)continue;
   a.node.traverse(o=>{
    if(!o.isMesh||o.userData.mark)return;
@@ -211,7 +211,7 @@ function callouts(){
  pin('F01','FPC',0,57,7.6,-1,-12);pin('R01','主板',0,59,-7.5,-1,12);
  pin('L1','跨接镍片',0,66,0,-1,0);pin('W01','支架',0,11,6,1,50);
  pin('CL2','左电芯',-10,6,7,1,-48);pin('CR2','右电芯',10,6,7,1,48);
- pin('03','顶部铝片',-9,.3,3,1,-72);pin('04','密封圈',19,1.5,2,1,56);
+ pin('03','等厚铝片',-9,.3,3,1,-72);pin('04','密封圈',19,1.5,2,1,56);
  let s=texts.join('');if(s!==tags.innerHTML)tags.innerHTML=s;svg.innerHTML=paths.join('')
 }
 $('tags').onclick=e=>{if(e.target.dataset.pin)select(+e.target.dataset.pin,true)};
@@ -474,6 +474,14 @@ async function init(){
  useOrbit(V(0,1,0));renderer.setSize(width(),height());builtin=await loadModel();swap(builtin,true);pickSetup();
  new ResizeObserver(()=>{renderer.setSize(width(),height());layout();if(cam.zoom===1)frame(null,visible(),presets[pose]?.[3]);else adjust()}).observe(stage);
  function byHash(){
+ if(original&&['#flatcap','#seal','#kt15'].includes(location.hash)){
+  if(probing)setProbe(false);
+  choose(1);
+  const a=parts.find(a=>a.id===({'#seal':'04','#flatcap':'03','#kt15':'L6'}[location.hash]));
+  select(a.i,true);visibility(a.i,'solo');
+  if(a.id==='L6'){roll=true;frame([0,0,1],[a]);return}
+  frame([.29,-.77,.54],[a]);return
+ }
  if(original&&location.hash==='#inspect'){choose(29);setProbe(true);paintFace(parts[0],meta.map["01"].f.findIndex(f=>f[4]==="端部坡面")+1);return}
  if(original&&location.hash.startsWith('#face=')){probeHash();return}
  if(probing)setProbe(false);

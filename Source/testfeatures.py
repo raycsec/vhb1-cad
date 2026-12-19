@@ -35,6 +35,15 @@ for key in ('Shoulder','HookLower','FootUpper'):
     old=sk.Constraints[i].Value
     sk.setDatum(i,App.Units.Quantity(str(old+.025)+' mm'));doc.recompute();say('radius readback',key,sk.Constraints[i].Value,sk.Geometry[next(j for j,g in enumerate(sk.Geometry) if j=={'Shoulder':1,'HookLower':13,'FootUpper':17}[key])].Radius);stat(key)
     sk.setDatum(i,App.Units.Quantity(str(old)+' mm'));doc.recompute()
+sk=doc.BeadProfile
+old=sk.Constraints[0].Value
+for d in [old-.040,old]:
+    sk.setDatum(0,App.Units.Quantity(str(d)+' mm'));doc.recompute()
+    assert abs(sk.Geometry[0].Radius*2-d)<1e-6
+    assert abs(sk.Geometry[0].Center.x-sk.Geometry[0].Radius-9.85)<1e-6
+    ring=next(o for o in doc.Objects if o.Visibility and o.Label.startswith('04  ') and hasattr(o,'Shape'))
+    say('Seal profile, pitch, volume',sk.Constraints[0].Value,sk.Constraints[1].Value,ring.Shape.Volume)
+    stat('WireDia '+str(d))
 App.closeDocument(doc.Name)
 say('PASS')
 f.close()

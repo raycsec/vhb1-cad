@@ -57,12 +57,19 @@ def lathe_section(path):
     half=one(web.fuse(cap,cap.mirror(Plane.YZ))).clean()
     return one(half.fuse(half.mirror(Plane.XZ))).clean()
 def battery_base():
-    # Side profile ratios from X2D manual p.16. Bottom bevel and tapered bead seat.
+    # Flat sheet to the existing moulding datum. Seal profile stays independent.
     B=R+P['rim_overhang']
     I=json.loads((ROOT/'interior.json').read_text(encoding='utf-8-sig'))
-    cap=lathe_section([(0,0),(B-.20,0),(B,.20),(B,I['aluminium']),(R+.38,I['aluminium']),(R+.38,I['aluminium']+I['adhesive']),(0,I['aluminium']+I['adhesive'])])
-    bead=lathe_section([(R-.4,1.2),(R+.410,1.20),((R+.559,1.54),(R+.109,1.99)),(R-.40,1.99)])
-    return tagged(cap,'03  Aluminium cap with bond allowance','foot'),tagged(bead,'04  Perimeter seal','rubber')
+    t=I['aluminium']+I['adhesive']  # total envelope, no raised adhesive feature
+    cap=lathe_section([(0,0),(B,0),(B,t),(0,t)])
+    # Constant circular section on the stadium centreline, uncompressed reference.
+    r=I['seal_diameter']/2
+    circle=Wire.make_circle(r,Plane(origin=(C,R-.40+r,1.595),x_dir=(0,1,0),z_dir=(1,0,0)))
+    section=Face(circle)
+    end=Solid.revolve(section,180,Axis((C,0,0),(0,0,-1)))
+    web=Solid.extrude(section,(-2*C,0,0))
+    bead=one(web.fuse(end,end.mirror(Plane.YZ),web.mirror(Plane.XZ))).clean()
+    return tagged(cap,'03  Flat aluminium end plate','foot'),tagged(bead,'04  Circular section perimeter seal','rubber')
 def shell_halves():
     I=json.loads((ROOT/'interior.json').read_text(encoding='utf-8-sig'));gl=I['aluminium']+I['adhesive'];rt=I['edge_return'];B=R+P['rim_overhang']
     casing=lathe_section([(0,gl),(B-rt,gl),((B-rt*.29289321881,gl+rt*.29289321881),(B,gl+rt)),(B,.84),(B-.10,1.04),(B-.10,1.10),(B-.20,1.2),(R-.40,1.2),(R-.40,1.99),(R-.119,1.99),((R+.058,2.083),(R+.25,2.10)),((R+.32071,2.12929),(R+.35,2.20)),

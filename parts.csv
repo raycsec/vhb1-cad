@@ -1,8 +1,8 @@
 ﻿序号,组,零件,外观代号,色值,X min,Y min,Z min,X max,Y max,Z max,净体积 mm³（无字版）,来源
 1,A  Housing - 4 parts,01  Front moulding  |  keyed track,body,#27292C,-21.15,-10.9,0.6,21.15,0.0,68.4,3684.50704,图 06、10、12、13。四孔平台含斜面两端、两侧收窄棱和长边圆角。半径为估计值。
 2,A  Housing - 4 parts,02  Rear moulding  |  DC port,rear,#25272A,-21.15,-0.0,0.6,21.15,10.9,68.4,3983.23029,图 05、10、13。长导筋、侧耳和弧形止挡分层，筋高受插座和板面约束，未实测。
-3,A  Housing - 4 parts,03  Aluminium cap with bond allowance,foot,#303136,-21.15,-10.9,0.0,21.15,10.9,0.6,486.39033,顶部铝片与粘接占位合计 0.60 mm，分层比例推定
-4,A  Housing - 4 parts,04  Perimeter seal,rubber,#202124,-21.05902,-10.80902,1.2,21.05902,10.80902,1.99,73.77382,用户确认密封圈。截面及压缩量未实测
+3,A  Housing - 4 parts,03  Flat aluminium end plate,foot,#303136,-21.15,-10.9,0.0,21.15,10.9,0.6,492.09157,按实物修订为等厚平片，无凸台。0.60 mm 为装配占位，未实测金属厚度。
+4,A  Housing - 4 parts,04  Circular section perimeter seal,rubber,#202124,-20.89,-10.64,1.2,20.89,10.64,1.99,51.6495,圆截面按持有人说明，线径按槽宽估算。未模拟装配压缩。
 5,E  Cell L - NCR18650GA envelope,CL1  Steel can with rolled neck,can,#ADAFAB,-19.26505,-9.01505,2.29,-1.23495,9.01505,66.60087,16394.80667,图 01、03、04，松下 GA 外形
 6,E  Cell L - NCR18650GA envelope,CL2  Heat shrink jacket,wrap,#A5CE44,-19.37,-9.12,2.182,-1.13,9.12,66.70063,388.01996,图 01、03、04，松下 GA 外形
 7,E  Cell L - NCR18650GA envelope,CL3  Bottom disc,nickel,#8C9299,-17.87,-7.62,66.6,-2.63,7.62,66.75,27.29787,图 01、03、04，松下 GA 外形
@@ -92,4 +92,4 @@
 91,H  Nickel interconnections,L3  Lower negative round pad with jog,link,#B8BDC2,-1.34092,-5.05,1.5,15.3,7.75,12.68,20.07585,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
 92,H  Nickel interconnections,L4  B positive FPC terminal,link,#B8BDC2,-2.15,-7.95,15.13,1.49,-7.8,20.91,3.13075,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
 93,H  Nickel interconnections,L5  Positive overlap,link,#B8BDC2,-1.51,-7.6,5.84,1.65,-7.45,9.61,1.78183,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
-94,H  Nickel interconnections,L6  Covered KT15 span - exterior only,amber,#DAA311,-2.08,-7.97,9.61,2.19,-7.21,15.13,17.87561,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+94,H  Nickel interconnections,L6  Covered KT15 span - exterior only,amber,#DAA311,-2.08,-7.97,9.61,2.19,-7.21,15.13,17.87561,图集第 6 张可见 KT15 / 3800D 及相邻四处焊痕，标记与科特同名电池保护用 PTC 相符。模型保留包覆外形，厚度及内部叠层待测，未确认所有批次通用。

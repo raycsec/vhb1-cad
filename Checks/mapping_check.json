@@ -1,11 +1,11 @@
 {
   "parts": 94,
-  "faces": 1637,
-  "edges": 3616,
-  "vertices": 2241,
+  "faces": 1622,
+  "edges": 3580,
+  "vertices": 2217,
   "degenerated_edges": 0,
-  "triangle_centres": 5794,
-  "p95_mm": 0.0016099396142839166,
+  "triangle_centres": 5746,
+  "p95_mm": 0.0015676287842791709,
   "max_mm": 0.005148145331828995,
   "worst": [
     [
@@ -44,5 +44,5 @@
       0.00236067
     ]
   ],
-  "GLB": "bfe5af034d9fb88184c48435ff10af470308fc06969094ca02f395c0652fb804"
+  "GLB": "6fa9fbf06f8e5554e5f12f45bc6a3169a2d263c1a5987a8a684be1d0c1db488f"
 }

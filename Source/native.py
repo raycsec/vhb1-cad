@@ -135,8 +135,20 @@ for i in range(4):
     pads.append(fil(pad,'PadRound',n+' · 触点修圆',P['pad_fillet'],lambda b,c,e:abs(b.YMin-seat)<1e-5 and abs(b.YMax-seat)<1e-5))
 front.Label='01  正面外壳  ·  P4 座孔圆角'
 B=R+P['rim_overhang']
-cap=stadium([(0,0),(B-.2,0),(B,.20),(B,I['aluminium']),(R+.38,I['aluminium']),(R+.38,gl),(0,gl)],'Shoe','03  顶部铝片 · 含粘接占位')
-bead=stadium([(R-.4,1.2),(R+.410,1.2),((R+.559,1.54),(R+.109,1.99)),(R-.4,1.99)],'Bead','04  周向密封圈')
+cap=stadium([(0,0),(B,0),(B,gl),(0,gl)],'Shoe','03  等厚顶部铝片 · 无凸台')
+seal_r=I['seal_diameter']/2
+seal_sk=new('Sketcher::SketchObject','BeadProfile','04  圆截面 · 线径与槽底定位')
+seal_sk.Placement=Pl(V(C,0,0),Rot(V(1,1,1),120))
+seal_sk.addGeometry(Part.Circle(V(R-.40+seal_r,1.595,0),V(0,0,1),seal_r),False)
+seal_sk.addConstraint([Sketcher.Constraint('Diameter',0,2*seal_r),Sketcher.Constraint('DistanceX',0,3,R-.4+seal_r),Sketcher.Constraint('DistanceY',0,3,1.595)])
+seal_sk.renameConstraint(0,'WireDia')
+seal_sk.renameConstraint(1,'PitchR')
+seal_sk.renameConstraint(2,'MidZ')
+seal_sk.setExpression('Constraints.PitchR', '9.85 mm + Constraints.WireDia / 2')
+doc.recompute()
+endring=rev(seal_sk,'04  右弧端',V(C,0,0),V(0,0,-1),180)
+longring=extr(seal_sk,'04  直段',V(-2*C,0,0))
+bead=uni([endring,longring,mirror(endring,'04  左弧端',V(1,0,0)),mirror(longring,'04  对侧直段',V(0,1,0))],'04  圆截面周向密封圈')
 x=P['jack_x'];y=P['jack_y'];B=(P['plug_od']+P['bore_clearance_diameter'])/2
 W=P['jack_mouth_dia']/2;A=P['jack_counterbore_dia']/2
 base=P['jack_depth'];sh=P['jack_mouth_depth'];pinr=P['jack_pin']/2

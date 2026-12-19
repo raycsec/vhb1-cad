@@ -64,7 +64,7 @@ def main():
     ext=build()
     front,rear,cap,bead=ext.children[0].children
     cutter=geom(spec['cavity'])
-    case=[tagged(a.cut(cutter),a.label,material)for i,(a,material)in enumerate([(front,'body'),(rear,'rear'),(cap,'foot')])]+[bead]
+    case=[tagged(a if material=='foot' else a.cut(cutter),a.label,material)for i,(a,material)in enumerate([(front,'body'),(rear,'rear'),(cap,'foot')])]+[bead]
     case[1]=tagged(case[1].fuse(*[geom(n)for n in spec['ribs']]).clean(),case[1].label,'rear')
     import copy
     pads=[tagged(pad,pad.label+'  |  soldered Cu','gold')for pad in ext.children[1].children]
@@ -91,10 +91,11 @@ def main():
             bb=s.bounding_box()
             note={'A':'壳体内外拟合，图 05、06、07、10、13','E':'图 01、03、04，松下 GA 外形','F':'图 01、03、04，松下 GA 外形','W':'用户确认一体塑料支架。端面及定位柱按影像估测，内部截面推定','K':'主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围','J':'图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定','H':'图集 04 至 06、视频两端及图 02、11。焊点详见坐标表'}[g[0]]
             if 20<=i<24:note='用户确认铜块直接焊接，图 10、12、13。铜块背面齐平贴合 FPC，未另设焊料厚度。金色为观察色。'
-            if i==2:note='顶部铝片与粘接占位合计 0.60 mm，分层比例推定'
-            if i==3:note='用户确认密封圈。截面及压缩量未实测'
+            if i==2:note='按实物修订为等厚平片，无凸台。0.60 mm 为装配占位，未实测金属厚度。'
+            if i==3:note='圆截面按持有人说明，线径按槽宽估算。未模拟装配压缩。'
             if i==0:note='图 06、10、12、13。四孔平台含斜面两端、两侧收窄棱和长边圆角。半径为估计值。'
             if i==1:note='图 05、10、13。长导筋、侧耳和弧形止挡分层，筋高受插座和板面约束，未实测。'
+            if s.label.startswith('L6'):note='图集第 6 张可见 KT15 / 3800D 及相邻四处焊痕，标记与科特同名电池保护用 PTC 相符。模型保留包覆外形，厚度及内部叠层待测，未确认所有批次通用。'
             if s.label.startswith('R01'):note='图 02、04、11 与沉板结构。单片平板，端部开 U 形通槽。板厚、槽底圆角和侧隙为估计值。'
             w.writerow([i+1,g,s.label,code,COLORS[code],*[round(v,5)for v in [*bb.min,*bb.max,s.volume]],note])
     with open('welds.csv','w',encoding='utf-8-sig',newline='')as fp:

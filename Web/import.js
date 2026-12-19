@@ -5,7 +5,7 @@ import {OBJLoader} from 'three/addons/loaders/OBJLoader.js';
 export async function asset(name,progress){
  const embedded=document.getElementById(name);
  if(embedded)return Uint8Array.from(atob(embedded.textContent),c=>c.charCodeAt(0)).buffer;
- let r=await fetch(name+'?v=3.3');
+ let r=await fetch(name+'?v=3.3-flat03-round04');
  if(!r.ok)throw Error(name+' '+r.status);
  if(!progress)return r.arrayBuffer();
  const reader=r.body.getReader(),chunks=[],n=Number(r.headers.get('content-length'))||18000000;let loaded=0;

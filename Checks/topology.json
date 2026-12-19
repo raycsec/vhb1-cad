@@ -1,19 +1,19 @@
 {
-  "STEP_SHA256": "221cbab6566beef2d3da6f20ad972f2192cb95804c3f35ca1473e2af440f0648",
-  "GLB_SHA256": "bfe5af034d9fb88184c48435ff10af470308fc06969094ca02f395c0652fb804",
+  "STEP_SHA256": "035b0924061cae2e4c57128103aa103b906bbec5def9383f1814889108e26c9c",
+  "GLB_SHA256": "6fa9fbf06f8e5554e5f12f45bc6a3169a2d263c1a5987a8a684be1d0c1db488f",
   "parts": 94,
-  "faces": 1637,
-  "edges": 3616,
-  "vertices": 2241,
+  "faces": 1622,
+  "edges": 3580,
+  "vertices": 2217,
   "face_types": {
-    "PLANE": 683,
+    "PLANE": 674,
     "TORUS": 124,
-    "CYLINDER": 633,
+    "CYLINDER": 629,
     "BSPLINE": 35,
-    "CONE": 20,
+    "CONE": 18,
     "REVOLUTION": 1,
     "SPHERE": 141
   },
   "unmeshed_faces": 0,
-  "triangles": 1228776
+  "triangles": 1254276
 }
