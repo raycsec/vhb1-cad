@@ -24,7 +24,7 @@ for o in doc.Objects:
         say(o.Label,'Volume',o.Shape.Volume)
 say('Fillets',sum(o.TypeId=='Part::Fillet'for o in doc.Objects),'Sketches',sum(o.TypeId=='Sketcher::SketchObject' for o in doc.Objects))
 say('Guide radii',[(c.Name,c.Value) for c in doc.TrackProfile.Constraints if c.Type=='Radius'])
-for name,r in [('PadRound',.065),('HousingRound',.45),('TrackRound',.09),('TipRound',.27),('SeatRound',.04)]:
+for name,r in [('ContactLedgeRound',.26),('RampFlankRound',.26),('PadRound',.065),('HousingRound',.45),('TrackRound',.09),('TipRound',.27),('SeatRound',.04)]:
     o=doc.getObject(name);old=o.Edges
     o.Edges=[(i,r,r) for i,a,b in old]
     doc.recompute();stat(name+' '+str(r))

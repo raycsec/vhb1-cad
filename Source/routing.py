@@ -18,15 +18,18 @@ def routing(I,C,z,top,a,b,w,y,out,B,Z,Y,U,cut,add,holes,loc,drilled):
     th=b-a;rf=I['flex_bend_r'];R=rf+th
     web=-.68;edge=web-R
     h1=a+R;h2=h1+R+rf;h3=out-rf
-    fmin,fmax=29.39,41.11
+    # Board references 01/03/04/05/11. Keep the two clearance slots tied to the same five centres.
+    pitch=I['flex_joint_pitch']
+    zmesh=[I['flex_joint_start_z']-i*pitch for i in range(5)]
+    fmin,fmax=zmesh[-1]-1.14,zmesh[0]+1.14
     fold=slab('xy',fmin,fmax,[
         (-w,a),((-w-R,h1),(-w,h1+R)),(edge,h1+R),
         ((edge+rf*u,h2-rf*u),(edge+rf,h2)),(edge+rf,h3),
         ((edge+rf*u,h3+rf*u),(edge,out)),(-3.57,out),(-3.57,out+th),(edge,out+th),
         ((edge+R*u,h3+R*u),(web,h3)),(web,h2),
         ((edge+R*u,h2-R*u),(edge,h1+rf)),(-w,h1+rf),((-w-rf,h1),(-w,b))])
-    zmesh=[39.97,37.61,35.25,32.89,30.53]
-    fork=[B(-3.7,-1.78,out-.05,out+th+.05,zz-1.18-.17,zz-1.18+.17,.145,'y') for zz in zmesh[:-1]]
+
+    fork=[B(-3.7,-1.78,out-.05,out+th+.05,zz-pitch/2-.17,zz-pitch/2+.17,.145,'y') for zz in zmesh[:-1]]
     edge_relief=[Y(-w-.22,a-.1,stiff_y+.1,h,.61)for stiff_y,h in [(b+I['fr4_t'],fmin-.64),(b+I['fr4_t'],fmax+.64)]]
     fpc=cut(drilled(B(-w,w,a,b,17.70,62.58,.14,'y')),*edge_relief)
     add(root,'F01  DJ27-CON-R0D folded FPC','fpc',U(fpc,cut(fold,*fork)))
@@ -41,7 +44,7 @@ def routing(I,C,z,top,a,b,w,y,out,B,Z,Y,U,cut,add,holes,loc,drilled):
         add(board,'D%d  Flex solder fillet'%(i+1),'blue',fillet)
     # Model the visible faces of the backing film and the exposed area on the MAIN board only.
     add(board,'T01  PCB inward masked area','bond',cut(B(-2.63,2.63,6.30,y,18.48,54.95,.21,'y'),
-        B(-1.33,-.42,6.18,y+.1,29.18,41.34),*[Y(x,6.2,y+.05,zz,.98)for x,zz in loc]))
+        B(-1.33,-.42,6.18,y+.1,fmin-.21,fmax+.23),*[Y(x,6.2,y+.05,zz,.98)for x,zz in loc]))
     add(board,'T02  PCB partial visible cluster','tin',B(.38,3.17,6.40,y,14.68,17.67,.105))
     # One continuous web around two cylindrical seats. Posts are integral, with end recesses.
     span=I['web_end_span']/2
@@ -59,8 +62,8 @@ def routing(I,C,z,top,a,b,w,y,out,B,Z,Y,U,cut,add,holes,loc,drilled):
     bridge=U(bridge,cut(Z(.0,-5.38,h-.05,h+.32,rm),Z(.0,-5.38,h+.04,h+.55,rm*.54)))
     radius=I['wrapped_diameter']/2+I['web_clearance']
     bridge=cut(bridge,Z(-C,0,z,top,radius),Z(C,0,z,top,radius),
-        B(-1.00,-.5,stiff-.1,6.5,29.22,41.28),
-        B(-4,-.5,stiff-.1,h2+.025,29.22,41.28))
+        B(-1.00,-.5,stiff-.1,6.5,fmin-.17,fmax+.17),
+        B(-4,-.5,stiff-.1,h2+.025,fmin-.17,fmax+.17))
     # Apparent rolled lips with dark centres. Head volume inferred, manufacturing process unconfirmed.
     def post(x,zz,key,face,sign,rooty):
         O,Ht,Ri,P=[I[key+'_'+k] for k in ('head_r','head_h','sink_r','post_r')]

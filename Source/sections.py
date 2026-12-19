@@ -40,7 +40,7 @@ slices={str(z):draw(z)for z in zs}
 P('slices.json').write_text(json.dumps(slices))
 # Linear distances from the actual STEP. Zero distances are mechanical contact, not netlist tests.
 contacts=[]
-for p in ['W01 CL2','W01 CR2','W01 F02','W01 R01','W01 T01','W01 F01','F01 F02','F01 R01','L1 CL3','L1 CR5','L2 CL5','L3 CR3','L1 R01','L3 R01','L4 F01','L2 L5','L5 L6','L4 L6']+['F01 D%d'%k for k in range(1,6)]+['R01 D%d'%k for k in range(1,6)]+['R08 R09','R08 R10','R09 R01','R10 R01','01 04','02 04','01 03','02 03','01 02']:
+for p in ['W01 CL2','W01 CR2','W01 F02','W01 R01','W01 T01','W01 F01','F01 F02','F01 R01','L1 CL3','L1 CR5','L2 CL5','L3 CR3','L1 R01','L3 R01','L4 F01','L2 L5','L5 L6','L4 L6']+['F01 P%d'%k for k in range(1,5)]+['F01 D%d'%k for k in range(1,6)]+['R01 D%d'%k for k in range(1,6)]+['R08 R09','R08 R10','R09 R01','R10 R01','01 04','02 04','01 03','02 03','01 02']:
     aa,bb=p.split();d=lookup[aa].distance_to(lookup[bb])
     print(p,'%.6f'%d,flush=True)
     contacts.append([aa,bb,round(d,6)])

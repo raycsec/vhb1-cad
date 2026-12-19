@@ -30,6 +30,15 @@ def geom(n):
         def pos(v):return (v[0],lo,H-v[1])
         edges=[(line if len(row)==2 else arc)(*[pos(pt) for pt in row])for row in seg]
         o=Solid.extrude(Face(Wire(edges)),(0,hi-lo,0))
+    elif op=='edgeRoll':
+        code,x,y,z,r,blank=p
+        stock=geom(blank)
+        xx=[x,-x] if code=='RampFlankRound' else [x]
+        edges=[e for e in stock.edges() if e.geom_type==GeomType.LINE and
+               any(e.distance_to(Vector(u,y,z))<1.e-5 for u in xx)]
+        assert len(edges)==len(xx),(code,len(edges))
+        o=one(stock.fillet(r,edges))
+        assert o.is_valid and o.volume>stock.volume,code
     elif op=='box':
         x,X,y,y1,z,Z,r,axis=p
         o=Solid.make_box(X-x,y1-y,Z-z,Plane(origin=(x,y,z)))
@@ -55,10 +64,10 @@ def main():
     ext=build()
     front,rear,cap,bead=ext.children[0].children
     cutter=geom(spec['cavity'])
-    case=[tagged(a.cut(cutter,*([geom(k)for k in spec['tailtools']]if i==0 else [])),a.label,material)for i,(a,material)in enumerate([(front,'body'),(rear,'rear'),(cap,'foot')])]+[bead]
+    case=[tagged(a.cut(cutter),a.label,material)for i,(a,material)in enumerate([(front,'body'),(rear,'rear'),(cap,'foot')])]+[bead]
     case[1]=tagged(case[1].fuse(*[geom(n)for n in spec['ribs']]).clean(),case[1].label,'rear')
     import copy
-    pads=[tagged(pad.fuse(geom(s)).clean(),pad.label,'gold')for pad,s in zip(ext.children[1].children,spec['returns'])]
+    pads=[tagged(pad,pad.label+'  |  soldered Cu','gold')for pad in ext.children[1].children]
     jack=list(ext.children[2].children)
     box=[Compound(children=case,label='A  Housing - 4 parts')]
     codes=['body','rear','foot','rubber']
@@ -81,9 +90,10 @@ def main():
         for i,((g,s),code) in enumerate(zip([(g.label,s)for g in box for s in g.children],codes)):
             bb=s.bounding_box()
             note={'A':'壳体内外拟合，图 05、06、07、10、13','E':'图 01、03、04，松下 GA 外形','F':'图 01、03、04，松下 GA 外形','W':'用户确认一体塑料支架。端面及定位柱按影像估测，内部截面推定','K':'主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围','J':'图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定','H':'图集 04 至 06、视频两端及图 02、11。焊点详见坐标表'}[g[0]]
+            if 20<=i<24:note='用户确认铜块直接焊接，图 10、12、13。铜块背面齐平贴合 FPC，未另设焊料厚度。金色为观察色。'
             if i==2:note='顶部铝片与粘接占位合计 0.60 mm，分层比例推定'
             if i==3:note='用户确认密封圈。截面及压缩量未实测'
-            if i==0:note='图 06、12、13。内侧四孔台端为斜面，坡长按图像估计，两端过渡圆角待实测。'
+            if i==0:note='图 06、10、12、13。四孔平台含斜面两端、两侧收窄棱和长边圆角。半径为估计值。'
             if i==1:note='图 05、10、13。长导筋、侧耳和弧形止挡分层，筋高受插座和板面约束，未实测。'
             if s.label.startswith('R01'):note='图 02、04、11 与沉板结构。单片平板，端部开 U 形通槽。板厚、槽底圆角和侧隙为估计值。'
             w.writerow([i+1,g,s.label,code,COLORS[code],*[round(v,5)for v in [*bb.min,*bb.max,s.volume]],note])

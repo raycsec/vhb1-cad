@@ -182,6 +182,17 @@ def internal(node,label):
         lo,hi,seg=p
         prof=sketch('InsideTrack' if lo<0 else 'JackStop','内壁连续凸台 · 轮廓与转角半径' if lo<0 else '插座限位弧筋 · 转角半径',[[(x,H-d)for x,d in ln]for ln in seg],Pl(V(0,lo,0),Rot(V(1,0,0),90)))
         return extr(prof,'内壁凸台 · 背面下切' if lo<0 else '后壳限位筋高度',V(0,hi-lo,0))
+    if op=='edgeRoll':
+        code,x,y,z,r,blank=p
+        stock=internal(blank,'四孔平台 · 圆角前内腔')
+        targets=[x,-x] if code=='RampFlankRound' else [x]
+        def edge_hit(bb,c,e):
+            return (bb.XLength<.00001 and bb.YLength<.00001 and bb.ZMin<z<bb.ZMax
+                    and abs(c.y-y)<.00001 and min(abs(c.x-u)for u in targets)<.00001)
+        label='四孔台 · 斜面双侧滚圆' if code=='RampFlankRound' else '四孔台 · 轮廓长边滚圆'
+        result=fil(stock,code,label,r,edge_hit)
+        assert len(result.Edges)==len(targets)
+        return result
     if op=='box':
         x,X,y,y1,z,Z,r,axis=p
         o=new('Part::Box','Blank',label+' 毛坯' if r else label)
@@ -211,11 +222,10 @@ void=internal(spec['cavity'],'共用内腔 · 双筒与插座座圈')
 front=boolean(front,void,'正面壳体 · 内腔')
 back=boolean(back,void,'02  背面壳体 · 内腔')
 back=uni([back]+[internal(n,'内壁定位筋')for n in spec['ribs']],'02  后壳及定位筋')
-for k,tool in enumerate(spec['tailtools']):
-    front=boolean(front,internal(tool,'触脚过孔 '+str(k+1)),'触点通道 '+str(k+1) if k<3 else '01  正面壳体 · 内腔与四孔')
+front.Label='01  正面壳体 · 内腔与四孔'
 G={'E':'左电芯','F':'右电芯','W':'中间塑料支架','J':'FPC 与 FR4 补强','K':'主 PCB 与插座','H':'镍片及包覆段'}
-for i,node in enumerate(spec['returns']):
-    pads[i]=uni([pads[i],internal(node,'触点底座')],'P'+str(i+1)+' 一体触点')
+for i,pad in enumerate(pads):
+    pad.Label='P'+str(i+1)+'  直焊铜块 · 平底与正面圆角'
 vis=[front,back,cap,bead]
 colors=['27292C','25272A','2E3033','202124']
 members={'A  四件外壳':[o.Name for o in vis]}

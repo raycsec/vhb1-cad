@@ -95,10 +95,14 @@ cover="""<svg xmlns="http://www.w3.org/2000/svg" width="540" height="700"><rect 
 Path("KT15.svg").write_text(cover,encoding='utf-8')
 Path("KT15.png").write_bytes(resvg_py.svg_to_bytes(svg_string=cover))
 kt=mat("KT15 · drawn print",[1.,1.,1.],.12,.38,base=img("KT15"))
+from inspection import Inspect
+audit=Inspect()
 def mesh_data(s,material,back):
-    BRepMesh_IncrementalMesh(s.wrapped,.006,False,.085,True)
+    audit.part(s)
+    BRepMesh_IncrementalMesh(s.wrapped,.004 if s.label.startswith('01_') else .006,False,.065 if s.label.startswith('01_') else .085,True)
     groups=defaultdict(list)
-    for f in s.faces():
+    runs=defaultdict(list)
+    for face_idx,f in enumerate(s.faces(),1):
         loc=TopLoc_Location()
         pp=BRep_Tool.Triangulation_s(f.wrapped,loc)
         if pp is None:raise ValueError('missing triangulation')
@@ -126,6 +130,9 @@ def mesh_data(s,material,back):
         else:uv=np.c_[(x+.67*y),-z]/11
         tri=pts[ids]
         good=np.linalg.norm(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]),axis=1)>1e-10
+        ntri=int(good.sum())
+        audit.face(face_idx,f,ntri)
+        runs[mid].append((face_idx,ntri))
         if mid==wrap:
             for sub in np.array_split(ids[good],1):
                 pu=uv[sub].copy()
@@ -137,6 +144,7 @@ def mesh_data(s,material,back):
         p,n,uv,f=zip(*group)
         pos=np.concatenate(p); ns=np.concatenate(n); uvs=np.concatenate(uv)
         faces=np.concatenate([k+o for k,o in zip(f,np.cumsum([0]+list(map(len,p))))])
+        audit.primitive(runs[m],len(faces))
         yield m,pos,ns,uvs,faces
 def tangents(p,n,uv,f):
     # Per-face analytic normals, UV tangent with orientation in w.
@@ -199,4 +207,5 @@ buf+=b'\0'*(-len(buf)%4)
 doc['buffers']=[{'byteLength':len(buf)}]
 js=json.dumps(doc,separators=(',',':')).encode();js+=b' '*(-len(js)%4)
 Path('A3_PBR.glb').write_bytes(struct.pack('<4sIII4s',b'glTF',2,len(buf)+len(js)+28,len(js),b'JSON')+js+struct.pack('<I4s',len(buf),b'BIN\0')+buf)
+audit.save()
 

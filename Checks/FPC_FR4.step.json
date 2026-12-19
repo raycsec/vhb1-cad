@@ -10,9 +10,9 @@
     {
       "part": "1",
       "valid": true,
-      "faces": 8,
+      "faces": 4,
       "closed": true,
-      "volume_mm3": 1.48288,
+      "volume_mm3": 2.08884,
       "bbox": [
         [
           -2.67,
@@ -29,9 +29,9 @@
     {
       "part": "2",
       "valid": true,
-      "faces": 8,
+      "faces": 4,
       "closed": true,
-      "volume_mm3": 1.48288,
+      "volume_mm3": 2.08884,
       "bbox": [
         [
           -2.67,
@@ -48,9 +48,9 @@
     {
       "part": "3",
       "valid": true,
-      "faces": 14,
+      "faces": 10,
       "closed": true,
-      "volume_mm3": 3.34108,
+      "volume_mm3": 5.22001,
       "bbox": [
         [
           1.0299999999999998,
@@ -67,9 +67,9 @@
     {
       "part": "4",
       "valid": true,
-      "faces": 14,
+      "faces": 10,
       "closed": true,
-      "volume_mm3": 3.34108,
+      "volume_mm3": 5.22001,
       "bbox": [
         [
           1.0299999999999998,
@@ -88,7 +88,7 @@
       "valid": true,
       "faces": 64,
       "closed": true,
-      "volume_mm3": 82.53827,
+      "volume_mm3": 83.67584,
       "bbox": [
         [
           -3.95,

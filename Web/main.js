@@ -29,6 +29,8 @@ $('downloads').addEventListener('click',async e=>{
   setTimeout(()=>URL.revokeObjectURL(url),60000)
  }catch{tell('暂时无法下载，请从 GitHub 仓库获取 '+link.download)}
 });
+$('compareActual').href=$('battery.bin')?'A3_real.html':'audit.html';
+$('compareActual').title=$('battery.bin')?'按照片叠加核对':'查看实物照片对照数据';
 const artNames=['Li-ion','R39121','四向回收','PSE','PCT','KC','CE','BIS','WEEE','UR','UKCA'];
 function chooseArt(i){
  each('#list button',(b,j)=>b.classList.toggle('active',i===j));
@@ -39,7 +41,7 @@ meta.art.forEach(([,svg],i)=>{let b=document.createElement('button');b.dataset.i
 chooseArt(0);$('atlas').onclick=()=>$('art').showModal();$('quit').onclick=()=>$('art').close();
 $('art').onclick=e=>{const b=$('art').getBoundingClientRect();if(e.clientX<b.left||e.clientY<b.top||e.clientX>b.right||e.clientY>b.bottom)$('art').close()};
 const groups=[['外壳组件','box','#516578'],['左电芯','cell','#68922d'],['右电芯','cell','#68922d'],['FPC 与触点','fpc','#a16b2f'],['主板与插座','pcb','#08766e'],['连续支架','holder','#556577'],['镍片组件','link','#77828e']];
-const names={'01':'前壳 · 导向槽','02':'后壳 · 插孔','03':'顶部铝片','04':'周向密封圈',P1:'圆触点 1',P2:'圆触点 2',P3:'长圆触点 1',P4:'长圆触点 2',F01:'折返软板 FPC',F02:'FR4 补强板',F05:'定位圆点',J1:'插座绝缘体',J2:'插孔内衬',J3:'插座中心针',R01:'主板 PCB · U 形槽',R04:'定位点 1',R05:'定位点 2',R08:'金属罩与弹舌',R09:'插座焊脚 1',R10:'插座焊脚 2',T01:'主板遮挡区包络',T02:'内侧可见器件组',W01:'连续支架与四压头',L1:'开槽跨接片与 B1',L2:'正极圆头引片',L3:'负极错台引片',L4:'软板正极连接片',L5:'正极搭接段',L6:'KT15 包覆段'};
+const names={'01':'前壳 · 导向槽','02':'后壳 · 插孔','03':'顶部铝片','04':'周向密封圈',P1:'圆触点 1 · 直焊铜块',P2:'圆触点 2 · 直焊铜块',P3:'长圆触点 1 · 直焊铜块',P4:'长圆触点 2 · 直焊铜块',F01:'折返软板 FPC',F02:'FR4 补强板',F05:'定位圆点',J1:'插座绝缘体',J2:'插孔内衬',J3:'插座中心针',R01:'主板 PCB · U 形槽',R04:'定位点 1',R05:'定位点 2',R08:'金属罩与弹舌',R09:'插座焊脚 1',R10:'插座焊脚 2',T01:'主板遮挡区包络',T02:'内侧可见器件组',W01:'连续支架与四压头',L1:'开槽跨接片与 B1',L2:'正极圆头引片',L3:'负极错台引片',L4:'软板正极连接片',L5:'正极搭接段',L6:'KT15 包覆段'};
 function partName(id){
  if(names[id])return names[id];let n=+id.slice(1);
  if(id[0]==='C')return ['电芯钢壳','热缩套膜','底部圆片','端子垫圈','冲压端子','卷边','环形绝缘片','套膜折边'][id[2]-1];
@@ -48,7 +50,8 @@ function partName(id){
 const presets=[
  ['爆炸总览',null,[.15,.29,1]],['触点与导槽',null,[.38,.26,1]],['图 07 铭牌',null,[0,0,-1]],['产品图铭牌',null,[0,0,-1]],['裸电池组','EFJKWH',[.4,.25,1]],['连续支架','W',[.95,.38,1]],['板件与支架','JKW',[1,.32,.6]],['FPC 与补强','J',[-.8,.38,-.5]],['镍片与焊印','H',[.38,.6,-1]],['充电插孔端','EFJKWH',[0,1,-.03]],['铝片端镍片','EFJKWH',[0,-1,.03]],['两半壳内侧','A',[.08,.25,1]],['去除顶片','A',[-.02,-1,.23]],['主板正面','K',[.06,.1,-1]],['支架与电芯','WEF',[.56,-.68,1]],['排线与主板焊区','JK',[.61,.29,-1],[0,35,-7,20,16]],['主板压头','JKWH',[.27,.36,-1],[-1,52,-7.6,12,10]],['软板压头','JKWH',[-.48,.4,1],[-.74,42.8,7.8,9,8]],['插座外罩','K',[.45,.42,-1],[0,61.75,-7.6,14,14]],['FPC 丝印','JW',[0,0,1],[0,36.9,7.8,19,8.5]],['主板丝印','K',[0,0,-1],[0,40,-7.7,50,11]],['正面','',[0,0,1]],['背面','',[0,0,-1]],['左侧','',[-1,0,0]],['右侧','',[1,0,0]],['插孔端面','',[0,1,.001]],['贴片端面','',[0,-1,.001]],['沉板插座背面','K',[.55,.62,1],[0,62,-7.3,13,15]],['PCB 通槽','K',[.34,.41,1],[0,61.8,-7.3,12,15]],
  ['四孔台斜面','A',[.40,-.39,-1],[.5,58.8,7.8,17,21]],['插座限位筋','A',[.48,-.39,1],[0,60.1,-8.6,16,17]],
- ['二维码与编号','A',[0,0,-1],[6.15,6.26,-10.25,11,9]]];
+ ['二维码与编号','A',[0,0,-1],[6.15,6.26,-10.25,11,9]],
+ ['四块直焊铜触点','J',[1.34,.34,1],[.25,55.16,8.12,12,17]]];
 let renderer,cam,orbit,scene,builtin,parts=[],groupDefs=groups,materialPairs=[],welds=[],selection=null,original=true,split=1,mode=1,pose=0,animation,frameId,scale=1,readied=false;
 let expanded=new Set([0]),showLabels=true,transparent=false,showWeld=false,roll=false,altLabel=true,dragging=false;
 const width=()=>stage.clientWidth,height=()=>stage.clientHeight;
@@ -72,7 +75,7 @@ async function loadModel(){
    const i=list.length,row=meta.rows[i],id=row[2].split(' ')[0],key=row[1][0];
    let box=new T.Box3(V(+row[5],+row[7],-row[9]),V(+row[8],+row[10],-row[6]));
    let a=objectPart(i,t,child,{box,id,key,row,name:partName(id),color:row[4],dims:[5,6,7].map(j=>row[j+3]-row[j])});
-   a.p.scale.setScalar(1000);
+   a.p.scale.setScalar(1000);indexPart(a);
    a.p.traverse(o=>{if(!o.isMesh)return;
     if(i===1&&o.material.map){const old=o.material,m=old.clone();m.map=plate;m.normalMap=m.roughnessMap=m.metalnessMap=null;m.roughness=.52;m.metalness=.02;materialPairs.push([o,m,old])}
     if(key==='H'&&row[3]==='link'){o.material=o.material.clone();o.material.color.set('#a7b1ba');o.material.metalness=.51;o.material.roughness=.46}
@@ -168,7 +171,7 @@ function lighting(){
  if(close)inspection.position.set(...(pose===29?[.41,-1,-.55]:[1,-.85,.4]));
  renderer.toneMappingExposure=close?1.6:(pose===11?1.38:.98)
 }
-function draw(){if(!frameId)frameId=requestAnimationFrame(()=>{frameId=0;lighting();renderer.render(scene,cam);callouts()})}
+function draw(){if(!frameId)frameId=requestAnimationFrame(()=>{frameId=0;lighting();if(probing){scene.updateMatrixWorld();cam.updateMatrixWorld();drawPicks()}renderer.render(scene,cam);callouts()})}
 let highlights=[];
 function restore(){for(const [o,m] of highlights){for(const temp of [].concat(o.material))temp.dispose();o.material=m}highlights=[]}
 function decorate(){
@@ -230,7 +233,7 @@ function info(){
  const el=$('details'),m=getMembers(selection),item=typeof selection==='number'?m[0]:null;
  $('context').hidden=!m.length;
  if(!m.length){
-  el.innerHTML=original?'<div class="meta">HASSELBLAD　/　X SERIES</div><h2>VHB1 · 3400 mAh</h2><b>42.30 × 21.80 × 68.40 mm</b><p>依据实物影像复原。部分内部尺寸为估计值。</p><span class="chip">7 组装配</span><span class="chip">A3.2</span>':'<div class="meta">LOCAL MODEL</div><h2>'+escape($('filename').textContent)+'</h2><p>文件仅在本地读取。STL 和 OBJ 按毫米解释，GLB 按米转换。爆炸方向由零件中心估算。</p>';return
+  el.innerHTML=original?'<div class="meta">HASSELBLAD　/　X SERIES</div><h2>VHB1 · 3400 mAh</h2><b>42.30 × 21.80 × 68.40 mm</b><p>依据实物影像复原。部分内部尺寸为估计值。</p><span class="chip">7 组装配</span><span class="chip">A3.3</span>':'<div class="meta">LOCAL MODEL</div><h2>'+escape($('filename').textContent)+'</h2><p>文件仅在本地读取。STL 和 OBJ 按毫米解释，GLB 按米转换。爆炸方向由零件中心估算。</p>';return
  }
  let name=item?item.name:groupDefs[m[0].t][0],box=new T.Box3();m.forEach(a=>box.union(a.box));
  let dims=item?item.dims:box.getSize(V()).toArray().map(n=>n/scale);
@@ -313,6 +316,7 @@ $('play').onclick=()=>{
 };
 function swap(list,built){
  stop();restore();for(const a of parts){scene.remove(a.node);if(!original)a.node.traverse(m=>{if(m.isMesh){m.geometry.dispose();for(const mat of [].concat(m.material)){mat.map?.dispose();mat.dispose()}}})}
+ if(probing)setProbe(false);$('inspect').disabled=!built;
  original=built;parts=list;if(built)scale=1;
  groupDefs=original?groups:[['本地模型','group','#10766d']];
  for(let a of parts)scene.add(a.node);options();choose(original?0:1)
@@ -339,6 +343,111 @@ document.addEventListener('keydown',e=>{
  let k=e.key.toLowerCase();if(k==='escape'){select(null);if(small())popup(false);$('dl').open=false}
  if(k==='f')selection!==null?focusPart():frame();if(k==='r')$('home').click();if(k==='h'&&selection!==null)$('hide').click()
 });
+// Face numbers are local to the indexed A3 STEP. The two picks always use the assembly frame.
+let probing=false,picks=[],patch=null,activeFace=null;
+const kindCN={PLANE:'平面',CYLINDER:'圆柱面',CONE:'锥面',SPHERE:'球面',TORUS:'环面',BSPLINE:'样条曲面',REVOLUTION:'旋转面'};
+const toWorldAxes=([x,y,z])=>V(x,z,-y),toCAD=v=>[v.x,-v.z,v.y];
+function indexPart(a){
+ a.prims=[];
+ const d=meta.map[a.id];
+ a.p.traverse(o=>{if(!o.isMesh)return;
+  const i=a.prims.length;
+  if(d.p[i]?.at(-1)?.[0]*3!==o.geometry.index.count)throw Error(a.id+' 三角面索引不一致');
+  o.userData.prim=i;a.prims.push(o)
+ });
+ if(a.prims.length!==d.p.length)throw Error('网格分组不一致')
+}
+function clearPatch(){
+ if(patch){scene.remove(patch);patch.geometry.dispose();patch.material.dispose();patch=null}
+ activeFace=null
+}
+function paintFace(a,n,center=false){
+ clearPatch();
+ const db=meta.map[a.id],f=db.f[n-1];
+ let mi=db.p.findIndex(block=>block.some(r=>r[1]===n)),block=db.p[mi],ri=block.findIndex(r=>r[1]===n);
+ let o=a.prims[mi],start=ri?block[ri-1][0]*3:0,end=block[ri][0]*3;
+ const pos=o.geometry.attributes.position,idx=o.geometry.index.array.subarray(start,end),src=new Float32Array(idx.length*3);
+ for(let i=0;i<idx.length;i++)src.set(pos.array.subarray(idx[i]*3,idx[i]*3+3),i*3);
+ const geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(src,3));geo.computeBoundingBox();
+ patch=new T.Mesh(geo,new T.MeshBasicMaterial({color:0x00ddbd,depthWrite:false,depthTest:false,side:T.DoubleSide,opacity:.52,transparent:true}));
+ patch.matrixAutoUpdate=false;patch.renderOrder=9000;scene.add(patch);activeFace={a,n,o};
+ $('partId').value=a.id;$('faceId').max=db.f.length;$('faceId').value=n;$('faceTotal').textContent='/ '+db.f.length;
+ const basis=meta.basis[a.id];
+ $('prop').innerHTML='<b>'+escape(f[4]||basis[0])+'</b>　'+(kindCN[f[0]]||f[0])+(f[1]?' · '+(f[0]==='TORUS'?'小半径 ':'R ')+f[1]+' mm':'')+'<br>面积 '+Number(f[2].toPrecision(6))+' mm² · '+f[3].length+' 顶点';
+ const note=meta.explain[a.id]?.[n]||basis.slice(1);
+ $('source').textContent='参照 '+note[0]+'。'+note[1];
+ $('auditLink').href=($('battery.bin')?'A3_audit.html':'audit.html')+'#'+a.id+'.'+n;
+ if(center){
+  if(!a.node.visible){a.node.visible=true;layout();tree()}
+  o.updateWorldMatrix(true,false);let b=geo.boundingBox.clone().applyMatrix4(o.matrixWorld),size=Math.max(b.getSize(V()).length()*1.4,.35);
+  frame(null,[a],[...b.getCenter(V()).toArray(),size,size])
+ }
+ draw()
+}
+function drawPicks(){
+ if(!probing)return;
+ if(patch){patch.matrix.copy(activeFace.o.matrixWorld);patch.matrixWorldNeedsUpdate=true;patch.visible=activeFace.a.node.visible}
+ for(let i=0;i<2;i++){
+  let item=picks[i],el=$('dot'+i);el.hidden=!item?.a.node.visible;
+  if(el.hidden)continue;
+  const v=item.v.clone().add(item.a.p.position).applyMatrix4(item.a.node.matrixWorld).project(cam);
+  el.style.left=(v.x+1)*50+'%';el.style.top=(1-v.y)*50+'%';
+ }
+}
+function showPoints(){
+ const fmt=v=>v.map(x=>x.toFixed(3)).join('　');
+ $('measure').innerHTML=picks.map(({a,v,n,sn},i)=>'<div><b>'+('AB'[i])+'</b> '+a.id+' · '+(sn?'顶点 '+sn:'面 '+n)+'<br>'+fmt(toCAD(v))+'</div>').join('')+
+ (picks.length===2?'<strong>装配距离 '+picks[0].v.distanceTo(picks[1].v).toFixed(3)+' mm</strong>':'');
+ $('tip').textContent=picks.length?'X　Y　Z　/　mm · '+(picks.length===1?'再取一点测距':'再点开始新测量'):'点表面取两点，或按面号查找。青色高亮可透视。';
+ draw()
+}
+function probeHit(h){
+ const a=parts[h.object.userData.ix],db=meta.map[a.id];
+ const n=db.p[h.object.userData.prim].find(row=>h.faceIndex<row[0])[1];
+ const v=a.node.worldToLocal(h.point.clone()).sub(a.p.position);
+ let sn=0;
+ if($('snap').checked){
+  let min=Infinity;
+  for(let id of db.f[n-1][3]){
+   const dist=v.distanceTo(toWorldAxes(db.v[id-1]));if(dist<min){sn=id;min=dist}
+  }
+  if(sn)v.copy(toWorldAxes(db.v[sn-1]))
+ }
+ if(picks.length===2)picks=[];
+ picks.push({a,v,n,sn});paintFace(a,n);showPoints()
+}
+function setProbe(state){
+ probing=original&&state;clearPatch();picks=[];
+ $('inspector').hidden=!probing;$('inspect').classList.toggle('active',probing);$('inspect').setAttribute('aria-pressed',String(probing));
+ $('mount').classList.toggle('probing',probing);$('prop').textContent='';$('source').textContent='';
+ $('dot0').hidden=$('dot1').hidden=true;
+ if(probing){
+  const a=typeof selection==='number'?parts[selection]:visible()[0]||parts[0];
+  $('partId').innerHTML=parts.map(p=>'<option value="'+p.id+'">'+p.id+' · '+meta.basis[p.id][0]+'</option>').join('');
+  $('auditLink').href=($('battery.bin')?'A3_audit.html':'audit.html')+'#'+a.id;
+  $('partId').value=a.id;$('faceId').value=1;$('faceId').max=meta.map[a.id].f.length;$('faceTotal').textContent='/ '+$('faceId').max;
+  select(null);showPoints()
+ }
+ draw()
+}
+function browseFace(step=0){
+ const a=parts.find(p=>p.id===$('partId').value),count=meta.map[a.id].f.length;
+ const n=clamp(Math.trunc(Number($('faceId').value)||1),1,count);
+ paintFace(a,(n-1+step+count)%count+1,true)
+}
+$('inspect').onclick=()=>{if(readied&&original)setProbe(!probing)};
+$('leaveProbe').onclick=()=>setProbe(false);
+$('resetProbe').onclick=()=>setProbe(true);
+$('partId').onchange=()=>{$('faceId').value=1;browseFace()};
+$('faceId').onkeydown=e=>{if(e.key==='Enter')browseFace()};
+$('prevFace').onclick=()=>browseFace(-1);$('nextFace').onclick=()=>browseFace(1);$('jumpFace').onclick=()=>browseFace();
+function probeHash(){
+ const m=location.hash.match(/^#face=([A-Z0-9]+)\.(\d+)$/);
+ if(!m||!Object.hasOwn(meta.map,m[1])||!meta.map[m[1]].f[+m[2]-1])return;
+ choose(1);setProbe(true);
+ const a=parts.find(a=>a.id===m[1]);parts.forEach(p=>p.node.visible=p===a);layout();tree();decorate();paintFace(a,+m[2],true)
+}
+
 function pickSetup(){
  const canvas=renderer.domElement,ray=new T.Raycaster();let down=null;
  canvas.addEventListener('pointerdown',e=>{stop();down=[e.clientX,e.clientY]});
@@ -347,7 +456,8 @@ function pickSetup(){
  canvas.addEventListener('pointerup',e=>{
   dragging=false;draw();if(!down||e.button!==0)return;down=null;
   let b=canvas.getBoundingClientRect();ray.setFromCamera(new T.Vector2((e.clientX-b.left)*2/b.width-1,1-(e.clientY-b.top)*2/b.height),cam);
-  let hits=ray.intersectObjects(visible().map(a=>a.node),true);let h=transparent?hits.find(h=>parts[h.object.userData.ix].key!=='A')||hits[0]:hits[0];
+  let hits=ray.intersectObjects(visible().map(a=>a.node),true);if(probing)hits=hits.filter(x=>x.object.userData.prim!==undefined);let h=transparent?hits.find(h=>parts[h.object.userData.ix].key!=='A')||hits[0]:hits[0];
+  if(probing){if(h)probeHit(h);return}
   select(h?.object.userData.ix??null,true);
  });
  canvas.addEventListener('dblclick',()=>selection!==null?focusPart():frame())
@@ -363,7 +473,11 @@ async function init(){
  }
  useOrbit(V(0,1,0));renderer.setSize(width(),height());builtin=await loadModel();swap(builtin,true);pickSetup();
  new ResizeObserver(()=>{renderer.setSize(width(),height());layout();if(cam.zoom===1)frame(null,visible(),presets[pose]?.[3]);else adjust()}).observe(stage);
- function byHash(){const h=({label:2,fpc:19,jack:27,slot:28,slope:29,ribs:30,qr:31})[location.hash.slice(1)];if(original&&Number.isInteger(h))choose(h)}
+ function byHash(){
+ if(original&&location.hash==='#inspect'){choose(29);setProbe(true);paintFace(parts[0],meta.map["01"].f.findIndex(f=>f[4]==="端部坡面")+1);return}
+ if(original&&location.hash.startsWith('#face=')){probeHash();return}
+ if(probing)setProbe(false);
+ const h=({label:2,fpc:19,jack:27,slot:28,slope:29,ribs:30,qr:31,copper:32})[location.hash.slice(1)];if(original&&Number.isInteger(h))choose(h)}
  window.addEventListener('hashchange',byHash);byHash();
  readied=true;loading();window.modelLoaded=true
 }

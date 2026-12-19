@@ -1,16 +1,16 @@
-Original 94 94 [] 24908.07980251117 1.2390280589217462
+Original 94 94 [] 24901.715419659882 2.088841438088399
 Range BoundBox (-21.15, -10.9, -1.18794e-15, 21.15, 10.9, 68.4)
+P1  直焊铜块 · 平底与正面圆角 Volume 2.088841438088399
+P2  直焊铜块 · 平底与正面圆角 Volume 2.088841438088399
+P3  直焊铜块 · 平底与正面圆角 Volume 5.2200059718945315
+P4  直焊铜块 · 平底与正面圆角 Volume 5.2200059718945315
 03  顶部铝片 · 含粘接占位 Volume 486.39033001669634
-04  周向密封圈 Volume 73.77382071093892
+04  周向密封圈 Volume 73.77382071093903
 J1  绝缘座 Volume 28.75205676578424
 J2  内衬 Volume 4.5867998870666185
 J3  中心针  ·  针头圆角 Volume 2.095533293670856
-02  后壳及定位筋 Volume 3983.2214536919537
-01  正面壳体 · 内腔与四孔 Volume 3686.0906993071108
-P1 一体触点 Volume 1.482880051489712
-P2 一体触点 Volume 1.482880051489712
-P3 一体触点 Volume 3.3410845852958415
-P4 一体触点 Volume 3.3410845852958415
+01  正面壳体 · 内腔与四孔 Volume 3684.3718170948514
+02  后壳及定位筋 Volume 3983.221453691968
 CL1  Steel can with rolled neck Volume 16394.80666636287
 CL2  Heat shrink jacket Volume 388.0199619090545
 CL3  Bottom disc Volume 27.297866868874074
@@ -20,14 +20,14 @@ CL6  Rolled lip Volume 13.99561561552727
 CL7  Annular end insulator Volume 27.061845622433424
 CL8  Jacket end return Volume 5.158776623896273
 CR1  Steel can with rolled neck Volume 16394.806666362874
-CR2  Heat shrink jacket Volume 388.0199619090453
+CR2  Heat shrink jacket Volume 388.0199619090433
 CR3  Bottom disc Volume 27.29786686887236
 CR4  Terminal gasket Volume 70.86511283213915
 CR5  Pressed terminal Volume 28.94015250997091
 CR6  Rolled lip Volume 13.995615615527356
 CR7  Annular end insulator Volume 27.06184562243341
 CR8  Jacket end return Volume 5.158776623896209
-F01  DJ27-CON-R0D folded FPC Volume 82.53826905492762
+F01  DJ27-CON-R0D folded FPC Volume 83.67584355739173
 F02  FR4 drilled stiffener Volume 183.45456029655597
 F05  Registration dot Volume 0.05670574739729534
 F10  Matrix pad Volume 0.0008758257663383788
@@ -54,11 +54,11 @@ F30  B positive via array Volume 0.0008758257663383781
 F31  B positive via array Volume 0.0008758257663383781
 F32  B positive via array Volume 0.0008758257663383781
 F33  B positive via array Volume 0.0008758257663383782
-D1  Flex solder fillet Volume 2.077488500139709
-D2  Flex solder fillet Volume 2.077488500139708
-D3  Flex solder fillet Volume 2.077488500139709
-D4  Flex solder fillet Volume 2.077488500139548
-D5  Flex solder fillet Volume 2.0774885001396655
+D1  Flex solder fillet Volume 2.0774885001397085
+D2  Flex solder fillet Volume 2.077488500139709
+D3  Flex solder fillet Volume 2.0774885001396193
+D4  Flex solder fillet Volume 2.0774885001395975
+D5  Flex solder fillet Volume 2.0774885001396712
 M01  Visible component envelope Volume 0.20186768195737834
 M02  Visible component envelope Volume 0.23933025452073114
 M03  Visible component envelope Volume 0.19793514671592016
@@ -70,13 +70,13 @@ M08  Visible component envelope Volume 0.3408517564120277
 M09  Visible component envelope Volume 0.3408517564120277
 M10  Visible component envelope Volume 0.3408517564120269
 M11  Visible component envelope Volume 0.34085175641202625
-R01  DJ27-R0D PCB Volume 243.77982878266238
+R01  DJ27-R0D PCB Volume 243.6243087826625
 R04  Fiducial Volume 0.020527166398555556
 R05  Fiducial Volume 0.020527166398555563
 R08  Shield with spring tongue and side rebates Volume 83.25432510954082
 R09  Jack solder foot Volume 1.244549144065744
 R10  Jack solder foot Volume 1.2445491440657444
-T01  PCB inward masked area Volume 122.28606114690565
+T01  PCB inward masked area Volume 122.0567411469057
 T02  PCB partial visible cluster Volume 4.946430387544328
 V01  Plated barrel Volume 0.03470142926576353
 V02  Plated barrel Volume 0.034701429265763514
@@ -87,24 +87,26 @@ V06  Plated barrel Volume 0.034701429265763514
 V07  Plated barrel Volume 0.034701429265763514
 V08  Plated barrel Volume 0.034701429265763514
 V09  Plated barrel Volume 0.034701429265763514
-W01  Twin saddle with four flared stakes Volume 2704.9759514360617
-L1  Slotted series bridge with B1 return Volume 38.64398503998042
+W01  Twin saddle with four flared stakes Volume 2702.172725757363
+L1  Slotted series bridge with B1 return Volume 38.64398503998043
 L2  Lower positive round pad and L return Volume 14.097284528621067
-L3  Lower negative round pad with jog Volume 20.075851350029165
+L3  Lower negative round pad with jog Volume 20.075851350029172
 L4  B positive FPC terminal Volume 3.13074936537671
 L5  Positive overlap Volume 1.781829555921543
 L6  Covered KT15 span - exterior only Volume 17.875609352757976
 Fillets 75 Sketches 42
 Guide radii [('Shoulder', 1.000364800790796), ('NeckA', 2.0000000787843106), ('NeckB', 2.0000000787843093), ('CamInside', 10.16233368988928), ('Tip', 0.2106370001128216), ('ReturnArc', 0.9346482687682612), ('HookUpper', 1.0000231533341681), ('HookLower', 1.0000231533341852), ('FootLower', 0.5000013335749304), ('FootUpper', 0.5000013335749308), ('Step', 0.400355965144105), ('CamOutside', 10.99964111315247)]
-PadRound 0.065 94 94 [] 24908.07980251117 1.2363067948671531
-HousingRound 0.45 94 94 [] 24907.68203354072 1.2390280589217462
-TrackRound 0.09 94 94 [] 24908.10399152094 1.2390280589217462
-TipRound 0.27 94 94 [] 24908.07980251117 1.2390280589217462
-SeatRound 0.04 94 94 [] 24908.08042186185 1.2390280589217462
+ContactLedgeRound 0.26 94 94 [] 24901.715419659882 2.088841438088399
+RampFlankRound 0.26 94 94 [] 24901.715419659882 2.088841438088399
+PadRound 0.065 94 94 [] 24901.715419659882 2.086120174033806
+HousingRound 0.45 94 94 [] 24901.317650237943 2.088841438088399
+TrackRound 0.09 94 94 [] 24901.73959880684 2.088841438088399
+TipRound 0.27 94 94 [] 24901.715419659882 2.088841438088399
+SeatRound 0.04 94 94 [] 24901.71603901057 2.088841438088399
 radius readback Shoulder 1.0253648007907958 1.0253648007907958
-Shoulder 94 94 [] 24907.994998715694 1.2390280589217462
+Shoulder 94 94 [] 24901.630106206874 2.088841438088399
 radius readback HookLower 1.0250231533341851 1.0250231533341851
-HookLower 94 94 [] 24908.09137352438 1.2390280589217462
+HookLower 94 94 [] 24901.72697281304 2.088841438088399
 radius readback FootUpper 0.5250013335749308 0.5250013335749308
-FootUpper 94 94 [] 24908.088869263964 1.2390280589217462
+FootUpper 94 94 [] 24901.724486412713 2.088841438088399
 PASS

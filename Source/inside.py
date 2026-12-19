@@ -43,8 +43,6 @@ def layout(P,I):
         return [(ya,za),(mid,(yb,zb))] if sign>0 else [(yb,zb),(mid,(ya,za))]
     throat=slab('yz',-C,C,[(flat,q),*blend(a1,1),*blend(a2,-1),(lip,t),(land,t),(land,q)])
     throat[0]='throat'
-    core=U(Z(-C,0,q,t,r0),Z(C,0,q,t,r0),throat)
-    cavity=U(core,B(-2.74,2.74,5.73,9.81,zj-.02,H-.85),B(-4.01,4.01,-8.02,-7,2.7,16.55))
     # Relief around the continuous raised strip. Profile in the X,d plane as seen inside the front shell.
     path=[(-C,1.20),(-4.11,1.20),(-4.11,20.77),((-3.684,21.802),(-2.65,22.23)),
           (-.68,22.23),((-.086,22.35),(.416,22.684)),(2.071,24.34),((2.39,24.82),(2.50,25.375)),(2.50,50.70),
@@ -56,14 +54,18 @@ def layout(P,I):
         if type(u[0])is tuple:seg.append([last,*u]);last=u[1]
         else:seg.append([last,u]);last=u
     recess=['profile',-9.35,-6.14,seg]
-    cavity=U(cavity,recess)
-    tailtools=[]
-    returns=[]
-    for k in range(4):
-        prefix='round' if k<2 else 'slot'
-        x=P[prefix+'_x']; zz=H-P[prefix+'_first_d']-(k%2)*P[prefix+'_pitch']
-        tailtools.append(Y(x,f-.055,-7.75,zz,1.03) if k<2 else B(x-1.03,x+1.03,f-.055,-7.75,zz-2.23,zz+2.23,1.02,'y'))
-        returns.append(U(Y(x,f,a-.042,zz,.48),Y(x,a-.045,a,zz,.79)))
+    # Roll the left contact ledge before trimming with both cylindrical seats.
+    # The two short edges on the narrow lip then seed the tangent flank chains.
+    # Coordinates are geometric selectors, never persistent edge indices.
+    from math import sqrt
+    pad=['edgeRoll','ContactLedgeRound',-4.11,flat,H-12,I['front_pad_edge_r'],U(throat,recess)]
+    trimmed=U(pad,Z(-C,0,q,t,r0),Z(C,0,q,t,r0))
+    throat_edge=C-sqrt(r0*r0-lip*lip)
+    core=['edgeRoll','RampFlankRound',throat_edge,lip,(t+a2[1]+inset)*.5,I['front_flank_r'],trimmed]
+    cavity=U(core,B(-2.74,2.74,5.73,9.81,zj-.02,H-.85),B(-4.01,4.01,-8.02,-7,2.7,16.55))
+    # Flat-back copper blocks contact the flex over the entire footprint.
+    # No separate stand-off, pedestal or solder thickness imposed.
+    assert abs(f-a)<1.e-6, 'Contact thickness must terminate on board_outer_y'
     for i,X in enumerate([-C,C]):
         g=('E  Cell L' if i==0 else 'F  Cell R')+' - NCR18650GA envelope'
         def loc(u,v):return (z+u,z+v) if i else (top-v,top-u)
@@ -120,12 +122,12 @@ def layout(P,I):
     assert jx<notch<v and 57.7<root_z<zj
     blank=U(B(-v,v,y,out,10.21,58.1,.19,'y'),B(-v,v,y,out,57.7,66.44,.16,'y'))
     slot=B(-notch,notch,y-.25,out+.25,root_z,67.44,I['jack_slot_root_r'],'y')
-    add(g,'R01  DJ27-R0D PCB','pcb',cut(blank,slot,B(-1.24,-.52,y-.12,out+.1,29.20,41.28,.115,'y'),
+    add(g,'R01  DJ27-R0D PCB','pcb',cut(blank,slot,B(-1.24,-.52,y-.12,out+.1,I['flex_joint_start_z']-4*I['flex_joint_pitch']-1.33,I['flex_joint_start_z']+1.31,.115,'y'),
       *[Y(x,y-.1,out+.1,zz,.94)for x,zz in loc],*[Y(x,y-.1,out+.1,zz,.148)for x,zz in vias]))
     for k,(x,zz) in enumerate(vias):
         add(g,'V%02d  Plated barrel'%(k+1),'gold',cut(U(Y(x,y-.01,out+.01,zz,.148),Y(x,out,out+.032,zz,.20),Y(x,y-.021,y,zz,.32)),Y(x,y-.1,out+.1,zz,.092)))
     for k,(x,zz)in enumerate(loc):
-        add(g,'R0%d  Fiducial'%(k+4),'legend',Y((1.47 if k else -2.58),out,out+.015,(21.75 if k else 52.7),.66))
+        add(g,'R0%d  Fiducial'%(k+4),'legend',Y((I['fid_far_x'] if k else I['fid_near_x']),out,out+.015,(I['fid_far_z'] if k else 52.7),.66))
     # Stamped shell with two rectangular windows, interrupted seam and tangs.
     tongue=U(B(-.79,-.49,9.20,9.98,63.25,65.86,.145,'y'),
               B(.49,.79,9.20,9.98,63.25,65.86,.145,'y'),
@@ -183,5 +185,6 @@ def layout(P,I):
         ribs.extend([lug(2.91,3.41,58.23,60.86,guide),lug(2.91,3.41,63.32,67.40,guide),u_lug])
     groups[g].sort(key=lambda a:a[0])
     front=next(n for n in groups if n[0]=='J');groups[front].sort(key=lambda a:a[0])
-    return dict(returns=returns,spots=spots,colors=colors,groups=groups,cavity=cavity,tailtools=tailtools,ribs=ribs)
+    return dict(spots=spots,colors=colors,groups=groups,cavity=cavity,ribs=ribs)
+
 

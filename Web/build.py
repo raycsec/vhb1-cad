@@ -8,7 +8,7 @@ docs=root/'docs'
 docs.mkdir(exist_ok=True)
 def lines(f):return list(csv.reader(open(f,encoding='utf-8-sig')))[1:]
 def read(f):return P(f).read_text(encoding='utf8')
-meta={'sources':json.loads(read('sources.json')),'rows':lines('cad/parts.csv' if local else root/'parts.csv'),'welds':lines('cad/welds.csv' if local else root/'Report/welds.csv'),'art':[[k,read((P("Marks") if local else cad/'Marks')/(k+'.svg'))]for k in ['Li-ion','R39121','BatteryReturn','PSE','PCT','KC','CE','BIS','WEEE','UR','UKCA']]}
+meta={'explain':json.loads(read(cad/'face_sources.json')),'map':json.loads(read(cad/'face_map.json')),'basis':json.loads(read(cad/'part_sources.json')),'sources':json.loads(read('sources.json')),'rows':lines('cad/parts.csv' if local else root/'parts.csv'),'welds':lines('cad/welds.csv' if local else root/'Report/welds.csv'),'art':[[k,read((P("Marks") if local else cad/'Marks')/(k+'.svg'))]for k in ['Li-ion','R39121','BatteryReturn','PSE','PCT','KC','CE','BIS','WEEE','UR','UKCA']]}
 P('meta.json').write_text(json.dumps(meta,ensure_ascii=False),encoding='utf8')
 subprocess.run(['node','node_modules/esbuild/bin/esbuild','main.js','--bundle','--minify','--outfile=viewer.bundle.js'],check=True)
 occt=P('node_modules/occt-import-js/dist')

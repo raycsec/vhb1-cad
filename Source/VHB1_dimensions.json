@@ -14,7 +14,7 @@
   "hook_vertical_offset": 0.0,
   "pad_recess": 0.16,
   "pad_gap": 0.045,
-  "pad_thickness": 0.38,
+  "pad_thickness": 0.64,
   "round_x": -1.65,
   "round_first_d": 11.665,
   "round_pitch": 3.2,

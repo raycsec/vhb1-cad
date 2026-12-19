@@ -5,6 +5,8 @@
 <header>
   <div class="brand"><svg viewBox="0 0 38 38" width="36" height="36" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#08756d"/><g fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13.5 19 7l12 6.5L19 20Z M7 19l12 6.5L31 19 M7 24.5 19 31l12-6.5"/></g></svg><b>VHB1</b><span>三维装配浏览器</span></div>
   <div class="header-tools">
+   <a id="compareActual" target="_blank" rel="noopener"><i data-i="fit"></i><span>实物核对</span></a>
+   <button id="inspect" title="逐面点检与装配测距" aria-pressed="false"><i data-i="weld"></i><span>点检</span></button>
    <button id="atlas" title="铭牌图形"><i data-i="stamp"></i><span>铭牌图形</span></button>
    <button id="open" title="在本机打开 STEP、GLB、OBJ 或 STL"><i data-i="load"></i><span>打开文件</span></button><input type="file" hidden accept=".stp,.step,.obj,.glb,.stl" id="file">
    <details id="dl"><summary class="main" title="下载 VHB1 文件"><i data-i="down"></i><span>下载模型</span><i data-i="more"></i></summary><div class="menu" id="downloads"></div></details>
@@ -29,6 +31,13 @@
    <label class="preset raised"><i data-i="camera"></i><span id="selname">预设视角</span><i data-i="more"></i><select id="views" aria-label="预设视角"></select></label>
   </div>
   <div id="local" hidden><span id="filename"></span><button id="back"><i data-i="back"></i>返回 VHB1</button></div>
+  <div id="dot0" class="probeDot" hidden>A</div><div id="dot1" class="probeDot" hidden>B</div>
+  <section id="inspector" class="raised" hidden aria-label="几何点检">
+   <div class="probeRow"><b>几何点检</b><label><input type="checkbox" id="snap">吸附本面顶点</label><button id="resetProbe">清除</button><button id="leaveProbe" title="退出点检"><i data-i="x"></i></button></div>
+   <div class="probeRow"><select id="partId" aria-label="零件编号"></select><button id="prevFace" title="上一面">‹</button><input id="faceId" type="number" min="1" aria-label="面号"><span id="faceTotal"></span><button id="nextFace" title="下一面">›</button><button id="jumpFace">定位</button></div>
+   <div id="prop"></div><div id="measure" aria-live="polite"></div><div id="tip"></div>
+   <div id="source"></div><small>坐标取自模型，实物未实测。<a id="auditLink" target="_blank" rel="noopener">查面、棱和顶点 ↗</a></small>
+  </section>
   <div id="side" class="raised">
     <button id="home" title="重置场景（R）"><i data-i="home"></i></button><button id="fit" title="适合窗口（F）"><i data-i="fit"></i></button>
     <hr><button id="plus" title="放大"><i data-i="plus"></i></button><button id="minus" title="缩小"><i data-i="minus"></i></button>

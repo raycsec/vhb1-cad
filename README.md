@@ -1,4 +1,4 @@
-# Hasselblad VHB1 • A3.2
+# Hasselblad VHB1 • A3.3
 
 哈苏 X 系列 3400 mAh 电池的独立机械复原。模型覆盖四件外壳、两节圆柱电芯、连续支架、软板与补强、主板、插座和镍片。设计依据包括多视角商品照、维修样件和公开规格。没有原厂机械图或 CT 数据。
 
@@ -10,14 +10,26 @@
 
 
 
-## A3.2 局部复核
+## 实物对照与三维点检
+
+[实物偏差表与逐面索引](https://raycsec.github.io/vhb1-cad/audit.html) · [前壳斜面点检](https://raycsec.github.io/vhb1-cad/?v=33#inspect) · [直焊铜块](https://raycsec.github.io/vhb1-cad/?v=33#copper)
+
+* 前壳四孔台的坡脚和坡顶用轴向圆弧连接，两侧及平台轮廓用独立滚圆特征。改动 FreeCAD 中的 `ContactLedgeRound` 和 `RampFlankRound` 可分别调半径。坡面轴向圆弧在 `InnerSlope` 中。图 06 和图 13 的坡边位置有差异，现有影像不能确定标称半径。
+* 依据持有人说明，P1 至 P4 为直接焊在软板上的平底铜块。厚度由触面 Y = −8.44 与软板 Y = −7.80 推得 0.64 mm。未分出单独的焊层，金色来自照片，镀层成分未知。孔壁与铜块单侧设计间隙 0.045 mm。
+* 图 01、03、04、05、11 用于调整主板圆标及排线焊点位置。图 02、10 留作本轮交叉检查。远端圆标的图像偏差分别由 13.45、8.28 px 降至 0.95、2.02 px。图 02 首焊点仍差 17.15 px。板边判读、锡面反光和透视均会影响结果。
+* [实物与投影逐点表](Report/real_samples.csv) · [分部位偏差](Report/real_summary.csv) · [主板调整前后](Report/board_before_after.csv) · [坡面亮度剖线](Report/slope_refs33.csv) · [内壁参照点](Report/wall_refs33.csv)。坐标按原图左上角起算，向右、向下为正。产品图含渲染素材，维修照片跨批次，重复角度和拟合点不计作独立精度证明。
+* [分件依据](Report/per_part.csv) · [面](Report/faces.csv) · [棱](Report/edges.csv) · [顶点](Report/vertices.csv) · [间距](Report/clearances.csv)。索引针对本版无字 STEP。CAD 检测结果用于判断文件和配合，只有照片对位记录可用于评价外观差异。
+
+![直焊铜块近景](Renders/copper.png)
+
+## A3.3 局部复核
 
 [沉板插座背面](https://raycsec.github.io/vhb1-cad/#jack) · [PCB 通槽](https://raycsec.github.io/vhb1-cad/#slot) · [前壳斜面](https://raycsec.github.io/vhb1-cad/#slope) · [后壳限位筋](https://raycsec.github.io/vhb1-cad/#ribs) · [码区特写](https://raycsec.github.io/vhb1-cad/#qr)
 
 | 部位 | 复原结果与依据 |
 |---|---|
 | R01 沉板插座 | 根据图 02、04、11 和沉板安装方式去掉旧版背板及推定的 R07 焊接条。保留 R09、R10 两只尾脚，编号不作重排。主板组共 36 件。板厚 0.60 mm，U 槽宽 5.46 mm。4 个横截面均无板材横跨插座背部。 |
-| 前壳 | 图 06、12、13 可见四孔平台前端的斜面。按图 06 的长度比例估计导入段长 2.60 mm，依相邻壁面高差 1.47 mm 得到约 29.5°，两端过渡半径估为 0.20 mm。 |
+| 前壳 | 图 06、12、13 可见四孔平台前端的斜面。按图 06 的长度比例估计导入段长 2.60 mm，依相邻壁面高差 1.47 mm 得到约 29.5°，两端按 R0.40 mm 过渡，长边和两侧按 R0.30 mm 滚圆，半径未实测。 |
 | 后壳 | 根据图 05、10、13 分开处理低导筋、外侧 U 形耳、弧形止挡、横筋和中央短筋。对应高度分别取 0.45、1.25、1.10、0.65、0.50 mm。影像支持高低关系，高度为估计值。 |
 | 二维码 | 图 07 码区采用产品图样件编号 11BXK84 / D76003A。二维码约 4.48 mm 见方，中心为 (5.098, 10.250, 6.252) mm。两版材质及独立近景均已回读。 |
 
@@ -37,7 +49,7 @@
 | [A3.step](A3.step) | 直接编辑、装配与测量 |
 | [A3_marked.step](A3_marked.step) | 后壳带主要字样浅刻，深度为表现值 |
 | [A3_PBR.glb](A3_PBR.glb) | 自绘丝印、多语言铭牌、材料和细纹 |
-| [A3_view.html](A3_view.html) | 下载后在支持 WebGL 2 的浏览器离线打开，32 个预设，支持分组和逐件操作 |
+| [A3_view.html](A3_view.html) | 下载后在支持 WebGL 2 的浏览器离线打开，33 个预设，支持分组和逐件操作 |
 | [Shell](Shell) | 前壳、后壳、顶部铝片、密封圈、拆盖及合盖状态 |
 | [Parts](Parts) | 独立支架、FPC 与补强、主 PCB、镍片 |
 | [尺寸依据](Report/parameters.csv) · [零件明细](parts.csv) | 外形、内腔、支架、板件、折弯和压头参数 |
@@ -76,7 +88,7 @@ CAD 单位为毫米，glTF 使用米。原点在顶部贴片外表面中心，+Z
 2. Python 3.13 与 build123d 0.13.0 下执行 `python assembly.py` 生成 STEP、零件表、焊印表和原生建模所需的中间文件。刻字使用 Arial，缺少该字体时可能发生字体替换。
 3. 使用 FreeCAD 1.1.4 的 FreeCADCmd 依次运行 `native.py`、`gui.py`、`testfeatures.py`。第二步需要可用的 FreeCAD GUI 库。原生文档有 42 个草图与 75 个圆角特征，部分截面圆弧需改草图半径。修改参数后重新检查相邻实体与相切关系。
 4. 执行 `python check.py A3.step A3_marked.step` 和 `python sections.py`。另可用 `python seam.py` 导出贴合面，需 ezdxf、NumPy。
-5. [lettering.py](Source/lettering.py) 定义板面笔画，[artboards.py](Source/artboards.py) 生成两块板的图层。执行 `python marks.py` 写回两版铭牌，然后执行 `python surface.py` 生成 GLB，需 numpy、opencv-python、Pillow、resvg-py。使用 `npm ci` 和 `python packview.py` 可生成旧版分组视图 A3_classic.html。新版逐件查看器的生成流程见 [Web](Web)。Three.js 许可见 [Third-party notice](Source/ThreeJS-LICENSE.txt)。
+5. [lettering.py](Source/lettering.py) 定义板面笔画，[artboards.py](Source/artboards.py) 生成两块板的图层。执行 `python marks.py` 写回两版铭牌，然后执行 `python surface.py` 生成 GLB 和面索引。运行 `python catalog.py` 刷新依据，使用 `python verify_index.py`、`python clearances.py` 检查面对应和间距，需 numpy、opencv-python、Pillow、resvg-py。使用 `npm ci` 和 `python packview.py` 可生成旧版分组视图 A3_classic.html。新版逐件查看器的生成流程见 [Web](Web)。Three.js 许可见 [Third-party notice](Source/ThreeJS-LICENSE.txt)。
 
 在 Source 目录运行 `python socket_check.py`、`python shell_check.py` 可从生成的 STEP 复核槽口和内壁。执行 `python serial_layer.py` 可从 Label_07.svg 重建印刷层，需要 svgpathtools 和 ezdxf。
 

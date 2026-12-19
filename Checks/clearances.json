@@ -1,0 +1,8 @@
+{
+  "all_pairs": 4371,
+  "examined": 907,
+  "contact": 117,
+  "positive": 790,
+  "box_exclusion": 3464,
+  "min_nonzero_mm": 0.01
+}
