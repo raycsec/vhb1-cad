@@ -1,0 +1,76 @@
+{
+  "pitch_mm": 27,
+  "board": [
+    -16.8,
+    16.8,
+    -40.3,
+    35.5,
+    73.95,
+    77.45
+  ],
+  "gauge_pairs": 13,
+  "frame_check": {
+    "bad": [],
+    "booleans": 69,
+    "parts": 54
+  },
+  "cases": {
+    "LOCK": [
+      22,
+      22,
+      22
+    ],
+    "EJECT": [
+      19,
+      19,
+      19
+    ],
+    "OVER": [
+      19,
+      19,
+      19
+    ],
+    "SEAT": [
+      21,
+      21,
+      21
+    ],
+    "DOCK": [
+      14,
+      14,
+      14
+    ]
+  },
+  "LOCK_tool_pairs": 0,
+  "EJECT_tool_pairs": 7,
+  "OVER_tool_pairs": 5,
+  "SEAT_tool_pairs": 6,
+  "DOCK_tool_pairs": 3,
+  "dimensions": {
+    "G4_HUB": [
+      81.5,
+      48.6,
+      80.4
+    ],
+    "G4_EJECT_CENTER": [
+      81.5,
+      48.6,
+      84.9
+    ],
+    "G4_HUB_INSERT": [
+      81.5,
+      48.6,
+      79.4
+    ],
+    "G4_HUB_EMPTY": [
+      81.5,
+      48.6,
+      80.4
+    ]
+  },
+  "G4_HUB_parts": 369,
+  "G4_EJECT_CENTER_parts": 369,
+  "G4_FRAME_parts": 54,
+  "G4_HUB_INSERT_parts": 363,
+  "G4_HUB_EMPTY_parts": 345
+}

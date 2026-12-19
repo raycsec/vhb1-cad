@@ -1,0 +1,374 @@
+{
+ "source": "G4_DOCK.step",
+ "sha256": "00d91df5fb539c76f510bafbc57ff07ef93b641cf7335fb55b0046beb1e2197e",
+ "units": "mm",
+ "section_rays": 566,
+ "probe_centers_XZ": [
+  [
+   2.05,
+   61.255
+  ],
+  [
+   2.05,
+   59.015
+  ],
+  [
+   2.05,
+   51.255
+  ],
+  [
+   2.05,
+   49.015
+  ],
+  [
+   -1.65,
+   56.735
+  ],
+  [
+   -1.65,
+   53.535
+  ]
+ ],
+ "sections": [
+  {
+   "z": 2.81,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.331333,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 3.8,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.49,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 4.4,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.356364,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 4.95,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.111364,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 5.28,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 5.35,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 8.5,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 12.0,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 14.6,
+   "hits": {
+    "wall": 543,
+    "XM2": 23
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 15.41,
+   "hits": {
+    "wall": 539,
+    "XM2": 27
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 15.59,
+   "hits": {
+    "wall": 539,
+    "XM2": 27
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 16.4,
+   "hits": {
+    "wall": 543,
+    "XM2": 23
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 18.55,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 22.2,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 24,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 27.35,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 33.75,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 38.61,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 44.9,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 47.9,
+   "hits": {
+    "wall": 554,
+    "B07": 12
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 49.015,
+   "hits": {
+    "wall": 550,
+    "B07": 16
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 50.125,
+   "hits": {
+    "wall": 550,
+    "B07": 16
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 51.255,
+   "hits": {
+    "wall": 550,
+    "B07": 16
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 53.535,
+   "hits": {
+    "wall": 531,
+    "B07": 35
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 54.99,
+   "hits": {
+    "wall": 531,
+    "B07": 35
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 56.735,
+   "hits": {
+    "wall": 531,
+    "B07": 35
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 59.015,
+   "hits": {
+    "wall": 550,
+    "B07": 16
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 60.145,
+   "hits": {
+    "wall": 550,
+    "B07": 16
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 61.255,
+   "hits": {
+    "wall": 550,
+    "B07": 16
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 63.69,
+   "hits": {
+    "wall": 566
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 63.71,
+   "hits": {
+    "wall": 538,
+    "E91": 28
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 64.24,
+   "hits": {
+    "wall": 538,
+    "E91": 28
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 66.5,
+   "hits": {
+    "wall": 538,
+    "E91": 28
+   },
+   "min_gap": 0.0,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 68.38,
+   "hits": {
+    "wall": 538,
+    "E91": 28
+   },
+   "min_gap": 0.2751,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 69.98,
+   "hits": {
+    "wall": 538,
+    "E91": 28
+   },
+   "min_gap": null,
+   "wall_radial_min": 0.08
+  },
+  {
+   "z": 70.11,
+   "hits": {
+    "wall": 538,
+    "E91": 28
+   },
+   "min_gap": null,
+   "wall_radial_min": 0.08
+  }
+ ],
+ "rays": 20376,
+ "total": {
+  "wall": 19895,
+  "XM2": 100,
+  "slide_clearance": 14,
+  "occupied": 199,
+  "B07": 213,
+  "shielded": 168,
+  "E91": 168
+ },
+ "unexplained": [],
+ "end": {
+  "floor": 18225,
+  "E91": 407,
+  "A93": 232
+ },
+ "sleeve_B07_slide_clearance": 0.13,
+ "barrel_bond_radial": 0.07,
+ "B07_gap_to_battery": {
+  "-14": 0.38,
+  "-7": 0.38,
+  "-3": 0.38,
+  "-1": 0.38,
+  "0": 0.38,
+  "retracted": 0.38,
+  "0.18": 0.38,
+  "0.7": 0.38,
+  "1.34": 0.38,
+  "1.5": 0.38,
+  "1.56": 0.38
+ },
+ "description": "CAD sections sampled in fixed A3 nominal location. Relief inside original groove is part of the pack. The ejector guide is checked radially, not for water or dust tightness."
+}

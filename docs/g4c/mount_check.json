@@ -1,0 +1,490 @@
+[
+  {
+    "model": "1",
+    "assembly_order": [
+      "attach Q01 + Q04 to rear",
+      "insert PCB from +Z with leads ending at X-17.10",
+      "wire check",
+      "place Q02 from +Z",
+      "fit each Q03 along -Z",
+      "mate M80 host plate from +Z",
+      "fit each M81 along -Z"
+    ],
+    "probes": [
+      {
+        "test": "feed_0",
+        "targets": 5,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_sweep",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "lid_sweep",
+        "targets": 7,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_01_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_01_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_02_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_02_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_03_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_03_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_04_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_04_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_sweep",
+        "targets": 12,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_01_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_01_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_02_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_02_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_03_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_03_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_04_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_04_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_01_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_02_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_03_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_04_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      }
+    ],
+    "drive_shank_diameter": 3.2,
+    "drive_Z": [
+      79.3,
+      104.0
+    ],
+    "host_driver_Z": [
+      80.38,
+      104.0
+    ],
+    "min_csk_tool_gap_mm": 0.16,
+    "pcb_side_margin_at_lugs_mm": 0.35,
+    "checks": 270
+  },
+  {
+    "model": "3",
+    "assembly_order": [
+      "attach Q01 + Q04 to rear",
+      "insert PCB from +Z with leads ending at X-17.10",
+      "wire check",
+      "place Q02 from +Z",
+      "fit each Q03 along -Z",
+      "mate M80 host plate from +Z",
+      "fit each M81 along -Z"
+    ],
+    "probes": [
+      {
+        "test": "feed_0",
+        "targets": 13,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "feed_1",
+        "targets": 13,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "feed_2",
+        "targets": 13,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "lid_sweep",
+        "targets": 17,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_01_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_01_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_02_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_02_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_03_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_03_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_04_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_04_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_05_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_05_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_06_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_06_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_07_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_07_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_08_sweep",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_08_dia3p2",
+        "targets": 25,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_sweep",
+        "targets": 26,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_01_sweep",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_01_dia3p2",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_02_sweep",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_02_dia3p2",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_03_sweep",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_03_dia3p2",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_04_sweep",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_04_dia3p2",
+        "targets": 30,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_01_dia2p8",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_02_dia2p8",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_03_dia2p8",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_04_dia2p8",
+        "targets": 16,
+        "peak_mm3": 0.0
+      }
+    ],
+    "drive_shank_diameter": 3.2,
+    "drive_Z": [
+      79.3,
+      104.0
+    ],
+    "host_driver_Z": [
+      80.38,
+      104.0
+    ],
+    "min_csk_tool_gap_mm": 0.16,
+    "pcb_side_margin_at_lugs_mm": 0.35,
+    "checks": 802
+  },
+  {
+    "model": "slim",
+    "assembly_order": [
+      "attach Q01 + Q04 to rear",
+      "insert PCB from +Z with leads ending at X-17.10",
+      "wire check",
+      "place Q02 from +Z",
+      "fit each Q03 along -Z",
+      "mate M80 host plate from +Z",
+      "fit each M81 along -Z"
+    ],
+    "probes": [
+      {
+        "test": "feed_0",
+        "targets": 5,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_sweep",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "lid_sweep",
+        "targets": 7,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_01_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_01_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_02_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_02_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_03_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_03_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "screw_04_sweep",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "driver_04_dia3p2",
+        "targets": 11,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_sweep",
+        "targets": 12,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_01_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_01_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_02_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_02_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_03_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_03_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "M81_04_sweep",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "host_driver_04_dia3p2",
+        "targets": 16,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_01_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_02_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_03_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      },
+      {
+        "test": "pcb_tool_04_dia2p8",
+        "targets": 6,
+        "peak_mm3": 0.0
+      }
+    ],
+    "drive_shank_diameter": 3.2,
+    "drive_Z": [
+      79.3,
+      104.0
+    ],
+    "host_driver_Z": [
+      80.38,
+      104.0
+    ],
+    "min_csk_tool_gap_mm": 0.16,
+    "pcb_side_margin_at_lugs_mm": 0.35,
+    "checks": 270
+  }
+]

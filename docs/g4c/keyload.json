@@ -1,0 +1,122 @@
+[
+ {
+  "style": "normal",
+  "case": "simple_center",
+  "P": 9.0,
+  "arm_force": 4.5,
+  "bending_displacement": 0.009521872517485012,
+  "nominal_bending": 20.481430169979216,
+  "screening_shear": 4.486846016646847,
+  "equivalent": 20.934938096059316
+ },
+ {
+  "style": "normal",
+  "case": "simple_offset",
+  "P": 9.0,
+  "arm_force": 5.2317073170731705,
+  "bending_displacement": 0.009022294451819145,
+  "nominal_bending": 19.93988783502957,
+  "screening_shear": 5.216414474638205,
+  "equivalent": 20.562084385143756
+ },
+ {
+  "style": "normal",
+  "case": "simple_center",
+  "P": 12.0,
+  "arm_force": 6.0,
+  "bending_displacement": 0.01269583002331335,
+  "nominal_bending": 27.308573559972288,
+  "screening_shear": 5.9824613555291295,
+  "equivalent": 27.913250794745753
+ },
+ {
+  "style": "normal",
+  "case": "simple_offset",
+  "P": 12.0,
+  "arm_force": 6.975609756097561,
+  "bending_displacement": 0.012029725935758857,
+  "nominal_bending": 26.586517113372757,
+  "screening_shear": 6.955219299517606,
+  "equivalent": 27.416112513525007
+ },
+ {
+  "style": "normal",
+  "case": "simple_center",
+  "P": 20.0,
+  "arm_force": 10.0,
+  "bending_displacement": 0.02115971670552225,
+  "nominal_bending": 45.51428926662049,
+  "screening_shear": 9.970768925881885,
+  "equivalent": 46.5220846579096
+ },
+ {
+  "style": "normal",
+  "case": "simple_offset",
+  "P": 20.0,
+  "arm_force": 11.626016260162602,
+  "bending_displacement": 0.020049543226264763,
+  "nominal_bending": 44.31086185562127,
+  "screening_shear": 11.592032165862676,
+  "equivalent": 45.693520855875015
+ },
+ {
+  "style": "slim",
+  "case": "guided",
+  "P": 9.0,
+  "arm_force": 4.5,
+  "bending_displacement": 0.061572159415623724,
+  "nominal_bending": 68.25902176554372,
+  "screening_shear": 78.98698134138148,
+  "equivalent": 152.01579310518534
+ },
+ {
+  "style": "slim",
+  "case": "cantilever",
+  "P": 9.0,
+  "arm_force": 4.5,
+  "bending_displacement": 0.32639780882529007,
+  "nominal_bending": 185.70447983329726,
+  "screening_shear": 78.98698134138148,
+  "equivalent": 230.3146160629184
+ },
+ {
+  "style": "slim",
+  "case": "guided",
+  "P": 12.0,
+  "arm_force": 6.0,
+  "bending_displacement": 0.08209621255416495,
+  "nominal_bending": 91.01202902072498,
+  "screening_shear": 105.31597512184197,
+  "equivalent": 202.68772414024713
+ },
+ {
+  "style": "slim",
+  "case": "cantilever",
+  "P": 12.0,
+  "arm_force": 6.0,
+  "bending_displacement": 0.43519707843372,
+  "nominal_bending": 247.605973111063,
+  "screening_shear": 105.31597512184197,
+  "equivalent": 307.08615475055785
+ },
+ {
+  "style": "slim",
+  "case": "guided",
+  "P": 20.0,
+  "arm_force": 10.0,
+  "bending_displacement": 0.13682702092360827,
+  "nominal_bending": 151.6867150345416,
+  "screening_shear": 175.52662520306995,
+  "equivalent": 337.8128735670785
+ },
+ {
+  "style": "slim",
+  "case": "cantilever",
+  "P": 20.0,
+  "arm_force": 10.0,
+  "bending_displacement": 0.7253284640562001,
+  "nominal_bending": 412.67662185177164,
+  "screening_shear": 175.52662520306995,
+  "equivalent": 511.8102579175964
+ }
+]

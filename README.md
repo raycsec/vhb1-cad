@@ -10,9 +10,15 @@
 
 
 
-## G4 上插式单槽与三槽
+## G4C 封闭式组件
 
-[三槽演示](https://raycsec.github.io/vhb1-cad/g4/) · [薄型单槽](https://raycsec.github.io/vhb1-cad/g4/#slim) · [居中单槽](https://raycsec.github.io/vhb1-cad/g4/#solo) · [触针剖面](https://raycsec.github.io/vhb1-cad/g4/#probe) · [锁舌](https://raycsec.github.io/vhb1-cad/g4/#hook) · [开尔文取样](https://raycsec.github.io/vhb1-cad/g4/#kelvin) · [全套下载](https://raycsec.github.io/vhb1-cad/g4/G4-kit.zip)
+[三槽总装](https://raycsec.github.io/vhb1-cad/g4c/#hub) · [薄单](https://raycsec.github.io/vhb1-cad/g4c/#slim) · [居中单槽](https://raycsec.github.io/vhb1-cad/g4c/#solo) · [主机底部安装](https://raycsec.github.io/vhb1-cad/g4c/#mount) · [按压演示](https://raycsec.github.io/vhb1-cad/g4c/#flush) · [六面检查](https://raycsec.github.io/vhb1-cad/g4c/inspection/) · [项目包](https://raycsec.github.io/vhb1-cad/g4c/G4-kit.zip)
+
+键帽与横梁一体。装入锁止后，端片和按键与主机上框齐平。顶框面厚 1 mm，组件从下方以四颗 M1.6×5 螺钉固定。薄款组件 22.86 mm，含主机上框 23.41 mm。四壁及底盖封闭。窄键全行程需压头，实测强度、温升和插拔寿命待验证。[装配边界与数据](docs/g4c/engineering.md)
+
+## G4 上插式单槽与三槽（历史）
+
+[三槽演示](https://raycsec.github.io/vhb1-cad/g4/?archive=1) · [薄型单槽](https://raycsec.github.io/vhb1-cad/g4/?archive=1#slim) · [居中单槽](https://raycsec.github.io/vhb1-cad/g4/?archive=1#solo) · [触针剖面](https://raycsec.github.io/vhb1-cad/g4/?archive=1#probe) · [锁舌](https://raycsec.github.io/vhb1-cad/g4/?archive=1#hook) · [开尔文取样](https://raycsec.github.io/vhb1-cad/g4/?archive=1#kelvin) · [全套下载](https://raycsec.github.io/vhb1-cad/g4/G4-kit.zip)
 
 三款使用连续内衬、六孔随动针座和一体加宽锁舌。薄型单槽含按键和底托厚 22.84 mm。三槽中心距 27 mm。参考 [工程说明](docs/g4/engineering.md)、[装配指南](docs/g4/assembly.md) 和 [强度筛查](docs/g4/strength.md)。用于机械试制，尚未通过实测或带电验证。BTB 与主板留空。
 
