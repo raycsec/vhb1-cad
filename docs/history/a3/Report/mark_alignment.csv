@@ -1,0 +1,10 @@
+﻿图形,初绘 NCC,参照稿拟合 NCC,手绘拟合 NCC,最终 NCC,相对测量窗 Δu px,相对测量窗 Δv px,横向倍数,纵向倍数,采用方式,说明,参考
+Li-ion,0.7024,0.6771,0.8658,0.866,-0.7181,-0.6392,1.0008,0.996,按照片重绘,现成文件有边框，箭头折角和样件不同。独立拟合三个折带。,https://commons.wikimedia.org/wiki/File:Recycling_Li-ion.svg
+R39121,0.8589,0.8837,0.8879,0.8836,-0.0637,-0.8674,1.0278,1.0269,按官方图例重绘,BSMI PDF 的图例是低分辨率图像，按其缺口、圆点和箭头轮廓重建，再与图 07 比对。,https://www.bsmi.gov.tw/wSite/public/Attachment/f1666231889875.pdf
+BatteryReturn,0.7523,0.8905,0.8958,0.8907,-0.5073,-0.3908,1.0092,1.0082,采用现成矢量,采用四向回收标的四个旋转箭头，校准与下行繁体字的距离。,https://commons.wikimedia.org/wiki/File:Recycling_symbol_Taiwan.svg
+PSE,0.816,0.9008,0.9199,0.9013,-0.3656,-0.5187,0.9939,1.0024,采用现成矢量,使用圆框版，按样件收紧 PS 字距，微调 E 高度与字重。,https://commons.wikimedia.org/wiki/File:Otsu_PSEimage.svg
+PCT,0.882,0.8209,0.911,0.911,-0.3787,-0.2397,1.0014,0.9984,按照片重绘,公开文件是实心底加反白字，样件为空心外框。另做轮廓版比较后，按原照重绘 P、C、T。,https://commons.wikimedia.org/wiki/File:GOST_R_mark.svg
+KC,0.8247,0.943,0.8919,0.9427,-0.4713,-0.5379,0.9427,0.9829,采用官方矢量,直接从韩国国家技术标准院发布的 AI 文档提取 KC 曲线，按壳体样件的印刷框缩放。,https://www.kats.go.kr/content.do?cmsid=501
+CE,0.9058,0.9535,0.9498,0.9534,-0.1611,-0.5519,0.9994,1.0052,采用现成矢量,分开配准 C 和 E 的横向边界，保留样件字间距。,https://commons.wikimedia.org/wiki/File:Conformité_Européenne_%28logo%29.svg
+BIS,0.899,0.9269,0.9242,0.9263,-0.1509,-0.2287,0.977,0.9803,采用现成矢量,保留注册标志的框和交叉环路径，按样件改为单色。,https://commons.wikimedia.org/wiki/File:Logo_Compulsory_Registratio.svg
+WEEE,0.7772,0.9386,0.8471,0.9381,0.1691,-0.1405,0.9831,0.9831,采用现成矢量,使用轮子、桶盖、把手、桶身和斜叉的路径。图中无下横条，故不绘制横条。,https://commons.wikimedia.org/wiki/File:WEEE_symbol_vectors.svg
