@@ -1,0 +1,42 @@
+** Drc report for G2_FPC.kicad_pcb **
+** Created on 2026-12-19T20:57:42 **
+** Report includes: Errors, Warnings **
+
+** Found 8 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(104.3000 mm, 100.5800 mm): Track [P_F] on F.Cu, length 17.6200 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(102.5500 mm, 101.0700 mm): Track [P_F] on F.Cu, length 18.1050 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(106.1000 mm, 99.9900 mm): Track [P_S] on F.Cu, length 19.1850 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(107.1000 mm, 99.4850 mm): Track [N_S] on F.Cu, length 19.6900 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(108.8500 mm, 97.4950 mm): Track [N_F] on F.Cu, length 20.7050 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(110.6000 mm, 96.8000 mm): Track [N_F] on F.Cu, length 22.3750 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(111.5300 mm, 95.8250 mm): Track [SDA] on F.Cu, length 23.3500 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(112.4600 mm, 91.7750 mm): Track [SCL] on F.Cu, length 27.4000 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

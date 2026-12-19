@@ -10,6 +10,10 @@
 
 
 
+## G2 原槽锁定测试座
+
+[插入、回弹、压针和释放](https://raycsec.github.io/vhb1-cad/g2/) · [座底预留区与针板](docs/g2/G2_FPC.md) · [机械评审](docs/g2/engineering.md) · [项目包](https://raycsec.github.io/vhb1-cad/g2/G2-kit.zip) · [版本导航](https://raycsec.github.io/vhb1-cad/hub/)
+
 ## 本轮结构核查
 
 03 等厚端片与 04 圆截面密封圈已同步至 STEP、FreeCAD 和三维查看器。L6 保留维修样件可辨的标记。前壳导槽末端内侧 0.10 mm 避空为 L4、L6 配合假设，0.58 mm 是当前模型在此处的剩余壁厚，未确认原厂有该级差。
