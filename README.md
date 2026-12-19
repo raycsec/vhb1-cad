@@ -10,7 +10,17 @@
 
 
 
-## G6 电池座与 P3 三件式卡槽
+## G7 底装电池座
+
+[交互机构与动作演示](https://raycsec.github.io/vhb1-cad/g7/) · [齐平针座](https://raycsec.github.io/vhb1-cad/g7/#nose) · [底装](https://raycsec.github.io/vhb1-cad/g7/#service) · [双面软板](https://raycsec.github.io/vhb1-cad/g7/#kelvin) · [离线包与源码](G7/G7-kit.zip)
+
+按键叉、带耳针板、钢锁钩和联锁块控制插拔。另有七根弹簧、固定塑料框架、两张平片、针罩、FPC 和六根探针。每仓 22 件，含主机壳和螺钉单仓 28 件、三仓 74 件。保留 10 × 3.10 mm 按键原位，模组厚 27.80 mm。软板改为下针载流、上针独立取样，T03、T04 的功能已经互换。
+
+[单仓 STEP](docs/g7/G7_SOLO.step) · [三仓 STEP](docs/g7/G7_HUB.step) · [机壳](docs/g7/G7_host.zip) · [平片 DXF](docs/g7/G7sheet.zip) · [KiCad 及针脚表](docs/g7/fpc.zip) · [强度](docs/g7/G7strength.md) · [装配、计数和风险](docs/g7/engineering.md)
+
+名义几何、受力和电阻均为工程估算。未完成实物装配、回位、耐久与带载温升试验。
+
+## G6 电池座与 P3 三件式卡槽（历史）
 
 [三件外壳分解和机芯拆装](https://raycsec.github.io/vhb1-cad/g6/#p3) · [插拔动作](https://raycsec.github.io/vhb1-cad/g6/) · [双面排线](https://raycsec.github.io/vhb1-cad/g6/#kelvin) · [七件有限元](https://raycsec.github.io/vhb1-cad/g6/#check) · [模型、源码及离线网页](G6/G6-kit.zip)
 

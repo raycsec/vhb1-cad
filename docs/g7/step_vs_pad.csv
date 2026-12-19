@@ -1,0 +1,13 @@
+state,pin,net,delta_u_mm,delta_v_mm
+LOCK,J01,P_F,-0.0,-0.0
+LOCK,J02,P_S,-0.0,0.0
+LOCK,J03,N_F,-0.0,-0.0
+LOCK,J04,N_S,-0.0,0.0
+LOCK,J05,SCL,0.0,0.0
+LOCK,J06,SDA,0.0,0.0
+SEAT,J01,P_F,-0.0,-0.0
+SEAT,J02,P_S,-0.0,0.0
+SEAT,J03,N_F,-0.0,-0.0
+SEAT,J04,N_S,-0.0,0.0
+SEAT,J05,SCL,0.0,0.0
+SEAT,J06,SDA,0.0,0.0
