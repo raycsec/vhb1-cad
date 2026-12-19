@@ -8,7 +8,7 @@ from OCP.GProp import GProp_GProps
 def check(fn):
  root=import_step(fn)
  parts=list(root.solids()) if not fn.startswith('A3') else [s for g in root.children for s in g.children]
- counts=dict(Shell_half_front=1,Shell_half_rear=1,Shell_complete=4,Shell_bare=3,Seal=1,Top_plate=1,Carrier=1,Nickel=6,Main_PCB=37,FPC_FR4=31)
+ counts=dict(Shell_half_front=1,Shell_half_rear=1,Shell_complete=4,Shell_bare=3,Seal=1,Top_plate=1,Carrier=1,Nickel=6,Main_PCB=36,FPC_FR4=31)
  assert len(parts)==counts.get(os.path.splitext(fn)[0],len(list(csv.reader(open('parts.csv',encoding='utf-8-sig'))))-1)
  tests=0
  coords={id(s):(s.bounding_box().min,s.bounding_box().max) for s in parts}

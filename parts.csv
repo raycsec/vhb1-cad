@@ -1,6 +1,6 @@
 ﻿序号,组,零件,外观代号,色值,X min,Y min,Z min,X max,Y max,Z max,净体积 mm³（无字版）,来源
-1,A  Housing - 4 parts,01  Front moulding  |  keyed track,body,#27292C,-21.15,-10.9,0.6,21.15,0.0,68.4,3700.68823,壳体内外拟合，图 05、06、07、10、13
-2,A  Housing - 4 parts,02  Rear moulding  |  DC port,rear,#25272A,-21.15,-0.0,0.6,21.15,10.9,68.4,3981.2614,壳体内外拟合，图 05、06、07、10、13
+1,A  Housing - 4 parts,01  Front moulding  |  keyed track,body,#27292C,-21.15,-10.9,0.6,21.15,0.0,68.4,3686.22357,图 06、12、13。内侧四孔台端为斜面，坡长按图像估计，两端过渡圆角待实测。
+2,A  Housing - 4 parts,02  Rear moulding  |  DC port,rear,#25272A,-21.15,-0.0,0.6,21.15,10.9,68.4,3983.23029,图 05、10、13。长导筋、侧耳和弧形止挡分层，筋高受插座和板面约束，未实测。
 3,A  Housing - 4 parts,03  Aluminium cap with bond allowance,foot,#303136,-21.15,-10.9,0.0,21.15,10.9,0.6,486.39033,顶部铝片与粘接占位合计 0.60 mm，分层比例推定
 4,A  Housing - 4 parts,04  Perimeter seal,rubber,#202124,-21.05902,-10.80902,1.2,21.05902,10.80902,1.99,73.77382,用户确认密封圈。截面及压缩量未实测
 5,E  Cell L - NCR18650GA envelope,CL1  Steel can with rolled neck,can,#ADAFAB,-19.26505,-9.01505,2.29,-1.23495,9.01505,66.60087,16394.80667,图 01、03、04，松下 GA 外形
@@ -69,28 +69,27 @@
 68,K  Main board and DC socket,M09  Visible component envelope,tin,#C2CACF,-3.70754,7.6,17.44925,-2.74754,8.03,18.28325,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
 69,K  Main board and DC socket,M10  Visible component envelope,ceramic,#B49263,-3.31855,7.6,15.7553,-2.35855,8.03,16.5893,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
 70,K  Main board and DC socket,M11  Visible component envelope,tin,#C2CACF,-2.06,7.6,14.06135,-1.1,8.03,14.89535,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-71,K  Main board and DC socket,R01  DJ27-R0D PCB,pcb,#164E39,-4.15,5.27,10.21,4.15,7.6,66.44,273.33052,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+71,K  Main board and DC socket,R01  DJ27-R0D PCB,pcb,#164E39,-4.15,7.0,10.21,4.15,7.6,66.44,243.77983,图 02、04、11 与沉板结构。单片平板，端部开 U 形通槽。板厚、槽底圆角和侧隙为估计值。
 72,K  Main board and DC socket,R04  Fiducial,legend,#E9E8D7,-3.24,7.6,52.04,-1.92,7.615,53.36,0.02053,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
 73,K  Main board and DC socket,R05  Fiducial,legend,#E9E8D7,0.81,7.6,21.09,2.13,7.615,22.41,0.02053,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-74,K  Main board and DC socket,R07  DC solder rail,tin,#C2CACF,-1.69,5.85,58.3,1.69,6.32,59.95,2.62018,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-75,K  Main board and DC socket,R08  Shield with spring tongue and side rebates,can,#ADAFAB,-2.67,5.85,59.95,2.67,9.75,67.55,83.25433,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-76,K  Main board and DC socket,R09  Jack solder foot,tin,#C2CACF,-2.25,6.65,56.81,-1.47,7.71,59.95,1.24455,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-77,K  Main board and DC socket,R10  Jack solder foot,tin,#C2CACF,1.47,6.65,56.81,2.25,7.71,59.95,1.24455,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-78,K  Main board and DC socket,T01  PCB inward masked area,bond,#292E35,-2.63,6.3,18.48,2.63,7.0,54.95,122.28606,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-79,K  Main board and DC socket,T02  PCB partial visible cluster,tin,#C2CACF,0.38,6.4,14.68,3.17,7.0,17.67,4.94643,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-80,K  Main board and DC socket,V01  Plated barrel,gold,#E6B461,3.36,6.979,57.48,4.0,7.632,58.12,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-81,K  Main board and DC socket,V02  Plated barrel,gold,#E6B461,3.36,6.979,56.75,4.0,7.632,57.39,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-82,K  Main board and DC socket,V03  Plated barrel,gold,#E6B461,3.36,6.979,56.02,4.0,7.632,56.66,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-83,K  Main board and DC socket,V04  Plated barrel,gold,#E6B461,3.36,6.979,55.29,4.0,7.632,55.93,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-84,K  Main board and DC socket,V05  Plated barrel,gold,#E6B461,3.36,6.979,54.56,4.0,7.632,55.2,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-85,K  Main board and DC socket,V06  Plated barrel,gold,#E6B461,3.36,6.979,53.83,4.0,7.632,54.47,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-86,K  Main board and DC socket,V07  Plated barrel,gold,#E6B461,3.36,6.979,53.1,4.0,7.632,53.74,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-87,K  Main board and DC socket,V08  Plated barrel,gold,#E6B461,3.36,6.979,52.37,4.0,7.632,53.01,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-88,K  Main board and DC socket,V09  Plated barrel,gold,#E6B461,3.36,6.979,51.64,4.0,7.632,52.28,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
-89,W  Continuous polymer carrier,W01  Twin saddle with four flared stakes,standoff,#27292D,-3.35,-8.1,1.77,3.35,7.86,66.43,2704.97595,用户确认一体塑料支架。端面及定位柱按影像估测，内部截面推定
-90,H  Nickel interconnections,L1  Slotted series bridge with B1 return,link,#B8BDC2,-13.85,-3.6,46.06,13.85,8.93,66.9,38.64399,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
-91,H  Nickel interconnections,L2  Lower positive round pad and L return,link,#B8BDC2,-13.6,-7.75,1.5,1.92007,3.35,8.94,14.09728,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
-92,H  Nickel interconnections,L3  Lower negative round pad with jog,link,#B8BDC2,-1.34092,-5.05,1.5,15.3,7.75,12.68,20.07585,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
-93,H  Nickel interconnections,L4  B positive FPC terminal,link,#B8BDC2,-2.15,-7.95,15.13,1.49,-7.8,20.91,3.13075,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
-94,H  Nickel interconnections,L5  Positive overlap,link,#B8BDC2,-1.51,-7.6,5.84,1.65,-7.45,9.61,1.78183,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
-95,H  Nickel interconnections,L6  Covered KT15 span - exterior only,amber,#DAA311,-2.08,-7.97,9.61,2.19,-7.21,15.13,17.87561,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+74,K  Main board and DC socket,R08  Shield with spring tongue and side rebates,can,#ADAFAB,-2.67,5.85,59.95,2.67,9.75,67.55,83.25433,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+75,K  Main board and DC socket,R09  Jack solder foot,tin,#C2CACF,-2.25,6.65,56.81,-1.47,7.71,59.95,1.24455,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+76,K  Main board and DC socket,R10  Jack solder foot,tin,#C2CACF,1.47,6.65,56.81,2.25,7.71,59.95,1.24455,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+77,K  Main board and DC socket,T01  PCB inward masked area,bond,#292E35,-2.63,6.3,18.48,2.63,7.0,54.95,122.28606,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+78,K  Main board and DC socket,T02  PCB partial visible cluster,tin,#C2CACF,0.38,6.4,14.68,3.17,7.0,17.67,4.94643,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+79,K  Main board and DC socket,V01  Plated barrel,gold,#E6B461,3.36,6.979,57.48,4.0,7.632,58.12,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+80,K  Main board and DC socket,V02  Plated barrel,gold,#E6B461,3.36,6.979,56.75,4.0,7.632,57.39,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+81,K  Main board and DC socket,V03  Plated barrel,gold,#E6B461,3.36,6.979,56.02,4.0,7.632,56.66,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+82,K  Main board and DC socket,V04  Plated barrel,gold,#E6B461,3.36,6.979,55.29,4.0,7.632,55.93,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+83,K  Main board and DC socket,V05  Plated barrel,gold,#E6B461,3.36,6.979,54.56,4.0,7.632,55.2,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+84,K  Main board and DC socket,V06  Plated barrel,gold,#E6B461,3.36,6.979,53.83,4.0,7.632,54.47,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+85,K  Main board and DC socket,V07  Plated barrel,gold,#E6B461,3.36,6.979,53.1,4.0,7.632,53.74,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+86,K  Main board and DC socket,V08  Plated barrel,gold,#E6B461,3.36,6.979,52.37,4.0,7.632,53.01,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+87,K  Main board and DC socket,V09  Plated barrel,gold,#E6B461,3.36,6.979,51.64,4.0,7.632,52.28,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+88,W  Continuous polymer carrier,W01  Twin saddle with four flared stakes,standoff,#27292D,-3.35,-8.1,1.77,3.35,7.86,66.43,2704.97595,用户确认一体塑料支架。端面及定位柱按影像估测，内部截面推定
+89,H  Nickel interconnections,L1  Slotted series bridge with B1 return,link,#B8BDC2,-13.85,-3.6,46.06,13.85,8.93,66.9,38.64399,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+90,H  Nickel interconnections,L2  Lower positive round pad and L return,link,#B8BDC2,-13.6,-7.75,1.5,1.92007,3.35,8.94,14.09728,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+91,H  Nickel interconnections,L3  Lower negative round pad with jog,link,#B8BDC2,-1.34092,-5.05,1.5,15.3,7.75,12.68,20.07585,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+92,H  Nickel interconnections,L4  B positive FPC terminal,link,#B8BDC2,-2.15,-7.95,15.13,1.49,-7.8,20.91,3.13075,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+93,H  Nickel interconnections,L5  Positive overlap,link,#B8BDC2,-1.51,-7.6,5.84,1.65,-7.45,9.61,1.78183,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+94,H  Nickel interconnections,L6  Covered KT15 span - exterior only,amber,#DAA311,-2.08,-7.97,9.61,2.19,-7.21,15.13,17.87561,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表

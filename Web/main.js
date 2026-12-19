@@ -39,14 +39,16 @@ meta.art.forEach(([,svg],i)=>{let b=document.createElement('button');b.dataset.i
 chooseArt(0);$('atlas').onclick=()=>$('art').showModal();$('quit').onclick=()=>$('art').close();
 $('art').onclick=e=>{const b=$('art').getBoundingClientRect();if(e.clientX<b.left||e.clientY<b.top||e.clientX>b.right||e.clientY>b.bottom)$('art').close()};
 const groups=[['外壳组件','box','#516578'],['左电芯','cell','#68922d'],['右电芯','cell','#68922d'],['FPC 与触点','fpc','#a16b2f'],['主板与插座','pcb','#08766e'],['连续支架','holder','#556577'],['镍片组件','link','#77828e']];
-const names={'01':'前壳 · 导向槽','02':'后壳 · 插孔','03':'顶部铝片','04':'周向密封圈',P1:'圆触点 1',P2:'圆触点 2',P3:'长圆触点 1',P4:'长圆触点 2',F01:'折返软板 FPC',F02:'FR4 补强板',F05:'定位圆点',J1:'插座绝缘体',J2:'插孔内衬',J3:'插座中心针',R01:'主板 PCB',R04:'定位点 1',R05:'定位点 2',R07:'插座焊接基座',R08:'金属罩与弹舌',R09:'插座焊脚 1',R10:'插座焊脚 2',T01:'主板遮挡区包络',T02:'内侧可见器件组',W01:'连续支架与四压头',L1:'开槽跨接片与 B1',L2:'正极圆头引片',L3:'负极错台引片',L4:'软板正极连接片',L5:'正极搭接段',L6:'KT15 包覆段'};
+const names={'01':'前壳 · 导向槽','02':'后壳 · 插孔','03':'顶部铝片','04':'周向密封圈',P1:'圆触点 1',P2:'圆触点 2',P3:'长圆触点 1',P4:'长圆触点 2',F01:'折返软板 FPC',F02:'FR4 补强板',F05:'定位圆点',J1:'插座绝缘体',J2:'插孔内衬',J3:'插座中心针',R01:'主板 PCB · U 形槽',R04:'定位点 1',R05:'定位点 2',R08:'金属罩与弹舌',R09:'插座焊脚 1',R10:'插座焊脚 2',T01:'主板遮挡区包络',T02:'内侧可见器件组',W01:'连续支架与四压头',L1:'开槽跨接片与 B1',L2:'正极圆头引片',L3:'负极错台引片',L4:'软板正极连接片',L5:'正极搭接段',L6:'KT15 包覆段'};
 function partName(id){
  if(names[id])return names[id];let n=+id.slice(1);
  if(id[0]==='C')return ['电芯钢壳','热缩套膜','底部圆片','端子垫圈','冲压端子','卷边','环形绝缘片','套膜折边'][id[2]-1];
  return ({F:n<22?'矩阵焊盘 '+(n-9):'正极过孔 '+(n-21),D:'排线焊点 '+n,M:'器件包络 '+n,V:'镀层过孔 '+n})[id[0]]||id
 }
 const presets=[
- ['爆炸总览',null,[.15,.29,1]],['触点与导槽',null,[.38,.26,1]],['图 07 铭牌',null,[0,0,-1]],['产品图铭牌',null,[0,0,-1]],['裸电池组','EFJKWH',[.4,.25,1]],['连续支架','W',[.95,.38,1]],['板件与支架','JKW',[1,.32,.6]],['FPC 与补强','J',[-.8,.38,-.5]],['镍片与焊印','H',[.38,.6,-1]],['充电插孔端','EFJKWH',[0,1,-.03]],['铝片端镍片','EFJKWH',[0,-1,.03]],['两半壳内侧','A',[.08,.25,1]],['去除顶片','A',[-.02,-1,.23]],['主板正面','K',[.06,.1,-1]],['支架与电芯','WEF',[.56,-.68,1]],['排线与主板焊区','JK',[.61,.29,-1],[0,35,-7,20,16]],['主板压头','JKWH',[.27,.36,-1],[-1,52,-7.6,12,10]],['软板压头','JKWH',[-.48,.4,1],[-.74,42.8,7.8,9,8]],['插座外罩','K',[.45,.42,-1],[0,61.75,-7.6,14,14]],['FPC 丝印','JW',[0,0,1],[0,36.9,7.8,19,8.5]],['主板丝印','K',[0,0,-1],[0,40,-7.7,50,11]],['正面','',[0,0,1]],['背面','',[0,0,-1]],['左侧','',[-1,0,0]],['右侧','',[1,0,0]],['插孔端面','',[0,1,.001]],['贴片端面','',[0,-1,.001]]];
+ ['爆炸总览',null,[.15,.29,1]],['触点与导槽',null,[.38,.26,1]],['图 07 铭牌',null,[0,0,-1]],['产品图铭牌',null,[0,0,-1]],['裸电池组','EFJKWH',[.4,.25,1]],['连续支架','W',[.95,.38,1]],['板件与支架','JKW',[1,.32,.6]],['FPC 与补强','J',[-.8,.38,-.5]],['镍片与焊印','H',[.38,.6,-1]],['充电插孔端','EFJKWH',[0,1,-.03]],['铝片端镍片','EFJKWH',[0,-1,.03]],['两半壳内侧','A',[.08,.25,1]],['去除顶片','A',[-.02,-1,.23]],['主板正面','K',[.06,.1,-1]],['支架与电芯','WEF',[.56,-.68,1]],['排线与主板焊区','JK',[.61,.29,-1],[0,35,-7,20,16]],['主板压头','JKWH',[.27,.36,-1],[-1,52,-7.6,12,10]],['软板压头','JKWH',[-.48,.4,1],[-.74,42.8,7.8,9,8]],['插座外罩','K',[.45,.42,-1],[0,61.75,-7.6,14,14]],['FPC 丝印','JW',[0,0,1],[0,36.9,7.8,19,8.5]],['主板丝印','K',[0,0,-1],[0,40,-7.7,50,11]],['正面','',[0,0,1]],['背面','',[0,0,-1]],['左侧','',[-1,0,0]],['右侧','',[1,0,0]],['插孔端面','',[0,1,.001]],['贴片端面','',[0,-1,.001]],['沉板插座背面','K',[.55,.62,1],[0,62,-7.3,13,15]],['PCB 通槽','K',[.34,.41,1],[0,61.8,-7.3,12,15]],
+ ['四孔台斜面','A',[.40,-.39,-1],[.5,58.8,7.8,17,21]],['插座限位筋','A',[.48,-.39,1],[0,60.1,-8.6,16,17]],
+ ['二维码与编号','A',[0,0,-1],[6.15,6.26,-10.25,11,9]]];
 let renderer,cam,orbit,scene,builtin,parts=[],groupDefs=groups,materialPairs=[],welds=[],selection=null,original=true,split=1,mode=1,pose=0,animation,frameId,scale=1,readied=false;
 let expanded=new Set([0]),showLabels=true,transparent=false,showWeld=false,roll=false,altLabel=true,dragging=false;
 const width=()=>stage.clientWidth,height=()=>stage.clientHeight;
@@ -60,7 +62,7 @@ function objectPart(i,t,obj,opts){
 async function loadModel(){
  loading('正在加载 VHB1 装配模型',5);
  let [buf,img]=await Promise.all([unpack('battery.bin',t=>loading('正在加载 VHB1 装配模型',8+t*70)),asset('plate07.png')]);
- loading('正在装配 95 个实体',85);
+ loading('正在装配 '+meta.rows.length+' 个实体',85);
  const url=URL.createObjectURL(new Blob([img],{type:'image/png'})),[file,plate]=await Promise.all([new GLTFLoader().parseAsync(buf,''),new T.TextureLoader().loadAsync(url)]);
  URL.revokeObjectURL(url);
  plate.flipY=false;plate.colorSpace=T.SRGBColorSpace;plate.anisotropy=4;
@@ -147,7 +149,26 @@ function frame(dir=null,list=visible(),focus=null){
  if(w<600)center.addScaledVector(cam.position.clone().setFromMatrixColumn(cam.matrixWorld,0),span*10/h);
  cam.position.copy(center).addScaledVector(d,450);orbit.target.copy(center);cam.zoom=1;orbit.update();adjust()
 }
-function draw(){if(!frameId)frameId=requestAnimationFrame(()=>{frameId=0;renderer.render(scene,cam);callouts()})}
+const inspection=new T.DirectionalLight(0xfffaf1,4);
+const creaseLines=[];
+function shellEdges(){
+ if(!builtin||creaseLines.length)return;
+ const meshes=[];
+ for(const a of builtin.slice(0,2))a.p.traverse(o=>{if(o.isMesh)meshes.push(o)});
+ for(const o of meshes){
+   const edge=new T.LineSegments(new T.EdgesGeometry(o.geometry,26),new T.LineBasicMaterial({color:0x101a23,opacity:.52,transparent:true,depthWrite:false}));
+   edge.raycast=()=>{};o.add(edge);creaseLines.push(edge);
+ }
+}
+function lighting(){
+ const close=pose===29||pose===30;
+ inspection.visible=close;
+ if(close)shellEdges();
+ for(const edge of creaseLines)edge.visible=close;
+ if(close)inspection.position.set(...(pose===29?[.41,-1,-.55]:[1,-.85,.4]));
+ renderer.toneMappingExposure=close?1.6:(pose===11?1.38:.98)
+}
+function draw(){if(!frameId)frameId=requestAnimationFrame(()=>{frameId=0;lighting();renderer.render(scene,cam);callouts()})}
 let highlights=[];
 function restore(){for(const [o,m] of highlights){for(const temp of [].concat(o.material))temp.dispose();o.material=m}highlights=[]}
 function decorate(){
@@ -209,7 +230,7 @@ function info(){
  const el=$('details'),m=getMembers(selection),item=typeof selection==='number'?m[0]:null;
  $('context').hidden=!m.length;
  if(!m.length){
-  el.innerHTML=original?'<div class="meta">HASSELBLAD　/　X SERIES</div><h2>VHB1 · 3400 mAh</h2><b>42.30 × 21.80 × 68.40 mm</b><p>依据实物影像复原。部分内部尺寸为估计值。</p><span class="chip">7 组装配</span><span class="chip">A3.1</span>':'<div class="meta">LOCAL MODEL</div><h2>'+escape($('filename').textContent)+'</h2><p>文件仅在本地读取。STL 和 OBJ 按毫米解释，GLB 按米转换。爆炸方向由零件中心估算。</p>';return
+  el.innerHTML=original?'<div class="meta">HASSELBLAD　/　X SERIES</div><h2>VHB1 · 3400 mAh</h2><b>42.30 × 21.80 × 68.40 mm</b><p>依据实物影像复原。部分内部尺寸为估计值。</p><span class="chip">7 组装配</span><span class="chip">A3.2</span>':'<div class="meta">LOCAL MODEL</div><h2>'+escape($('filename').textContent)+'</h2><p>文件仅在本地读取。STL 和 OBJ 按毫米解释，GLB 按米转换。爆炸方向由零件中心估算。</p>';return
  }
  let name=item?item.name:groupDefs[m[0].t][0],box=new T.Box3();m.forEach(a=>box.union(a.box));
  let dims=item?item.dims:box.getSize(V()).toArray().map(n=>n/scale);
@@ -258,14 +279,15 @@ function controls(){
  $('views').value=String(pose);$('selname').textContent=pose>0?(!original&&pose===1?'装配视图':presets[pose][0]):'预设视角'
 }
 function choose(m){
- if(!parts.length)return;stop();selection=null;pose=m;mode=m===0?1:m===-1?2:0;split=m===0?1:0;roll=[2,3,19,20].includes(m);
+ if(!parts.length)return;stop();selection=null;pose=m;mode=m===0?1:m===-1?2:0;split=m===0?1:0;roll=[2,3,19,20,31].includes(m);
  let [title,keys,dir,area]=presets[m]||['',null,[0,0,1]];
  altLabel=m!==3;showWeld=m===8;transparent=false;
- for(const a of parts)a.node.visible=!original||((!keys||keys.includes(a.key))&&(m!==11||a.i<2)&&(m!==12||a.i!==2));
+ $('sample').hidden=![2,31].includes(m);
+ for(const a of parts)a.node.visible=!original||((!keys||keys.includes(a.key))&&(m!==11||a.i<2)&&(m!==12||a.i!==2)&&(m!==28||a.id==='R01')&&(m!==29||a.i===0)&&(![30,31].includes(m)||a.i===1));
  controls();layout();decorate();tree();frame(dir,visible(),area)
 }
 function options(){
- $('views').innerHTML=presets.map(([title],i)=>(!original&&i>1&&i<21)?'':'<option value="'+i+'">'+(!original&&i===1?'装配视图':title)+'</option>').join('');
+ $('views').innerHTML=presets.map(([title],i)=>(!original&&i>1&&(i<21||i>26))?'':'<option value="'+i+'">'+(!original&&i===1?'装配视图':title)+'</option>').join('');
  $('local').hidden=original;$('search').value='';expanded=new Set([0])
 }
 $('views').onchange=e=>choose(+e.target.value);
@@ -279,7 +301,7 @@ $('label').onclick=()=>{showLabels=!showLabels;controls();draw()};
 $('ghost').onclick=()=>{transparent=!transparent;controls();decorate()};
 $('weld').onclick=()=>{showWeld=!showWeld;controls();decorate();if(showWeld&&!parts.some(a=>a.key==='H'&&a.node.visible))tell('在“镍片与焊印”视角查看各组压印')};
 function change(s){
- const reset=roll||pose>1||mode===2;
+ $('sample').hidden=true;const reset=roll||pose>1||mode===2;
  pose=-2;roll=false;split=s;mode=s===0?0:1;layout();controls();frame(reset?presets[0][2]:null);$('count').textContent=visible().length+' / '+parts.length+' 可见　 ·　mm'
 }
 $('range').oninput=e=>{stop();change(+e.target.value/100)};
@@ -332,7 +354,7 @@ function pickSetup(){
 }
 async function init(){
  renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));
- $('mount').append(renderer.domElement);scene=new T.Scene();cam=new T.OrthographicCamera(-95,95,50,-50,.01,1400);cam.position.set(0,0,450);
+ $('mount').append(renderer.domElement);scene=new T.Scene();scene.add(inspection);cam=new T.OrthographicCamera(-95,95,50,-50,.01,1400);cam.position.set(0,0,450);
  renderer.toneMapping=T.NeutralToneMapping;renderer.toneMappingExposure=.98;
  const pm=new T.PMREMGenerator(renderer),env=new RoomEnvironment();scene.environment=pm.fromScene(env,.038).texture;env.dispose();pm.dispose();scene.environmentIntensity=.81;
  scene.add(new T.HemisphereLight(0xfffefa,0xc8d8e2,1.12));
@@ -341,7 +363,8 @@ async function init(){
  }
  useOrbit(V(0,1,0));renderer.setSize(width(),height());builtin=await loadModel();swap(builtin,true);pickSetup();
  new ResizeObserver(()=>{renderer.setSize(width(),height());layout();if(cam.zoom===1)frame(null,visible(),presets[pose]?.[3]);else adjust()}).observe(stage);
- if(location.hash==='#label')choose(2);if(location.hash==='#fpc')choose(19);
+ function byHash(){const h=({label:2,fpc:19,jack:27,slot:28,slope:29,ribs:30,qr:31})[location.hash.slice(1)];if(original&&Number.isInteger(h))choose(h)}
+ window.addEventListener('hashchange',byHash);byHash();
  readied=true;loading();window.modelLoaded=true
 }
 init().catch(e=>{console.error(e);loading('模型加载失败。请检查 WebGL 2 支持或使用完整离线文件。 '+e.message);qs('#loading span').style.display='none'})

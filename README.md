@@ -1,4 +1,4 @@
-# Hasselblad VHB1 • A3.1
+# Hasselblad VHB1 • A3.2
 
 哈苏 X 系列 3400 mAh 电池的独立机械复原。模型覆盖四件外壳、两节圆柱电芯、连续支架、软板与补强、主板、插座和镍片。设计依据包括多视角商品照、维修样件和公开规格。没有原厂机械图或 CT 数据。
 
@@ -6,9 +6,28 @@
 
 ![三维装配浏览器](Renders/viewer.png)
 
-点选或搜索 95 个零件，可单独查看、隐藏、聚焦和读取装配包围盒。拖动滑块控制爆炸距离，也可播放合拢动画。平铺视图会逐件放大，不能据此比较相对大小。可在本机打开 STEP、GLB、STL 或 OBJ。详见 [浏览器操作及构建](Web)。
+点选或搜索 94 个零件，可单独查看、隐藏、聚焦和读取装配包围盒。拖动滑块控制爆炸距离，也可播放合拢动画。平铺视图会逐件放大，不能据此比较相对大小。可在本机打开 STEP、GLB、STL 或 OBJ。详见 [浏览器操作及构建](Web)。
 
 
+
+## A3.2 局部复核
+
+[沉板插座背面](https://raycsec.github.io/vhb1-cad/#jack) · [PCB 通槽](https://raycsec.github.io/vhb1-cad/#slot) · [前壳斜面](https://raycsec.github.io/vhb1-cad/#slope) · [后壳限位筋](https://raycsec.github.io/vhb1-cad/#ribs) · [码区特写](https://raycsec.github.io/vhb1-cad/#qr)
+
+| 部位 | 复原结果与依据 |
+|---|---|
+| R01 沉板插座 | 根据图 02、04、11 和沉板安装方式去掉旧版背板及推定的 R07 焊接条。保留 R09、R10 两只尾脚，编号不作重排。主板组共 36 件。板厚 0.60 mm，U 槽宽 5.46 mm。4 个横截面均无板材横跨插座背部。 |
+| 前壳 | 图 06、12、13 可见四孔平台前端的斜面。按图 06 的长度比例估计导入段长 2.60 mm，依相邻壁面高差 1.47 mm 得到约 29.5°，两端过渡半径估为 0.20 mm。 |
+| 后壳 | 根据图 05、10、13 分开处理低导筋、外侧 U 形耳、弧形止挡、横筋和中央短筋。对应高度分别取 0.45、1.25、1.10、0.65、0.50 mm。影像支持高低关系，高度为估计值。 |
+| 二维码 | 图 07 码区采用产品图样件编号 11BXK84 / D76003A。二维码约 4.48 mm 见方，中心为 (5.098, 10.250, 6.252) mm。两版材质及独立近景均已回读。 |
+
+[主板开槽复核](Checks/socket_check.json) · [内壁测量](Checks/shell_check.json) · [印刷面 STEP](Report/QR07.step) · [平面 DXF](Report/QR07.dxf)
+
+印刷层使用独立的零厚度面，按原点与主装配叠放。DXF 水平轴为 68.40 − Z，竖直轴为 −X。平面印刷图形不计入 94 个三维实体。主装配的浅刻版保留产品图版式的主要字样，图 07 印刷层可配合无字版装配使用。
+
+| 前壳斜面 | 后壳限位筋 |
+|---|---|
+| ![前壳](Renders/inner-slope.png) | ![后壳](Renders/inner-ribs.png) |
 
 ## 打开模型
 
@@ -18,7 +37,7 @@
 | [A3.step](A3.step) | 直接编辑、装配与测量 |
 | [A3_marked.step](A3_marked.step) | 后壳带主要字样浅刻，深度为表现值 |
 | [A3_PBR.glb](A3_PBR.glb) | 自绘丝印、多语言铭牌、材料和细纹 |
-| [A3_view.html](A3_view.html) | 下载后在支持 WebGL 2 的浏览器离线打开，27 个预设，支持分组和逐件操作 |
+| [A3_view.html](A3_view.html) | 下载后在支持 WebGL 2 的浏览器离线打开，32 个预设，支持分组和逐件操作 |
 | [Shell](Shell) | 前壳、后壳、顶部铝片、密封圈、拆盖及合盖状态 |
 | [Parts](Parts) | 独立支架、FPC 与补强、主 PCB、镍片 |
 | [尺寸依据](Report/parameters.csv) · [零件明细](parts.csv) | 外形、内腔、支架、板件、折弯和压头参数 |
@@ -39,7 +58,7 @@ CAD 单位为毫米，glTF 使用米。原点在顶部贴片外表面中心，+Z
 
 [11 组矢量图形与来源](Source/Marks/SOURCES.md)　·　[九组图形的图 07 对位记录](Report/mark_alignment.csv)
 
-采用公开矢量校准 KC、CE、BIS、圆形 PSE、四向回收标、划叉垃圾桶、UR 和 UKCA。BSMI 依据官方图例重建。锂电回收箭头和 PCT 按样件版本重绘。被遮挡区域没有作为精度依据。UR 位于软板第二行，UKCA 只在产品图批次出现。铭牌及丝印的修订进入 SVG、GLB 和浏览器，STEP 和 FreeCAD 的机械形状保持不变。
+采用公开矢量校准 KC、CE、BIS、圆形 PSE、四向回收标、划叉垃圾桶、UR 和 UKCA。BSMI 依据官方图例重建。锂电回收箭头和 PCT 按样件版本重绘。被遮挡区域没有作为精度依据。UR 位于软板第二行，UKCA 只在产品图批次出现。铭牌及丝印的修订进入 SVG、GLB 和浏览器，二维码和两行编号另提供独立的 STEP 印刷面。
 
 ![图 07 铭牌](Renders/label07.png)
 
@@ -49,15 +68,17 @@ CAD 单位为毫米，glTF 使用米。原点在顶部贴片外表面中心，+Z
 
 [主板 SVG](Source/DJ27_PCB.svg) · [软板 SVG](Source/DJ27_FPC.svg) · [笔画与位置表](Report/letters.csv) · [默认背壳](Source/VHB1_label.svg) · [另一批背壳](Source/Label_07.svg)
 
-主板 UV 的毫米坐标为 U = 66.44 − Z，V = 4.15 + X。FPC 为 U = 62.58 − Z，V = 3.5 − X。丝印的 U、V 对应字行左下角，旋转角沿图面顺时针计。图 07 版铭牌在查看器中单独切换，原照片中被遮挡的识别码留空。
+主板 UV 的毫米坐标为 U = 66.44 − Z，V = 4.15 + X。FPC 为 U = 62.58 − Z，V = 3.5 − X。丝印的 U、V 对应字行左下角，旋转角沿图面顺时针计。图 07 版铭牌在查看器中单独切换，被遮挡的码区使用产品图中另一块样件的二维码和配套编号，位置依照图 07。
 
 ## 修改及复查
 
 1. 在 [Source](Source) 的工作副本中改 `VHB1_dimensions.json` 或 `interior.json`。前者驱动外形，后者驱动板件、支架和镍片。细部曲线还可在 `inside.py` 和 `routing.py` 中修改。
 2. Python 3.13 与 build123d 0.13.0 下执行 `python assembly.py` 生成 STEP、零件表、焊印表和原生建模所需的中间文件。刻字使用 Arial，缺少该字体时可能发生字体替换。
-3. 使用 FreeCAD 1.1.4 的 FreeCADCmd 依次运行 `native.py`、`gui.py`、`testfeatures.py`。第二步需要可用的 FreeCAD GUI 库。原生文档有 39 个草图与 77 个圆角特征，部分截面圆弧需改草图半径。修改参数后重新检查相邻实体与相切关系。
+3. 使用 FreeCAD 1.1.4 的 FreeCADCmd 依次运行 `native.py`、`gui.py`、`testfeatures.py`。第二步需要可用的 FreeCAD GUI 库。原生文档有 42 个草图与 75 个圆角特征，部分截面圆弧需改草图半径。修改参数后重新检查相邻实体与相切关系。
 4. 执行 `python check.py A3.step A3_marked.step` 和 `python sections.py`。另可用 `python seam.py` 导出贴合面，需 ezdxf、NumPy。
 5. [lettering.py](Source/lettering.py) 定义板面笔画，[artboards.py](Source/artboards.py) 生成两块板的图层。执行 `python marks.py` 写回两版铭牌，然后执行 `python surface.py` 生成 GLB，需 numpy、opencv-python、Pillow、resvg-py。使用 `npm ci` 和 `python packview.py` 可生成旧版分组视图 A3_classic.html。新版逐件查看器的生成流程见 [Web](Web)。Three.js 许可见 [Third-party notice](Source/ThreeJS-LICENSE.txt)。
+
+在 Source 目录运行 `python socket_check.py`、`python shell_check.py` 可从生成的 STEP 复核槽口和内壁。执行 `python serial_layer.py` 可从 Label_07.svg 重建印刷层，需要 svgpathtools 和 ezdxf。
 
 随附 [检测记录](Checks) 包括 STEP 重读、实体有效性和体积干涉、FreeCAD 参数回算、GLB 材质校验。[37 组界面间距](Report/fit_check.csv) 为导入几何的最短距离。[压印坐标表](Report/welds.csv) 标注各组依据。零间距只表示接触，不能证明导电、粘接或承载性能。
 

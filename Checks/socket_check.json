@@ -1,0 +1,30 @@
+{
+  "A3.step": {
+    "board_thickness_mm": 0.6,
+    "slot_PCB_volume_mm3": 0,
+    "back_PCB_volume_mm3": 0,
+    "shield_to_PCB_mm": 0.06,
+    "R09_to_R01_mm": 0.0,
+    "R09_to_R08_mm": 0.0,
+    "R10_to_R01_mm": 0.0,
+    "R10_to_R08_mm": 0.0,
+    "slot_at_Z60.1_mm": 5.46,
+    "slot_at_Z61.8_mm": 5.46,
+    "slot_at_Z64.85_mm": 5.46,
+    "slot_at_Z66.1_mm": 5.46
+  },
+  "A3_marked.step": {
+    "board_thickness_mm": 0.6,
+    "slot_PCB_volume_mm3": 0,
+    "back_PCB_volume_mm3": 0,
+    "shield_to_PCB_mm": 0.06,
+    "R09_to_R01_mm": 0.0,
+    "R09_to_R08_mm": 0.0,
+    "R10_to_R01_mm": 0.0,
+    "R10_to_R08_mm": 0.0,
+    "slot_at_Z60.1_mm": 5.46,
+    "slot_at_Z61.8_mm": 5.46,
+    "slot_at_Z64.85_mm": 5.46,
+    "slot_at_Z66.1_mm": 5.46
+  }
+}

@@ -53,6 +53,21 @@ for k,path in json.loads(P("vector-fit.json").read_text(encoding="utf8")).items(
     # Product plate and sample 07 share outlines, with separate print windows.
     positions={'Li-ion':(1324,154,73,66),'R39121':(998,226,59,56),'BatteryReturn':(1442,155,61,63),'PSE':(1180,316,66,66),'PCT':(440,296,91,72),'KC':(554,306,65,114),'CE':(878,311,145,115),'BIS':(1177,152,70,70),'WEEE':(1029,309,116,119)}
     add(k,ref,box,positions[k],path)
+def serial07(root,parent):
+    """Reuse the paired identifier and QR of the other VHB1 specimen, not the masked code."""
+    from copy import deepcopy
+    base=ET.parse(root/'VHB1_label.svg').getroot()[1]
+    samples={c.get('aria-label'):c for c in base if c.get('aria-label')}
+    matrix=next(c for c in base if c.get('transform','').startswith('translate(1423 270)'))
+    for item in list(parent):
+        if item.get('id')=='sample-qr':parent.remove(item)
+    entry=ET.SubElement(parent,'{http://www.w3.org/2000/svg}g',{'id':'sample-qr','aria-label':'QR from product reference 11BXK84D76003A'})
+    code=deepcopy(matrix)
+    code.set('transform','translate(1512 337) scale(5.45 5.45)')
+    entry.append(code)
+    for s,y,v in [('11BXK84',387,465),('D76003A',405,493)]:
+        line=ET.SubElement(entry,'{http://www.w3.org/2000/svg}g',{'transform':f'translate(1512 {v}) scale(1.25 1.27) translate(-1434 {-y})'})
+        line.append(deepcopy(samples[s]))
 def build(root):
     root=P(root)
     for f,variant in [('Label_07.svg',2),('VHB1_label.svg',3)]:
@@ -72,6 +87,7 @@ def build(root):
                 if x.get('aria-label') in ['UK','CA','UKCA']:parent.remove(x)
             parent.append(ET.fromstring('<g id="mark-UKCA" aria-label="UKCA" transform="translate(1275 312) scale(.219) translate(-80 -80)">'+'<path fill-rule="evenodd" fill="#c5c1b8" d="M 80 80 V 230 A 70 70 0 0 0 150 300 H 230 A 70 70 0 0 0 300 230 V 80 H 250 V 230 A 20 20 0 0 1 230 250 H 150 A 20 20 0 0 1 130 230 V 80 Z"/><path fill-rule="evenodd" fill="#c5c1b8" d="M 340 80 V 300 H 390 V 220 L 490 300 H 560 L 420 190 560 80 H 490 L 390 160 V 80 Z"/><path fill-rule="evenodd" fill="#c5c1b8" d="M 300 340 V 390 H 150 A 20 20 0 0 0 130 410 V 490 A 20 20 0 0 0 150 510 H 300 V 560 H 150 A 70 70 0 0 1 80 490 V 410 A 70 70 0 0 1 150 340 Z"/><path fill-rule="evenodd" fill="#c5c1b8" d="M 340 560 V 410 A 70 70 0 0 1 410 340 H 490 A 70 70 0 0 1 560 410 V 560 H 510 V 510 H 390 V 560 Z M 390 460 H 510 V 410 A 20 20 0 0 0 490 390 H 410 A 20 20 0 0 0 390 410 Z"/>'+'</g>'))
         for k,data in symbols.items():parent.append(ET.fromstring(data[variant]))
+        if variant==2:serial07(root,parent)
         tree.write(f,encoding='utf-8',xml_declaration=False)
     P('Marks').mkdir(exist_ok=True)
     for k,(ref,box,a,b,paths)in symbols.items():

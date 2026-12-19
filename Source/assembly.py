@@ -15,7 +15,7 @@ def geom(n):
         def pos(q):return (x+q[0],q[1],z)
         edges=[(line if len(row)==2 else arc)(*[pos(pt) for pt in row])for row in seg]
         o=Solid.revolve(Face(Wire(edges)),360,Axis((x,0,z),(0,1,0)))
-    elif op=='slab':
+    elif op in ('slab','throat','ear'):
         pl,lo,hi,seg=p
         def pos(v):
             aa,bb=v
@@ -83,6 +83,9 @@ def main():
             note={'A':'壳体内外拟合，图 05、06、07、10、13','E':'图 01、03、04，松下 GA 外形','F':'图 01、03、04，松下 GA 外形','W':'用户确认一体塑料支架。端面及定位柱按影像估测，内部截面推定','K':'主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围','J':'图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定','H':'图集 04 至 06、视频两端及图 02、11。焊点详见坐标表'}[g[0]]
             if i==2:note='顶部铝片与粘接占位合计 0.60 mm，分层比例推定'
             if i==3:note='用户确认密封圈。截面及压缩量未实测'
+            if i==0:note='图 06、12、13。内侧四孔台端为斜面，坡长按图像估计，两端过渡圆角待实测。'
+            if i==1:note='图 05、10、13。长导筋、侧耳和弧形止挡分层，筋高受插座和板面约束，未实测。'
+            if s.label.startswith('R01'):note='图 02、04、11 与沉板结构。单片平板，端部开 U 形通槽。板厚、槽底圆角和侧隙为估计值。'
             w.writerow([i+1,g,s.label,code,COLORS[code],*[round(v,5)for v in [*bb.min,*bb.max,s.volume]],note])
     with open('welds.csv','w',encoding='utf-8-sig',newline='')as fp:
         d=csv.writer(fp);d.writerow(['标记','X / mm','Y / mm','Z / mm','表面法向轴','方向','压印直径 / mm（估）','深度 / mm（示意）','参考画面']);d.writerows(spec['spots'])

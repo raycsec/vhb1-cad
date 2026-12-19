@@ -14,7 +14,7 @@
 <div id="workspace">
  <aside>
   <section class="treeHead">
-   <div class="row"><strong>零件树</strong><span id="total">95</span><button id="all" title="恢复全部可见"><i data-i="eye"></i>全显</button><button title="收起零件树" id="close"><i data-i="panel"></i></button></div>
+   <div class="row"><strong>零件树</strong><span id="total">94</span><button id="all" title="恢复全部可见"><i data-i="eye"></i>全显</button><button title="收起零件树" id="close"><i data-i="panel"></i></button></div>
    <label class="search"><i data-i="search"></i><input type="search" id="search" aria-label="搜索零件" placeholder="搜索名称或编号"></label>
   </section>
   <div id="tree"></div>
@@ -42,7 +42,7 @@
    <button id="ghost" title="半透明外壳"><i data-i="ghost"></i><span>透壳</span></button>
    <button id="weld" title="显示镍片焊印位置"><i data-i="weld"></i><span>焊印</span></button>
   </div>
-  <footer><span id="hint"><i data-i="mouse"></i>拖动旋转　右键平移　滚轮缩放　双击聚焦</span><span id="count"></span></footer>
+  <div id="sample" hidden>图 07 排版　·　二维码与编号取自另一块样件</div><footer><span id="hint"><i data-i="mouse"></i>拖动旋转　右键平移　滚轮缩放　双击聚焦</span><span id="count"></span></footer>
   <div id="loading"><span></span><b id="message">正在加载装配模型</b><div class="track"><div></div></div></div><div id="toast" hidden></div>
  </main>
 </div>

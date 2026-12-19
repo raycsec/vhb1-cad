@@ -2,10 +2,10 @@
   "file": "Main_PCB.step",
   "size_mm": [
     8.3,
-    4.4800001,
+    3.9000000999999997,
     57.34000009999999
   ],
-  "solid_count": 37,
+  "solid_count": 36,
   "parts": [
     {
       "part": "1",
@@ -371,13 +371,13 @@
     {
       "part": "20",
       "valid": true,
-      "faces": 50,
+      "faces": 35,
       "closed": true,
-      "volume_mm3": 273.33052,
+      "volume_mm3": 243.77983,
       "bbox": [
         [
           -4.15,
-          5.27,
+          7.0,
           10.21
         ],
         [
@@ -428,25 +428,6 @@
     {
       "part": "23",
       "valid": true,
-      "faces": 10,
-      "closed": true,
-      "volume_mm3": 2.62018,
-      "bbox": [
-        [
-          -1.69,
-          5.85,
-          58.3
-        ],
-        [
-          1.69,
-          6.32,
-          59.95
-        ]
-      ]
-    },
-    {
-      "part": "24",
-      "valid": true,
       "faces": 75,
       "closed": true,
       "volume_mm3": 83.25433,
@@ -464,7 +445,7 @@
       ]
     },
     {
-      "part": "25",
+      "part": "24",
       "valid": true,
       "faces": 18,
       "closed": true,
@@ -483,7 +464,7 @@
       ]
     },
     {
-      "part": "26",
+      "part": "25",
       "valid": true,
       "faces": 18,
       "closed": true,
@@ -502,7 +483,7 @@
       ]
     },
     {
-      "part": "27",
+      "part": "26",
       "valid": true,
       "faces": 16,
       "closed": true,
@@ -521,7 +502,7 @@
       ]
     },
     {
-      "part": "28",
+      "part": "27",
       "valid": true,
       "faces": 26,
       "closed": true,
@@ -540,7 +521,7 @@
       ]
     },
     {
-      "part": "29",
+      "part": "28",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -559,7 +540,7 @@
       ]
     },
     {
-      "part": "30",
+      "part": "29",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -578,7 +559,7 @@
       ]
     },
     {
-      "part": "31",
+      "part": "30",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -597,7 +578,7 @@
       ]
     },
     {
-      "part": "32",
+      "part": "31",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -616,7 +597,7 @@
       ]
     },
     {
-      "part": "33",
+      "part": "32",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -635,7 +616,7 @@
       ]
     },
     {
-      "part": "34",
+      "part": "33",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -654,7 +635,7 @@
       ]
     },
     {
-      "part": "35",
+      "part": "34",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -673,7 +654,7 @@
       ]
     },
     {
-      "part": "36",
+      "part": "35",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -692,7 +673,7 @@
       ]
     },
     {
-      "part": "37",
+      "part": "36",
       "valid": true,
       "faces": 8,
       "closed": true,
@@ -712,5 +693,5 @@
     }
   ],
   "interference_mm3": {},
-  "common_tests": 24
+  "common_tests": 21
 }

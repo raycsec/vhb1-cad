@@ -10,9 +10,9 @@
     {
       "part": "1",
       "valid": true,
-      "faces": 120,
+      "faces": 132,
       "closed": true,
-      "volume_mm3": 3981.26111,
+      "volume_mm3": 3983.23,
       "bbox": [
         [
           -21.1500001,

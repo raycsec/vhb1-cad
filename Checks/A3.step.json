@@ -5,14 +5,14 @@
     21.8,
     68.40000010000001
   ],
-  "solid_count": 95,
+  "solid_count": 94,
   "parts": [
     {
       "part": "01__Front_moulding__|__keyed_track",
       "valid": true,
-      "faces": 212,
+      "faces": 214,
       "closed": true,
-      "volume_mm3": 3700.63462,
+      "volume_mm3": 3686.16969,
       "bbox": [
         [
           -21.1500001,
@@ -21,7 +21,7 @@
         ],
         [
           21.150000100000003,
-          1.0000000062034484e-07,
+          1.0000000114504476e-07,
           68.40000010000001
         ]
       ]
@@ -29,9 +29,9 @@
     {
       "part": "02__Rear_moulding__|__DC_port",
       "valid": true,
-      "faces": 120,
+      "faces": 132,
       "closed": true,
-      "volume_mm3": 3981.26111,
+      "volume_mm3": 3983.23,
       "bbox": [
         [
           -21.1500001,
@@ -1340,13 +1340,13 @@
     {
       "part": "R01__DJ27-R0D_PCB",
       "valid": true,
-      "faces": 50,
+      "faces": 35,
       "closed": true,
-      "volume_mm3": 273.33052,
+      "volume_mm3": 243.77983,
       "bbox": [
         [
           -4.15,
-          5.27,
+          7.0,
           10.21
         ],
         [
@@ -1391,25 +1391,6 @@
           2.13,
           7.615,
           22.41
-        ]
-      ]
-    },
-    {
-      "part": "R07__DC_solder_rail",
-      "valid": true,
-      "faces": 10,
-      "closed": true,
-      "volume_mm3": 2.62018,
-      "bbox": [
-        [
-          -1.69,
-          5.85,
-          58.3
-        ],
-        [
-          1.69,
-          6.32,
-          59.95
         ]
       ]
     },
@@ -1814,5 +1795,5 @@
     }
   ],
   "interference_mm3": {},
-  "common_tests": 487
+  "common_tests": 476
 }

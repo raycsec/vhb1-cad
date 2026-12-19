@@ -169,13 +169,15 @@ def internal(node,label):
         o=new('Part::Sphere','SolderDome' if label.startswith('D') else 'WeldDent',label+(' · 焊点圆顶' if label.startswith('D') else ' · 球冠压印'))
         o.Radius=r;o.Placement=Pl(V(x,y,z),Rot());o.recompute()
         return o
-    if op=='slab':
+    if op in ('slab','throat','ear'):
         ax,lo,hi,seg=p
         base,rot,vec={'xy':(V(0,0,lo),Rot(),V(0,0,hi-lo)),
             'yz':(V(lo,0,0),Rot(V(1,1,1),120),V(hi-lo,0,0)),
             'xz':(V(0,lo,0),Rot(V(1,0,0),90),V(0,hi-lo,0))}[ax]
-        prof=sketch('SheetProfile',label+' · 折弯与轮廓',seg,Pl(base,rot))
-        return extr(prof,label,vec)
+        kind,desc={'throat':('InnerSlope','四孔平台 · 内侧导入斜面与两端圆角'),
+                   'ear':('SocketEar','插座侧耳 · U 形轮廓和外圆角')}.get(op,('SheetProfile',label+' · 折弯与轮廓'))
+        prof=sketch(kind,desc,seg,Pl(base,rot))
+        return extr(prof,desc if op!='slab' else label,vec)
     if op=='profile':
         lo,hi,seg=p
         prof=sketch('InsideTrack' if lo<0 else 'JackStop','内壁连续凸台 · 轮廓与转角半径' if lo<0 else '插座限位弧筋 · 转角半径',[[(x,H-d)for x,d in ln]for ln in seg],Pl(V(0,lo,0),Rot(V(1,0,0),90)))

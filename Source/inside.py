@@ -22,7 +22,28 @@ def layout(P,I):
     def donut(x,lo,hi,R,Ri):return cut(Z(x,0,lo,hi,R),Z(x,0,lo-.1,hi+.1,Ri))
     def add(group,name,material,desc):groups.setdefault(group,[]).append([name,material,desc])
     # Machine tool for the twin bores and the stepped front throat. Allow a pocket for the prismatic connector can.
-    core=U(Z(-C,0,q,t,r0),Z(C,0,q,t,r0),B(-C,C,-7.92,9.05,q,H-4.15),B(-C,C,-6.45,9.05,H-4.25,t))
+    # Image 06 and reverse angle 13. A continuous inclined surface follows the
+    # outer entrance. The twin cylindrical seats trim its flanks into a trapezoid.
+    from math import hypot
+    flat=I['front_inner_flat_y'];lip=I['front_inner_lip_y'];land=I['rear_land_y']
+    d1=I['front_ramp_start_d'];d2=I['front_ramp_end_d'];ramp_r=I['front_ramp_blend']
+    rise=lip-flat;run=d2-d1;length=hypot(rise,run)
+    assert rise>0 and run>0 and d1>I['roof']
+    u=rise/length;v0=run/length; inset=ramp_r*rise/(length+run)
+    a1=(flat,H-d2);a2=(lip,H-d1)
+    def blend(pt,sign):
+        y0,z0=pt
+        s=sign*inset
+        ya,za=y0,z0-s
+        yb,zb=y0+u*s,z0+v0*s
+        yc,zc=ya+sign*ramp_r,za
+        ny,nz=ya+yb-2*yc,za+zb-2*zc
+        scale=ramp_r/hypot(ny,nz)
+        mid=(yc+ny*scale,zc+nz*scale)
+        return [(ya,za),(mid,(yb,zb))] if sign>0 else [(yb,zb),(mid,(ya,za))]
+    throat=slab('yz',-C,C,[(flat,q),*blend(a1,1),*blend(a2,-1),(lip,t),(land,t),(land,q)])
+    throat[0]='throat'
+    core=U(Z(-C,0,q,t,r0),Z(C,0,q,t,r0),throat)
     cavity=U(core,B(-2.74,2.74,5.73,9.81,zj-.02,H-.85),B(-4.01,4.01,-8.02,-7,2.7,16.55))
     # Relief around the continuous raised strip. Profile in the X,d plane as seen inside the front shell.
     path=[(-C,1.20),(-4.11,1.20),(-4.11,20.77),((-3.684,21.802),(-2.65,22.23)),
@@ -92,16 +113,20 @@ def layout(P,I):
     y=I['rear_inner'];out=y+I['rear_thickness'];v=I['rear_width']/2
     loc=[(I['rear_post_x'],I[z]) for z in ('rear_post_z','foot_post_z')]
     vias=[(3.68,57.80-.73*k)for k in range(9)]
-    add(g,'R01  DJ27-R0D PCB','pcb',cut(U(B(-v,v,y,out,10.21,58.10,.19,'y'),B(-2.48,2.48,5.27,5.85,57.40,66.43,.12,'y'),B(-2.48,2.48,5.82,y,57.46,58.09),
-      B(-v,-2.73,y,out,57.7,66.44,.16,'y'),B(2.73,v,y,out,57.7,66.44,.16,'y')),B(-1.24,-.52,y-.12,out+.1,29.20,41.28,.115,'y'),
+    # Photos 02, 04 and 11. One planar PCB with a through notch open at the socket end.
+    # The two side strips are coplanar with the board. No return below the socket.
+    jx=I['jack_case_width']/2
+    notch=jx+I['jack_edge_gap'];root_z=I['jack_slot_root_z']
+    assert jx<notch<v and 57.7<root_z<zj
+    blank=U(B(-v,v,y,out,10.21,58.1,.19,'y'),B(-v,v,y,out,57.7,66.44,.16,'y'))
+    slot=B(-notch,notch,y-.25,out+.25,root_z,67.44,I['jack_slot_root_r'],'y')
+    add(g,'R01  DJ27-R0D PCB','pcb',cut(blank,slot,B(-1.24,-.52,y-.12,out+.1,29.20,41.28,.115,'y'),
       *[Y(x,y-.1,out+.1,zz,.94)for x,zz in loc],*[Y(x,y-.1,out+.1,zz,.148)for x,zz in vias]))
     for k,(x,zz) in enumerate(vias):
         add(g,'V%02d  Plated barrel'%(k+1),'gold',cut(U(Y(x,y-.01,out+.01,zz,.148),Y(x,out,out+.032,zz,.20),Y(x,y-.021,y,zz,.32)),Y(x,y-.1,out+.1,zz,.092)))
     for k,(x,zz)in enumerate(loc):
         add(g,'R0%d  Fiducial'%(k+4),'legend',Y((1.47 if k else -2.58),out,out+.015,(21.75 if k else 52.7),.66))
-    add(g,'R07  DC solder rail','tin',B(-1.69,1.69,5.85,6.32,58.30,zj,.05,'y'))
     # Stamped shell with two rectangular windows, interrupted seam and tangs.
-    jx=I['jack_case_width']/2
     tongue=U(B(-.79,-.49,9.20,9.98,63.25,65.86,.145,'y'),
               B(.49,.79,9.20,9.98,63.25,65.86,.145,'y'),
               B(-.79,.79,9.20,9.98,65.50,66.02,.25,'y'))
@@ -114,8 +139,8 @@ def layout(P,I):
     add(g,'R08  Shield with spring tongue and side rebates','can',U(shield,cut(spring,Z(0,yj,zj-.12,H,1.75))))
     for k,sgn in enumerate([-1,1]):
         x=sgn*1.86
-        add(g,'R%02d  Jack solder foot'%(9+k),'tin',U(B(x-.29,x+.29,6.65,7.71,58.10,zj,.045,'z'),
-           B(x-.39,x+.39,out,7.71,56.81,58.54,.36,'y')))
+        add(g,'R%02d  Jack solder foot'%(9+k),'tin',U(B(x-.29,x+.29,y-.35,out+.11,root_z,zj,.045,'z'),
+           B(x-.39,x+.39,out,out+.11,root_z-1.29,root_z+.44,.36,'y')))
     spots=routing(I,C,z,top,a,b,w,y,out,B,Z,Y,U,cut,add,holes,loc,drilled)
     # Pixel centres from the passives visible in two clusters in photos 02 and 11.
     for j,(u,vv)in enumerate([(433,966),(461,967),(486,965),(515,964),(537,961),(661,923),(685,923),(710,922),(735,922),(758,927),(781,944)]):
@@ -131,19 +156,31 @@ def layout(P,I):
         for u in path[1:]+[path[0]]:
             if type(u[0])is tuple:seg.append([last,*u]);last=u[1]
             else:seg.append([last,u]);last=u
-        return ['profile',8.28,9.16,[[(x,H-zz)for x,zz in a]for a in seg]]
+        return ['profile',land-I['jack_stop_height'],land+.11,[[(x,H-zz)for x,zz in a]for a in seg]]
+    # The shallow guides, the two raised U-shaped ears and the bowed stop
+    # are different features in photos 05, 10 and 13. Heights are estimates.
+    guide=land-I['jack_rail_height'];ear=land-I['jack_lug_height']
+    cross=land-I['jack_cross_height'];web=land-I['jack_web_height']
+    assert y+I['rear_thickness']<ear<guide<land
     y1,y2=8.34,9.18
     ribs=[B(-3.55,3.55,y1,y2,8.00,8.50),B(-3.55,-3.05,y1,y2,8.23,13.78),B(3.05,3.55,y1,y2,8.23,13.78),
-          B(-3.41,3.41,8.28,9.16,58.02,58.50),
+          B(-3.41,3.41,cross,land+.11,58.02,58.50),
           wall([(-3.41,58.30),(-3.41,55.31),((-0.0,56.09),(3.41,55.31)),(3.41,58.30),(2.96,58.30),(2.96,55.93),
                     ((0.,56.54),(-2.96,55.93)),(-2.96,58.30)]),
-          B(-.23,.23,8.28,9.16,56.26,58.20)]
+          B(-.23,.23,web,land+.11,56.26,58.20)]
     for sign in [-1,1]:
-        def lug(x,u,z1,z2):
+        def lug(x,u,z1,z2,level):
             left,right=sorted([x*sign,u*sign])
-            return B(left,right,8.28,9.16,z1,z2)
-        ribs.extend([lug(2.91,3.41,58.23,60.86),lug(2.91,3.41,63.32,67.40),
-                     lug(2.91,4.60,60.50,60.98),lug(2.91,4.60,63.26,63.74),lug(4.12,4.60,60.62,63.60)])
+            return B(left,right,level,land+.11,z1,z2)
+        # One continuous open U per side. Radius at the two outboard corners.
+        r_lug=I['jack_lug_outer_r'];rr=r_lug*(1-2**-.5)
+        tip=[(2.91,60.50),(4.60-r_lug,60.50),((4.60-rr,60.50+rr),(4.60,60.50+r_lug)),
+             (4.60,63.74-r_lug),((4.60-rr,63.74-rr),(4.60-r_lug,63.74)),
+             (2.91,63.74),(2.91,63.26),(4.12,63.26),(4.12,60.98),(2.91,60.98)]
+        def mirror(pt):return (sign*pt[0],pt[1])
+        points=[tuple(map(mirror,pt)) if isinstance(pt[0],tuple)else mirror(pt) for pt in tip]
+        u_lug=slab('xz',ear,land+.11,points);u_lug[0]='ear'
+        ribs.extend([lug(2.91,3.41,58.23,60.86,guide),lug(2.91,3.41,63.32,67.40,guide),u_lug])
     groups[g].sort(key=lambda a:a[0])
     front=next(n for n in groups if n[0]=='J');groups[front].sort(key=lambda a:a[0])
     return dict(returns=returns,spots=spots,colors=colors,groups=groups,cavity=cavity,tailtools=tailtools,ribs=ribs)
