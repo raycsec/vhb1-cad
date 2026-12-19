@@ -1,0 +1,33 @@
+{
+  "step": "G6_LOCK.step",
+  "step_sha256": "68111e4873c99f384fc534a276eb2b700c2dd647f01bcc90162c30ab849c21d5",
+  "flat_start": 28,
+  "all_parts": 99,
+  "custom": 37,
+  "prismatic": 28,
+  "profile": 5,
+  "micro": 9,
+  "finish": 14,
+  "solid": 9,
+  "external": 62,
+  "stocks": 12,
+  "layouts": 38,
+  "total_files": 78,
+  "max_symmetric_volume_mm3": 2.802380549837835e-11,
+  "assembly_diff_bound_mm3": 8.387601724280103e-11,
+  "kelvin": [
+    "J01_P_S_body",
+    "J02_P_F_body",
+    "J03_N_F_body",
+    "J04_N_S_body"
+  ],
+  "wing_parts": 4,
+  "prismatic_wings": 4,
+  "dxf_classes": {
+    "finish": 14,
+    "micro": 9,
+    "nest": 38,
+    "profile": 5,
+    "sample": 12
+  }
+}

@@ -10,7 +10,19 @@
 
 
 
-## G5 指压式电池座
+## G6 电池座与 P3 三件式卡槽
+
+[三件外壳分解和机芯拆装](https://raycsec.github.io/vhb1-cad/g6/#p3) · [插拔动作](https://raycsec.github.io/vhb1-cad/g6/) · [双面排线](https://raycsec.github.io/vhb1-cad/g6/#kelvin) · [七件有限元](https://raycsec.github.io/vhb1-cad/g6/#check) · [模型、源码及离线网页](G6/G6-kit.zip)
+
+标准单槽和三槽均可从底部抽出机芯。三件为导向筒、承力底托和检修盖，每仓另需两颗贯穿螺钉。独立活动机构、弹簧、排线及主机紧固件另计。原位按键直下 1.84 mm，动作顺序为先退针、后退销。薄型单槽沿用单独的 22.88 mm 组件方案。
+
+- [单槽 STEP](docs/g6/P3_SOLO.step) · [三槽 STEP](docs/g6/P3_HUB.step) · [P3 参数源文件](docs/g6/P3.zip) · [装配](docs/g6/P3.md)
+- [独立壳体与底盖 DXF](docs/g6/P3shop.zip) · [加工说明](docs/g6/P3shop.md) · [钢片下料](docs/g6/laser6.zip) · [公差与挠度](docs/g6/P3check.md)
+- [KiCad](docs/g6/G6_FPC.kicad_pcb) · [铜层复算](docs/g6/copper_notes.md) · [试制边界](docs/g6/engineering.md)
+
+118 个机芯姿态及五个外壳状态为名义几何检查。尚未实测锁紧、插拔寿命和 4 A 温升。仅供样机设计复核。
+
+## G5 指压式电池座（历史）
 
 [三槽与单槽交互总装](https://raycsec.github.io/vhb1-cad/g5/) · [滑块联锁](https://raycsec.github.io/vhb1-cad/g5/#cam) · [回位导柱](https://raycsec.github.io/vhb1-cad/g5/#return-spring) · [下出线](https://raycsec.github.io/vhb1-cad/g5/#route) · [有限元云图](https://raycsec.github.io/vhb1-cad/g5/#check) · [模型与源码](https://raycsec.github.io/vhb1-cad/g5/G5-kit.zip)
 

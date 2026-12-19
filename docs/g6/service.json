@@ -1,0 +1,32 @@
+{
+  "upper": [
+    "C02_center_synchronizer",
+    "C03_top_key_10mm"
+  ],
+  "throat_interferences": 0,
+  "contacts_mm2": {
+    "A07_side_wall_-1": 7.735,
+    "A07_side_wall_1": 7.735,
+    "A92_travel_stop_L": 4.553,
+    "A92_travel_stop_R": 4.553,
+    "A08_rear_boss_-1": 24.3803,
+    "A08_rear_boss_1": 24.3803,
+    "A93_rear_bridge_L": 49.2403,
+    "A93_rear_bridge_R": 49.2403
+  },
+  "radial_gaps_mm": {
+    "front": 0.14,
+    "rear": 0.14,
+    "front_y": 0.13,
+    "rear_y": 0.13,
+    "neck_key": 0.045,
+    "guide": 0.14
+  },
+  "pilot": {
+    "screw_dia": 1.6,
+    "length": 12,
+    "nominal_depth": 4.8,
+    "full_dia_depth": 4.62,
+    "remaining_before_cone": 0.7
+  }
+}

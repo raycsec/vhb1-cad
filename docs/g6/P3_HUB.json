@@ -1,0 +1,84 @@
+{
+  "case": "P3_HUB",
+  "pitch": 27,
+  "structure": [
+    "M10_cup",
+    "Q01_docking_tray",
+    "Q02_service_lid"
+  ],
+  "hardware": [
+    "M10_cup",
+    "M70_host_aluminium_frame_100",
+    "Q01_docking_tray",
+    "Q02_service_lid",
+    "Q03_joint_M16x12_01",
+    "Q03_joint_M16x12_02",
+    "Q03_joint_M16x12_03",
+    "Q03_joint_M16x12_04",
+    "Q03_joint_M16x12_05",
+    "Q03_joint_M16x12_06",
+    "Q05_tail_anchor_back_1",
+    "Q05_tail_anchor_front_1",
+    "Q05_tail_anchor_back_2",
+    "Q05_tail_anchor_front_2",
+    "Q05_tail_anchor_back_3",
+    "Q05_tail_anchor_front_3",
+    "M80_host_plate_100",
+    "M81_host_M16x5_01",
+    "M81_host_M16x5_02",
+    "M81_host_M16x5_03",
+    "M81_host_M16x5_04"
+  ],
+  "fixed": {
+    "bad": [],
+    "booleans": 38,
+    "parts": 22
+  },
+  "states": {
+    "LOCK": [
+      44,
+      44,
+      44
+    ],
+    "OVER": [
+      24,
+      24,
+      24
+    ],
+    "SEAT": [
+      0,
+      0,
+      0
+    ],
+    "EJECT": [
+      17,
+      17,
+      17
+    ],
+    "DOCK": [
+      0,
+      0,
+      0
+    ]
+  },
+  "assembled": {
+    "solids": 318,
+    "size": [
+      81.5,
+      48.6,
+      80.4
+    ]
+  },
+  "_INSERT": {
+    "solids": 312,
+    "size": [
+      81.5,
+      48.6,
+      79.4
+    ]
+  },
+  "_valid": 318,
+  "_INSERT_valid": 312,
+  "_FRAME_valid": 21,
+  "_SKIN_valid": 3
+}

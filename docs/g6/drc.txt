@@ -1,0 +1,36 @@
+** Drc report for G6_FPC.kicad_pcb **
+** Created on 2026-12-19T23:57:38 **
+** Report includes: Errors, Warnings **
+
+** Found 6 DRC violations **
+[lib_footprint_issues]: 当前配置中不包含封装库 'G6'
+    Local override; warning
+    @(45.8500 mm, 52.3350 mm): Footprint J05
+[lib_footprint_issues]: 当前配置中不包含封装库 'G6'
+    Local override; warning
+    @(49.5500 mm, 44.6150 mm): Footprint J04
+[lib_footprint_issues]: 当前配置中不包含封装库 'G6'
+    Local override; warning
+    @(49.5500 mm, 56.8550 mm): Footprint J01
+[lib_footprint_issues]: 当前配置中不包含封装库 'G6'
+    Local override; warning
+    @(49.5500 mm, 54.6150 mm): Footprint J02
+[lib_footprint_issues]: 当前配置中不包含封装库 'G6'
+    Local override; warning
+    @(49.5500 mm, 46.8550 mm): Footprint J03
+[lib_footprint_issues]: 当前配置中不包含封装库 'G6'
+    Local override; warning
+    @(45.8500 mm, 49.1350 mm): Footprint J06
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
