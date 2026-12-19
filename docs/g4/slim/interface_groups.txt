@@ -1,0 +1,9 @@
+STEP SHA256 8ad470407cc8490dbd79eabc824dbec37a2002cdee17d1b426820a6c0bf76166
+STEP named leaves 137
+frame 42 A01_formed_sleeve, A02_load_stop_-1, A02_load_stop_1, A03_slide_stop_-1, A03_slide_stop_1, A04_slot_guide_-1, A04_slot_guide_1, A05_left_inlet, A05_left_rear, A05_lower_skin_1, A06_cam_roof_-1, A06_cam_roof_1, A07_side_wall_-1, A07_side_wall_1, A08_rear_boss_-1, A08_rear_boss_1, A09_rim_-1_0, A09_rim_-1_1, A09_rim_-1_2, A09_rim_-1_3, A09_rim_1_0, A09_rim_1_1, A09_rim_1_2, A09_rim_1_3, A10_board_front_-1, A10_board_front_1, A11_board_rear_-1, A11_board_rear_1, A12_latch_pivot, A13_sear_seat, A14_leaf_anchor, A15_fixed_tail_bridge, A17_formed_insulating_liner, A19a_floor_skin, A19b_floor_carrier, A21_entrance_guard, A91_guide_L, A91_guide_R, A92_travel_stop_L, A92_travel_stop_R, A93_rear_bridge_L, A93_rear_bridge_R
+board 20 B01_steel_stiffener, B02_roller_-1_46, B02_roller_-1_60, B02_roller_1_46, B02_roller_1_60, B05_window_cap, B07_stepped_six_bore_PEEK, B08_structural_bond_30um, B09_J01_barrel_bond, B09_J02_barrel_bond, B09_J03_barrel_bond, B09_J04_barrel_bond, B09_J05_barrel_bond, B09_J06_barrel_bond, J01_P_F_body, J02_P_S_body, J03_N_F_body, J04_N_S_body, J05_SCL_body, J06_SDA_body
+key 4 C01_double_cam_-1, C01_double_cam_1, C02_hidden_synchronizer, C03_diagonal_key_10mm
+L 3 E91_drawbar_L, E92_piston_L, E93_shoe_L
+R 3 E91_drawbar_R, E92_piston_R, E93_shoe_R
+gate 5 L01_reactive_cradle, L02_roller_-1_15, L02_roller_1_15, L03_mandrel, L04_removable_guide_lamina
+slide 1 X01_XM2_reinforced_slider

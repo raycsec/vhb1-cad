@@ -1,0 +1,59 @@
+{
+  "pitch_mm": 27,
+  "board": [
+    -16.8,
+    16.8,
+    -40.3,
+    35.5,
+    73.95,
+    77.45
+  ],
+  "gauge_pairs": 18,
+  "frame_check": {
+    "bad": [],
+    "booleans": 16,
+    "parts": 64
+  },
+  "cases": {
+    "LOCK": [
+      4,
+      4,
+      4
+    ],
+    "EJECT": [
+      4,
+      4,
+      4
+    ],
+    "OVER": [
+      4,
+      4,
+      4
+    ],
+    "SEAT": [
+      4,
+      4,
+      4
+    ],
+    "DOCK": [
+      4,
+      4,
+      4
+    ]
+  },
+  "dimensions": {
+    "G4_HUB": [
+      81.5,
+      46.8,
+      89.0
+    ],
+    "G4_EJECT_CENTER": [
+      81.5,
+      46.8,
+      89.0
+    ]
+  },
+  "G4_HUB_parts": 391,
+  "G4_EJECT_CENTER_parts": 391,
+  "G4_FRAME_parts": 64
+}

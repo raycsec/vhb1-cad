@@ -10,6 +10,12 @@
 
 
 
+## G4 上插式单槽与三槽
+
+[三槽演示](https://raycsec.github.io/vhb1-cad/g4/) · [薄型单槽](https://raycsec.github.io/vhb1-cad/g4/#slim) · [居中单槽](https://raycsec.github.io/vhb1-cad/g4/#solo) · [触针剖面](https://raycsec.github.io/vhb1-cad/g4/#probe) · [锁舌](https://raycsec.github.io/vhb1-cad/g4/#hook) · [开尔文取样](https://raycsec.github.io/vhb1-cad/g4/#kelvin) · [全套下载](https://raycsec.github.io/vhb1-cad/g4/G4-kit.zip)
+
+三款使用连续内衬、六孔随动针座和一体加宽锁舌。薄型单槽含按键和底托厚 22.84 mm。三槽中心距 27 mm。参考 [工程说明](docs/g4/engineering.md)、[装配指南](docs/g4/assembly.md) 和 [强度筛查](docs/g4/strength.md)。用于机械试制，尚未通过实测或带电验证。BTB 与主板留空。
+
 ## G2 原槽锁定测试座
 
 [插入、回弹、压针和释放](https://raycsec.github.io/vhb1-cad/g2/) · [座底预留区与针板](docs/g2/G2_FPC.md) · [机械评审](docs/g2/engineering.md) · [项目包](https://raycsec.github.io/vhb1-cad/g2/G2-kit.zip) · [版本导航](https://raycsec.github.io/vhb1-cad/hub/)

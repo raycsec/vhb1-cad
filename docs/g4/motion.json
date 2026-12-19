@@ -1,0 +1,1970 @@
+[
+ {
+  "i": 0,
+  "stage": "in_-1",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0,
+  "e": -53.81,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 347,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 1,
+  "stage": "in_8.265",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0,
+  "e": -44.545,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 361,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 2,
+  "stage": "in_18.3",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0,
+  "e": -34.510000000000005,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 364,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 3,
+  "stage": "in_21.276",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0,
+  "e": -31.534000000000002,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 364,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 4,
+  "stage": "in_22.18",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 1.1733766137000008,
+  "e": -30.630000000000003,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 54,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 5,
+  "stage": "in_23.6",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 2.5933766137000034,
+  "e": -29.21,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 56,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 6,
+  "stage": "in_25.53",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.4,
+  "e": -27.28,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 64,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 7,
+  "stage": "in_36",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.4,
+  "e": -16.810000000000002,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 80,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 8,
+  "stage": "in_49.0",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.4,
+  "e": -3.8100000000000023,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 128,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 9,
+  "stage": "in_50.14",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.4000053403753188,
+  "e": -2.6700000000000017,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 128,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 10,
+  "stage": "in_50.1791641735",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.4000898099,
+  "e": -2.630835826500004,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 128,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 11,
+  "stage": "in_51.0",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.3691398134867976,
+  "e": -1.8100000000000023,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 130,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 12,
+  "stage": "in_52.5",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.1495880621189203,
+  "e": -0.3100000000000023,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 130,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 13,
+  "stage": "in_53.0",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 3.027831663891256,
+  "e": 0.18999999999999773,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 132,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 14,
+  "stage": "in_53.8",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 2.779374706910142,
+  "e": 0.9899999999999949,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 139,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 15,
+  "stage": "in_54.1",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 2.5958724196434755,
+  "e": 1.2899999999999991,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 141,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 16,
+  "stage": "in_54.15002745947",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 2.4595913428493614,
+  "e": 1.3400274594700008,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 141,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 17,
+  "stage": "cross_2.45",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 2.45,
+  "e": 1.3400274595,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 141,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 18,
+  "stage": "cross_1.2",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 1.2,
+  "e": 1.3400274595,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 141,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 19,
+  "stage": "cross_0",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0,
+  "e": 1.3400274595,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 132,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 20,
+  "stage": "seated_1.56",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": 1.56,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 136,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 21,
+  "stage": "seated_1.12",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": 1.12,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 130,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 22,
+  "stage": "seated_0.7",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": 0.7,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 125,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 23,
+  "stage": "seated_0.18",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": 0.18,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 123,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 24,
+  "stage": "trigger_0.16",
+  "s": 2.4,
+  "g": 0.16,
+  "x": 0.0,
+  "e": 0.16,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 169,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 25,
+  "stage": "trigger_0.13",
+  "s": 2.4,
+  "g": 0.13,
+  "x": 0.0,
+  "e": 0.13,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 169,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 26,
+  "stage": "trigger_0.09",
+  "s": 2.4,
+  "g": 0.09,
+  "x": 0.0,
+  "e": 0.09,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 169,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 27,
+  "stage": "trigger_0.04",
+  "s": 2.4,
+  "g": 0.04,
+  "x": 0.0,
+  "e": 0.04,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 168,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 28,
+  "stage": "trigger_0.0",
+  "s": 2.4,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 166,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 29,
+  "stage": "make_2.32",
+  "s": 2.32,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 198,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 30,
+  "stage": "make_2.06",
+  "s": 2.06,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 198,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 31,
+  "stage": "make_1.85",
+  "s": 1.85,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.5096969696969698,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 346,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 32,
+  "stage": "make_1.4",
+  "s": 1.4,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.3515151515151515,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 221,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 33,
+  "stage": "make_1.0",
+  "s": 1.0,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.2109090909090909,
+  "latch": 0.0,
+  "press": 0.029090909090909084,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 34,
+  "stage": "make_0.928",
+  "s": 0.928,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.1856,
+  "latch": 0.0,
+  "press": 0.054400000000000004,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 35,
+  "stage": "make_1.08275862",
+  "s": 1.08275862,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.23999999975757572,
+  "latch": 0.0,
+  "press": 2.424242750986849e-10,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 36,
+  "stage": "make_0.9",
+  "s": 0.9,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.17575757575757575,
+  "latch": 0.0,
+  "press": 0.06424242424242424,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 37,
+  "stage": "make_0.68",
+  "s": 0.68,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.09842424242424244,
+  "latch": 0.0,
+  "press": 0.14157575757575755,
+  "bad": [],
+  "booleans": 211,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 38,
+  "stage": "make_0.4",
+  "s": 0.4,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.0,
+  "latch": 0.0,
+  "press": 0.24,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 39,
+  "stage": "make_0.2",
+  "s": 0.2,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.0,
+  "latch": 0.0,
+  "press": 0.24,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 40,
+  "stage": "make_0.0",
+  "s": 0.0,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.0,
+  "latch": 0.0,
+  "press": 0.24,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 41,
+  "stage": "release_0.4",
+  "s": 0.4,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.0,
+  "latch": 0.0,
+  "press": 0.24,
+  "bad": [],
+  "booleans": 222,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 42,
+  "stage": "release_0.68",
+  "s": 0.68,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.09842424242424244,
+  "latch": 0.0,
+  "press": 0.14157575757575755,
+  "bad": [],
+  "booleans": 211,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 43,
+  "stage": "release_0.94",
+  "s": 0.94,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.1898181818181818,
+  "latch": 0.0,
+  "press": 0.05018181818181819,
+  "bad": [],
+  "booleans": 204,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 44,
+  "stage": "release_1.08275862",
+  "s": 1.08275862,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.23999999975757572,
+  "latch": 0.0,
+  "press": 2.424242750986849e-10,
+  "bad": [],
+  "booleans": 204,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 45,
+  "stage": "release_1.45",
+  "s": 1.45,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.36909090909090897,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 221,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 46,
+  "stage": "release_2.05",
+  "s": 2.05,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 42,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 47,
+  "stage": "release_2.4",
+  "s": 2.4,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 37,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 48,
+  "stage": "release_2.55",
+  "s": 2.55,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 43,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 49,
+  "stage": "release_2.87",
+  "s": 2.87,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.18537931034482774,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 82,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 50,
+  "stage": "release_3.11",
+  "s": 3.11,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.3244137931034483,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 79,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 51,
+  "stage": "release_3.36",
+  "s": 3.36,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.4692413793103448,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 77,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 52,
+  "stage": "release_3.6",
+  "s": 3.6,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.6082758620689657,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 75,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 53,
+  "stage": "release_3.76",
+  "s": 3.76,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.7009655172413792,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 74,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 54,
+  "stage": "release_3.96",
+  "s": 3.96,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.8168275862068967,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 73,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 55,
+  "stage": "release_4.0",
+  "s": 4.0,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 73,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 56,
+  "stage": "release_4.16",
+  "s": 4.16,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 73,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 57,
+  "stage": "release_4.4",
+  "s": 4.4,
+  "g": 0.0,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 73,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 58,
+  "stage": "reset_0.04",
+  "s": 4.4,
+  "g": 0.04,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 84,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 59,
+  "stage": "reset_0.08",
+  "s": 4.4,
+  "g": 0.08,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 85,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 60,
+  "stage": "reset_0.14",
+  "s": 4.4,
+  "g": 0.14,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 85,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 61,
+  "stage": "reset_0.18",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": 0.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 36,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 62,
+  "stage": "eject_-0.2",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -0.2,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 148,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 63,
+  "stage": "eject_-1.56",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -1.56,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 148,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 64,
+  "stage": "eject_-2.7",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -2.7,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 146,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 65,
+  "stage": "eject_-4.5",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -4.5,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 86,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 66,
+  "stage": "eject_-7",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -7,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 82,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 67,
+  "stage": "eject_-27",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -27,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 52,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 68,
+  "stage": "eject_-54.6",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -54.6,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 27,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 69,
+  "stage": "empty_4.07",
+  "s": 4.07,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -55.0,
+  "board": 0.58,
+  "latch": 0.7762758620689656,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 90,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 70,
+  "stage": "empty_3.8",
+  "s": 3.8,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -55.0,
+  "board": 0.58,
+  "latch": 0.6198620689655171,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 91,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 71,
+  "stage": "empty_3.31",
+  "s": 3.31,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -55.0,
+  "board": 0.58,
+  "latch": 0.3360000000000001,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 93,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 72,
+  "stage": "empty_2.9",
+  "s": 2.9,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -55.0,
+  "board": 0.58,
+  "latch": 0.09848275862068961,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 96,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 73,
+  "stage": "empty_2.4",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -55.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 6,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 74,
+  "stage": "end_-60.0_2.4",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -60.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 18,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 75,
+  "stage": "end_-60.0_4.4",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -60.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 18,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 76,
+  "stage": "end_-64.5_2.4",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -64.5,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 7,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 77,
+  "stage": "end_-64.5_4.4",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -64.5,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 7,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 78,
+  "stage": "end_-70.0_2.4",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -70.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 2,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 79,
+  "stage": "end_-70.0_4.4",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -70.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 2,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 80,
+  "stage": "end_-72.0_2.4",
+  "s": 2.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -72.0,
+  "board": 0.58,
+  "latch": 0.0,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 2,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ },
+ {
+  "i": 81,
+  "stage": "end_-72.0_4.4",
+  "s": 4.4,
+  "g": 0.18,
+  "x": 0.0,
+  "e": -72.0,
+  "board": 0.58,
+  "latch": 0.84,
+  "press": 0.0,
+  "bad": [],
+  "booleans": 1,
+  "parts": 109,
+  "lateral": [
+   4.4,
+   0.1
+  ],
+  "virtual_gauge": [
+   11.0,
+   4.3,
+   1.115
+  ],
+  "body_thickness": 22.84
+ }
+]

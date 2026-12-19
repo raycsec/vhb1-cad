@@ -1,0 +1,287 @@
+{
+  "version": "G4",
+  "unit": "N, mm, MPa",
+  "material": {
+    "E": 193000,
+    "E_pin": 197000,
+    "nu": 0.3,
+    "yield_301": 965,
+    "UTS_301": 1276,
+    "yield_pin": 1170,
+    "G_spring": 78500,
+    "steel_concentration": 1.6,
+    "leaf_concentration": 1.2,
+    "yield_blade": 350,
+    "E_al": 71000,
+    "nu_al": 0.33,
+    "al_density": 0.00281,
+    "steel_density": 0.00785,
+    "PEEK_yield_ref": 98
+  },
+  "load": {
+    "mass_kg": 0.13,
+    "g": 9.80665,
+    "pull_add": 20.0,
+    "push_total": 20.0,
+    "pin_nom": 4.16,
+    "pin_high": 6.0,
+    "extra_drag": 0.2,
+    "sleeve_drag": 0.2,
+    "impact_travel": 0.15,
+    "misload": 0.7,
+    "fatigue_test_cycles": 10000,
+    "slide_mass_g": 0.122438,
+    "lateral_drag": 0.015,
+    "blade_close_x": 2.459591,
+    "hook_cross_z": 1.340027,
+    "rod_mass_g": 0.43,
+    "key_mass_g": 8.5,
+    "gate_mass_g": 1.1,
+    "rod_moving_g": 1.1,
+    "stock_x01_mm3": 42.1487484,
+    "stock_x02_mm3": 0.0,
+    "slide_extra_g": 0.004
+  },
+  "friction": {
+    "cam": 0.1,
+    "sear": 0.1,
+    "pin": 0.1,
+    "slot": 0.15,
+    "rod": 0.1
+  },
+  "stroke": {
+    "board": 0.58,
+    "board_s0": 0.4,
+    "board_s1": 2.05,
+    "follower": 0.84,
+    "follower_s0": 2.55,
+    "follower_s1": 4.0,
+    "pin_compression": 0.24,
+    "key_ready": 2.4,
+    "key_limit": 4.4,
+    "gate": 0.18,
+    "eject": 4.5,
+    "overtravel": 1.56,
+    "dx_max": 3.4001
+  },
+  "spring": {
+    "H11": {
+      "wire": 0.06,
+      "D": 0.385,
+      "active": 78,
+      "L0": 11.55,
+      "L1": 9.6,
+      "ends": 2,
+      "wire_plus": 0.002,
+      "bore": 0.5,
+      "core": 0.2,
+      "UTS": 0
+    },
+    "H12": {
+      "wire": 0.26,
+      "D": 1.4,
+      "active": 60,
+      "L0": 30.84,
+      "L1": 23.5,
+      "ends": 2,
+      "wire_plus": 0.005,
+      "bore": 1.8,
+      "core": 0,
+      "UTS": 2640
+    },
+    "H91": {
+      "wire": 0.32,
+      "D": 2.4,
+      "active": 34,
+      "L0": 29.1,
+      "L1": 21.8,
+      "ends": 2,
+      "wire_plus": 0.005,
+      "bore": 3.0,
+      "core": 1.4,
+      "UTS": 2580
+    }
+  },
+  "leaf": {
+    "t": 0.16,
+    "width": 0.47,
+    "L": 7.9,
+    "free_x": 14.95,
+    "root_x": 14.62,
+    "arm": 13.5,
+    "lever_r": 15.7,
+    "lever_nose": 4.31
+  },
+  "fit": {
+    "cam_slot": 0.7,
+    "cam_tol": 0.006,
+    "guide_slot": 0.73,
+    "guide_tol": 0.01,
+    "roller_d": 0.64,
+    "roller_tol": 0.004,
+    "profile_offset": 0.01,
+    "finish_loss": 0.005,
+    "stop_position_error": 0.01,
+    "min_y": -11.94,
+    "cam_bottom": -11.72,
+    "guide_bottom": -11.74,
+    "latch_bottom": -10.96,
+    "tongue_top": -10.59,
+    "tongue_bottom": -10.82,
+    "pin_height": 0.605,
+    "pin_contact_fraction": 0.5,
+    "d_follower": 1.4,
+    "d_flat": 0.25,
+    "shoe_offset_x": 3.65,
+    "shoe_offset_y": 3.05,
+    "fit_force_tol": 0.1,
+    "pivot_od": 0.9,
+    "pivot_od_tol": 0.003,
+    "pivot_bore": 0.92,
+    "pivot_bore_tol": 0.004,
+    "cam_top": -9.34,
+    "cam_top_land": 0.0,
+    "cam_lower_land": 0.0,
+    "blade_window": 4.84,
+    "blade_length": 4.8,
+    "roof_thickness": 0.55,
+    "front_minimum_thickness": 0.14,
+    "cam_siderail": 19.59,
+    "shell_r": 10.88,
+    "overtravel_cap": 71.12,
+    "sear_tip_x": 17.8,
+    "widening": 0.1,
+    "root_radius": 0.12,
+    "lock_slot_radius": 0.9,
+    "slot_clearance": 0.13
+  },
+  "local_axis": "+Z down, gravity in +Z, ejection upward. Bay pitch 27.00 mm.",
+  "timing": {
+    "steel_mass_g": 0.3321,
+    "coil_D_tol": 0.004,
+    "turns_tol": 1,
+    "L0_tol": 0.05,
+    "recoil_m_s": [
+      0,
+      0.025,
+      0.05,
+      0.1
+    ],
+    "dwell_ms": [
+      0,
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "insertion_m_s": [
+      0,
+      0.1,
+      0.3,
+      0.5,
+      1.0
+    ],
+    "scenarios": [
+      {
+        "tag": "名义",
+        "k_ratio": 1,
+        "Fz_ratio": 1
+      },
+      {
+        "tag": "偏紧",
+        "k_ratio": 0.9,
+        "Fz_ratio": 1.1,
+        "drag_N": 0.025,
+        "mass_g": 125,
+        "x": 2.51,
+        "window": 0.17
+      },
+      {
+        "tag": "偏松",
+        "k_ratio": 1.1,
+        "Fz_ratio": 0.9,
+        "drag_N": 0.01,
+        "mass_g": 135,
+        "x": 2.41,
+        "window": 0.27
+      }
+    ]
+  },
+  "sorting": {
+    "H11_measured_free_end_N": [
+      0.055,
+      0.059
+    ],
+    "H11_measured_short_end_N": [
+      0.151,
+      0.159
+    ],
+    "H11_measured_free_end_mm": 9.6,
+    "H11_measured_short_end_mm": 6.2,
+    "max_slide_mass_g": 0.124,
+    "max_drag_N": 0.02
+  },
+  "lamina": {
+    "CAD_area_mm2": 208.4515,
+    "split_y": -10.71,
+    "effective_diameter": 0.45,
+    "main_xz": [
+      [
+        -13.0,
+        11.3
+      ],
+      [
+        -4.5,
+        11.3
+      ],
+      [
+        4.5,
+        11.3
+      ],
+      [
+        13.0,
+        11.3
+      ],
+      [
+        -13.0,
+        19.35
+      ],
+      [
+        -4.5,
+        19.35
+      ],
+      [
+        4.5,
+        19.35
+      ],
+      [
+        13.0,
+        19.35
+      ]
+    ],
+    "arm_xz": [
+      [
+        7.2,
+        22.9
+      ],
+      [
+        9.6,
+        25.9
+      ]
+    ],
+    "slide_stop_mm": 0.005
+  },
+  "liner": {
+    "t": 0.08,
+    "front_slack": 0.07,
+    "barrel_misalignment": 0.04,
+    "adhesive_lip": 0.01,
+    "film_cut_error": 0.015,
+    "film_shape_error": 0.015,
+    "carrier_t": 0.6,
+    "carrier_span": 27.54,
+    "bridge_t": 0.3,
+    "bridge_span": 16.35,
+    "t_opening_gap": 0.13
+  }
+}

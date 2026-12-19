@@ -1,0 +1,14 @@
+{
+  "source": "G4_LOCK.step",
+  "sha256": "02de22446a51f648ce0dbaa2c30f4d12c5a044b70136b255d0eeab8ea60531e7",
+  "part_count": 109,
+  "solid_volume_mm3": 42.14874836508405,
+  "side_gap_mm": 0.4999140839626594,
+  "lock_to_return_tangent_x_mm": 0.09380973526181957,
+  "A17_full_root_sweep_mm": 0.12989999999999924,
+  "front_blend_extra_sweep_mm3": 0,
+  "X01_locked_volume_mm3": 0,
+  "max_section_overlap_mm2": 4.165132343830052e-15,
+  "max_section_overlap_after_25nm_mm2": 0,
+  "segments": 1119
+}
