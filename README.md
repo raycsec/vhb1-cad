@@ -10,7 +10,13 @@
 
 
 
-## G4C 封闭式组件
+## G5 指压式电池座
+
+[三槽与单槽交互总装](https://raycsec.github.io/vhb1-cad/g5/) · [滑块联锁](https://raycsec.github.io/vhb1-cad/g5/#cam) · [回位导柱](https://raycsec.github.io/vhb1-cad/g5/#return-spring) · [下出线](https://raycsec.github.io/vhb1-cad/g5/#route) · [有限元云图](https://raycsec.github.io/vhb1-cad/g5/#check) · [模型与源码](https://raycsec.github.io/vhb1-cad/g5/G5-kit.zip)
+
+外移摇臂中心行程 1.81 mm，侧向包络增加 11.6 mm。短滑块替代悬臂，输出凸轮先退针再解锁。外壳、底板及电池三种装配见 [试制说明](docs/g5/engineering.md)。82 个机芯姿态与 6 件局部静力分析仅限名义模型。复位对摩擦敏感，尚未制作样机。
+
+## G4C 封闭式组件（历史）
 
 [三槽总装](https://raycsec.github.io/vhb1-cad/g4c/#hub) · [薄单](https://raycsec.github.io/vhb1-cad/g4c/#slim) · [居中单槽](https://raycsec.github.io/vhb1-cad/g4c/#solo) · [主机底部安装](https://raycsec.github.io/vhb1-cad/g4c/#mount) · [按压演示](https://raycsec.github.io/vhb1-cad/g4c/#flush) · [六面检查](https://raycsec.github.io/vhb1-cad/g4c/inspection/) · [项目包](https://raycsec.github.io/vhb1-cad/g4c/G4-kit.zip)
 
