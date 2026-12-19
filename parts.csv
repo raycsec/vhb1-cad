@@ -1,0 +1,96 @@
+﻿序号,组,零件,外观代号,色值,X min,Y min,Z min,X max,Y max,Z max,净体积 mm³（无字版）,来源
+1,A  Housing - 4 parts,01  Front moulding  |  keyed track,body,#27292C,-21.15,-10.9,0.6,21.15,0.0,68.4,3700.68823,壳体内外拟合，图 05、06、07、10、13
+2,A  Housing - 4 parts,02  Rear moulding  |  DC port,rear,#25272A,-21.15,-0.0,0.6,21.15,10.9,68.4,3981.2614,壳体内外拟合，图 05、06、07、10、13
+3,A  Housing - 4 parts,03  Aluminium cap with bond allowance,foot,#303136,-21.15,-10.9,0.0,21.15,10.9,0.6,486.39033,顶部铝片与粘接占位合计 0.60 mm，分层比例推定
+4,A  Housing - 4 parts,04  Perimeter seal,rubber,#202124,-21.05902,-10.80902,1.2,21.05902,10.80902,1.99,73.77382,用户确认密封圈。截面及压缩量未实测
+5,E  Cell L - NCR18650GA envelope,CL1  Steel can with rolled neck,can,#ADAFAB,-19.26505,-9.01505,2.29,-1.23495,9.01505,66.60087,16394.80667,图 01、03、04，松下 GA 外形
+6,E  Cell L - NCR18650GA envelope,CL2  Heat shrink jacket,wrap,#A5CE44,-19.37,-9.12,2.182,-1.13,9.12,66.70063,388.01996,图 01、03、04，松下 GA 外形
+7,E  Cell L - NCR18650GA envelope,CL3  Bottom disc,nickel,#8C9299,-17.87,-7.62,66.6,-2.63,7.62,66.75,27.29787,图 01、03、04，松下 GA 外形
+8,E  Cell L - NCR18650GA envelope,CL4  Terminal gasket,gasket,#424955,-18.39,-8.14,1.83,-2.11,8.14,2.29,70.86511,图 01、03、04，松下 GA 外形
+9,E  Cell L - NCR18650GA envelope,CL5  Pressed terminal,nickel,#8C9299,-14.35,-4.1,1.65,-6.15,4.1,2.29,28.94015,图 01、03、04，松下 GA 外形
+10,E  Cell L - NCR18650GA envelope,CL6  Rolled lip,can,#ADAFAB,-19.03,-8.78,1.83,-1.47,8.78,2.29,13.99562,图 01、03、04，松下 GA 外形
+11,E  Cell L - NCR18650GA envelope,CL7  Annular end insulator,paper,#EBE4D4,-18.78,-8.53,1.66,-1.72,8.53,1.83,27.06185,图 01、03、04，松下 GA 外形
+12,E  Cell L - NCR18650GA envelope,CL8  Jacket end return,wrap,#A5CE44,-18.66,-8.41,66.6,-1.84,8.41,66.738,5.15878,图 01、03、04，松下 GA 外形
+13,F  Cell R - NCR18650GA envelope,CR1  Steel can with rolled neck,can,#ADAFAB,1.23495,-9.01505,1.79913,19.26505,9.01505,66.11,16394.80667,图 01、03、04，松下 GA 外形
+14,F  Cell R - NCR18650GA envelope,CR2  Heat shrink jacket,wrap,#A5CE44,1.13,-9.12,1.69937,19.37,9.12,66.218,388.01996,图 01、03、04，松下 GA 外形
+15,F  Cell R - NCR18650GA envelope,CR3  Bottom disc,nickel,#8C9299,2.63,-7.62,1.65,17.87,7.62,1.8,27.29787,图 01、03、04，松下 GA 外形
+16,F  Cell R - NCR18650GA envelope,CR4  Terminal gasket,gasket,#424955,2.11,-8.14,66.11,18.39,8.14,66.57,70.86511,图 01、03、04，松下 GA 外形
+17,F  Cell R - NCR18650GA envelope,CR5  Pressed terminal,nickel,#8C9299,6.15,-4.1,66.11,14.35,4.1,66.75,28.94015,图 01、03、04，松下 GA 外形
+18,F  Cell R - NCR18650GA envelope,CR6  Rolled lip,can,#ADAFAB,1.47,-8.78,66.11,19.03,8.78,66.57,13.99562,图 01、03、04，松下 GA 外形
+19,F  Cell R - NCR18650GA envelope,CR7  Annular end insulator,paper,#EBE4D4,1.72,-8.53,66.57,18.78,8.53,66.74,27.06185,图 01、03、04，松下 GA 外形
+20,F  Cell R - NCR18650GA envelope,CR8  Jacket end return,wrap,#A5CE44,1.84,-8.41,1.662,18.66,8.41,1.8,5.15878,图 01、03、04，松下 GA 外形
+21,J  FPC + FR4 stiffener + contact pads,P1  Round  |  d 11.665,gold,#E6B461,-2.67,-8.44,55.715,-0.63,-7.8,57.755,1.48288,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+22,J  FPC + FR4 stiffener + contact pads,P2  Round  |  d 14.865,gold,#E6B461,-2.67,-8.44,52.515,-0.63,-7.8,54.555,1.48288,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+23,J  FPC + FR4 stiffener + contact pads,P3  Oblong  |  d 8.265,gold,#E6B461,1.03,-8.44,57.915,3.07,-7.8,62.355,3.34108,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+24,J  FPC + FR4 stiffener + contact pads,P4  Oblong  |  d 18.265,gold,#E6B461,1.03,-8.44,47.915,3.07,-7.8,52.355,3.34108,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+25,J  FPC + FR4 stiffener + contact pads,F01  DJ27-CON-R0D folded FPC,fpc,#543522,-3.95,-7.8,17.7,3.5,7.75,62.58,82.53827,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+26,J  FPC + FR4 stiffener + contact pads,F02  FR4 drilled stiffener,fr4,#AD934E,-3.5,-7.65,17.7,3.5,-7.05,62.58,183.45456,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+27,J  FPC + FR4 stiffener + contact pads,F05  Registration dot,legend,#E9E8D7,-2.83,-7.82,45.31,-0.93,-7.8,47.21,0.05671,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+28,J  FPC + FR4 stiffener + contact pads,F10  Matrix pad,gold,#E6B461,-1.932,-7.816,59.588,-1.668,-7.8,59.852,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+29,J  FPC + FR4 stiffener + contact pads,F11  Matrix pad,gold,#E6B461,-1.412,-7.816,59.588,-1.148,-7.8,59.852,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+30,J  FPC + FR4 stiffener + contact pads,F12  Matrix pad,gold,#E6B461,-0.892,-7.816,59.588,-0.628,-7.8,59.852,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+31,J  FPC + FR4 stiffener + contact pads,F13  Matrix pad,gold,#E6B461,-1.932,-7.816,60.078,-1.668,-7.8,60.342,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+32,J  FPC + FR4 stiffener + contact pads,F14  Matrix pad,gold,#E6B461,-1.412,-7.816,60.078,-1.148,-7.8,60.342,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+33,J  FPC + FR4 stiffener + contact pads,F15  Matrix pad,gold,#E6B461,-0.892,-7.816,60.078,-0.628,-7.8,60.342,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+34,J  FPC + FR4 stiffener + contact pads,F16  Matrix pad,gold,#E6B461,-1.932,-7.816,60.568,-1.668,-7.8,60.832,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+35,J  FPC + FR4 stiffener + contact pads,F17  Matrix pad,gold,#E6B461,-1.412,-7.816,60.568,-1.148,-7.8,60.832,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+36,J  FPC + FR4 stiffener + contact pads,F18  Matrix pad,gold,#E6B461,-0.892,-7.816,60.568,-0.628,-7.8,60.832,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+37,J  FPC + FR4 stiffener + contact pads,F19  Matrix pad,gold,#E6B461,-1.932,-7.816,61.058,-1.668,-7.8,61.322,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+38,J  FPC + FR4 stiffener + contact pads,F20  Matrix pad,gold,#E6B461,-1.412,-7.816,61.058,-1.148,-7.8,61.322,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+39,J  FPC + FR4 stiffener + contact pads,F21  Matrix pad,gold,#E6B461,-0.892,-7.816,61.058,-0.628,-7.8,61.322,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+40,J  FPC + FR4 stiffener + contact pads,F22  B positive via array,gold,#E6B461,1.068,-7.816,22.468,1.332,-7.8,22.732,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+41,J  FPC + FR4 stiffener + contact pads,F23  B positive via array,gold,#E6B461,1.588,-7.816,22.468,1.852,-7.8,22.732,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+42,J  FPC + FR4 stiffener + contact pads,F24  B positive via array,gold,#E6B461,2.108,-7.816,22.468,2.372,-7.8,22.732,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+43,J  FPC + FR4 stiffener + contact pads,F25  B positive via array,gold,#E6B461,1.068,-7.816,22.958,1.332,-7.8,23.222,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+44,J  FPC + FR4 stiffener + contact pads,F26  B positive via array,gold,#E6B461,1.588,-7.816,22.958,1.852,-7.8,23.222,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+45,J  FPC + FR4 stiffener + contact pads,F27  B positive via array,gold,#E6B461,2.108,-7.816,22.958,2.372,-7.8,23.222,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+46,J  FPC + FR4 stiffener + contact pads,F28  B positive via array,gold,#E6B461,1.068,-7.816,23.448,1.332,-7.8,23.712,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+47,J  FPC + FR4 stiffener + contact pads,F29  B positive via array,gold,#E6B461,1.588,-7.816,23.448,1.852,-7.8,23.712,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+48,J  FPC + FR4 stiffener + contact pads,F30  B positive via array,gold,#E6B461,2.108,-7.816,23.448,2.372,-7.8,23.712,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+49,J  FPC + FR4 stiffener + contact pads,F31  B positive via array,gold,#E6B461,1.068,-7.816,23.938,1.332,-7.8,24.202,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+50,J  FPC + FR4 stiffener + contact pads,F32  B positive via array,gold,#E6B461,1.588,-7.816,23.938,1.852,-7.8,24.202,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+51,J  FPC + FR4 stiffener + contact pads,F33  B positive via array,gold,#E6B461,2.108,-7.816,23.938,2.372,-7.8,24.202,0.00088,图 02、12、13。用户确认背贴 FR4 无器件，排线折径及厚度推定
+52,K  Main board and DC socket,J1  Recessed insulator,seat,#191B1E,-1.75,6.05,59.95,1.75,9.55,67.55,28.75206,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+53,K  Main board and DC socket,J2  Bore lining  |  reference,ring,#777577,-1.395,6.405,60.2,1.395,9.195,66.55,4.5868,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+54,K  Main board and DC socket,J3  Centre pin  |  reference,pin,#D9B779,-0.35,7.45,60.2,0.35,8.15,65.75,2.09553,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+55,K  Main board and DC socket,D1  Flex solder fillet,blue,#275354,-3.96,7.6,39.004,-1.42,8.54,40.936,2.07749,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+56,K  Main board and DC socket,D2  Flex solder fillet,blue,#275354,-3.96,7.6,36.644,-1.42,8.54,38.576,2.07749,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+57,K  Main board and DC socket,D3  Flex solder fillet,blue,#275354,-3.96,7.6,34.284,-1.42,8.54,36.216,2.07749,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+58,K  Main board and DC socket,D4  Flex solder fillet,blue,#275354,-3.96,7.6,31.924,-1.42,8.54,33.856,2.07749,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+59,K  Main board and DC socket,D5  Flex solder fillet,blue,#275354,-3.96,7.6,29.564,-1.42,8.54,31.496,2.07749,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+60,K  Main board and DC socket,M01  Visible component envelope,tin,#C2CACF,-0.48,7.6,39.69155,0.09072,8.03,40.52555,0.20187,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+61,K  Main board and DC socket,M02  Visible component envelope,ceramic,#B49263,-0.48,7.6,37.62935,0.19565,8.03,38.46335,0.23933,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+62,K  Main board and DC socket,M03  Visible component envelope,tin,#C2CACF,-0.48,7.6,35.7881,0.07971,8.03,36.6221,0.19794,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+63,K  Main board and DC socket,M04  Visible component envelope,tin,#C2CACF,-0.48,7.6,33.65225,0.04087,8.03,34.48625,0.18407,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+64,K  Main board and DC socket,M05  Visible component envelope,ceramic,#B49263,-0.48,7.6,32.03195,0.04,8.03,32.86595,0.18376,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+65,K  Main board and DC socket,M06  Visible component envelope,tin,#C2CACF,-3.72087,7.6,22.89935,-2.76087,8.03,23.73335,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+66,K  Main board and DC socket,M07  Visible component envelope,tin,#C2CACF,-3.69304,7.6,21.13175,-2.73304,8.03,21.96575,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+67,K  Main board and DC socket,M08  Visible component envelope,ceramic,#B49263,-3.73652,7.6,19.2905,-2.77652,8.03,20.1245,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+68,K  Main board and DC socket,M09  Visible component envelope,tin,#C2CACF,-3.70754,7.6,17.44925,-2.74754,8.03,18.28325,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+69,K  Main board and DC socket,M10  Visible component envelope,ceramic,#B49263,-3.31855,7.6,15.7553,-2.35855,8.03,16.5893,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+70,K  Main board and DC socket,M11  Visible component envelope,tin,#C2CACF,-2.06,7.6,14.06135,-1.1,8.03,14.89535,0.34085,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+71,K  Main board and DC socket,R01  DJ27-R0D PCB,pcb,#164E39,-4.15,5.27,10.21,4.15,7.6,66.44,273.33052,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+72,K  Main board and DC socket,R04  Fiducial,legend,#E9E8D7,-3.24,7.6,52.04,-1.92,7.615,53.36,0.02053,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+73,K  Main board and DC socket,R05  Fiducial,legend,#E9E8D7,0.81,7.6,21.09,2.13,7.615,22.41,0.02053,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+74,K  Main board and DC socket,R07  DC solder rail,tin,#C2CACF,-1.69,5.85,58.3,1.69,6.32,59.95,2.62018,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+75,K  Main board and DC socket,R08  Shield with spring tongue and side rebates,can,#ADAFAB,-2.67,5.85,59.95,2.67,9.75,67.55,83.25433,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+76,K  Main board and DC socket,R09  Jack solder foot,tin,#C2CACF,-2.25,6.65,56.81,-1.47,7.71,59.95,1.24455,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+77,K  Main board and DC socket,R10  Jack solder foot,tin,#C2CACF,1.47,6.65,56.81,2.25,7.71,59.95,1.24455,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+78,K  Main board and DC socket,T01  PCB inward masked area,bond,#292E35,-2.63,6.3,18.48,2.63,7.0,54.95,122.28606,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+79,K  Main board and DC socket,T02  PCB partial visible cluster,tin,#C2CACF,0.38,6.4,14.68,3.17,7.0,17.67,4.94643,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+80,K  Main board and DC socket,V01  Plated barrel,gold,#E6B461,3.36,6.979,57.48,4.0,7.632,58.12,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+81,K  Main board and DC socket,V02  Plated barrel,gold,#E6B461,3.36,6.979,56.75,4.0,7.632,57.39,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+82,K  Main board and DC socket,V03  Plated barrel,gold,#E6B461,3.36,6.979,56.02,4.0,7.632,56.66,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+83,K  Main board and DC socket,V04  Plated barrel,gold,#E6B461,3.36,6.979,55.29,4.0,7.632,55.93,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+84,K  Main board and DC socket,V05  Plated barrel,gold,#E6B461,3.36,6.979,54.56,4.0,7.632,55.2,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+85,K  Main board and DC socket,V06  Plated barrel,gold,#E6B461,3.36,6.979,53.83,4.0,7.632,54.47,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+86,K  Main board and DC socket,V07  Plated barrel,gold,#E6B461,3.36,6.979,53.1,4.0,7.632,53.74,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+87,K  Main board and DC socket,V08  Plated barrel,gold,#E6B461,3.36,6.979,52.37,4.0,7.632,53.01,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+88,K  Main board and DC socket,V09  Plated barrel,gold,#E6B461,3.36,6.979,51.64,4.0,7.632,52.28,0.0347,主板和接口按图 02、04、11 及图集 05 推定。内侧按可见范围
+89,W  Continuous polymer carrier,W01  Twin saddle with four flared stakes,standoff,#27292D,-3.35,-8.1,1.77,3.35,7.86,66.43,2704.97595,用户确认一体塑料支架。端面及定位柱按影像估测，内部截面推定
+90,H  Nickel interconnections,L1  Slotted series bridge with B1 return,link,#B8BDC2,-13.85,-3.6,46.06,13.85,8.93,66.9,38.64399,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+91,H  Nickel interconnections,L2  Lower positive round pad and L return,link,#B8BDC2,-13.6,-7.75,1.5,1.92007,3.35,8.94,14.09728,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+92,H  Nickel interconnections,L3  Lower negative round pad with jog,link,#B8BDC2,-1.34092,-5.05,1.5,15.3,7.75,12.68,20.07585,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+93,H  Nickel interconnections,L4  B positive FPC terminal,link,#B8BDC2,-2.15,-7.95,15.13,1.49,-7.8,20.91,3.13075,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+94,H  Nickel interconnections,L5  Positive overlap,link,#B8BDC2,-1.51,-7.6,5.84,1.65,-7.45,9.61,1.78183,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表
+95,H  Nickel interconnections,L6  Covered KT15 span - exterior only,amber,#DAA311,-2.08,-7.97,9.61,2.19,-7.21,15.13,17.87561,图集 04 至 06、视频两端及图 02、11。焊点详见坐标表

@@ -1,0 +1,56 @@
+# Hasselblad VHB1 • A3
+
+哈苏 X 系列 3400 mAh 电池的独立机械复原。模型覆盖四件外壳、两节圆柱电芯、连续支架、软板与补强、主板、插座和镍片。设计依据包括多视角商品照、维修样件和公开规格。没有原厂机械图或 CT 数据。
+
+![模型分解视图](Renders/exploded.png)
+
+## 打开模型
+
+| 文件 | 适用场景 |
+|---|---|
+| [A3.FCStd](A3.FCStd) | 在 FreeCAD 内改草图、圆角和布尔特征 |
+| [A3.step](A3.step) | 直接编辑、装配与测量 |
+| [A3_marked.step](A3_marked.step) | 后壳带主要字样浅刻，深度为表现值 |
+| [A3_PBR.glb](A3_PBR.glb) | 自绘丝印、多语言铭牌、材料和细纹 |
+| [A3_view.html](A3_view.html) | 下载后在支持 WebGL 2 的浏览器离线打开，20 个视角，可单独查看零件组 |
+| [Shell](Shell) | 前壳、后壳、顶部铝片、密封圈、拆盖及合盖状态 |
+| [Parts](Parts) | 独立支架、FPC 与补强、主 PCB、镍片 |
+| [尺寸依据](Report/parameters.csv) · [零件明细](parts.csv) | 外形、内腔、支架、板件、折弯和压头参数 |
+
+CAD 单位为毫米，glTF 使用米。原点在顶部贴片外表面中心，+Z 指向充电孔，−Y 指向相机触点，分型面为 Y = 0。外包络为 42.30 × 21.80 × 68.40 mm。尺寸为复原值，不能据此推断加工公差。STEP 保留实体和曲面，特征历史保存在 FreeCAD 原生文件内。
+
+## 装配细节
+
+* **四件外壳**　两半塑料壳、周向密封圈与顶部铝片。贴片的粘接厚度并入背侧台阶。前壳含内凸台、导槽和四孔，后壳含插座限位弧筋、侧耳和 U 形筋。两半壳按零间隙贴合，未确认有卡扣。可另查 [贴合面 STEP](Report/Contact_Y0.step) 和 [DXF](Report/Contact_Y0.dxf)。约 171.02 mm² 是几何公共面积，施胶范围未知。
+* **连续塑料支架**　两圆弧座、端部台阶、支撑面、软板通道及四个一体固定点。压头按翻边和凹窝重建，工艺可能为塑料铆接。没有原厂制程记录，柱根、内部槽形和压头尺寸属于估计。
+* **板件**　一块主 PCB 和一条连续弯折的 FPC。触点区背面贴 FR4，无背面器件。排线伸至主板的五个焊区。插座包括中心针、内衬、冲压舌片、短窗、侧缺口、焊脚。2.5 × 0.7 mm 为插头参考规格，母座内部配合未测。
+* **电芯与镍片**　两节反向的 NCR18650GA 几何样件，含套膜、颈槽、端部折边、端子和绝缘环。电芯内部为包络。带双长孔的跨接片折至 B1，另两片从贴片端分别折向主板与软板。四个电芯端和四个搭接区共建 32 处压印。遮挡部分根据同类位置补齐，压痕不代表实际熔核或点焊工艺。
+* **依据范围**　不同拆修批次的板号、喷码和电芯存在差异。板内侧只表达可见范围。不含隐藏铜层、真实网表或未经定位的芯片。BQ28Z610 的装配位置没有可核对的影像。整机用于几何及外观研究，不能直接作为开模、加工、电气互换或维修的依据。
+
+![插孔端镍片](Renders/jack_end.png)
+
+## 丝印与外观
+
+![FPC 矢量字形](Renders/flex_label.png)
+
+板面由矢量路径、圆形与圆角矩形生成，仅包含阻焊底色、焊盘、孔位和丝印。无需原始照片即可生成材质。主板和 FPC 的字符使用独立的笔画和间距参数，无铜层走线。字形依据局部字框重绘。原厂字库、个别反光字符及批次码无法由影像完全确认。
+
+[主板 SVG](Source/DJ27_PCB.svg) · [软板 SVG](Source/DJ27_FPC.svg) · [笔画与位置表](Report/letters.csv) · [默认背壳](Source/VHB1_label.svg) · [另一批背壳](Source/Label_07.svg)
+
+主板 UV 的毫米坐标为 U = 66.44 − Z，V = 4.15 + X。FPC 为 U = 62.58 − Z，V = 3.5 − X。丝印的 U、V 对应字行左下角，旋转角沿图面顺时针计。图 07 版铭牌在查看器中单独切换，原照片中被遮挡的识别码留空。
+
+## 修改及复查
+
+1. 在 [Source](Source) 的工作副本中改 `VHB1_dimensions.json` 或 `interior.json`。前者驱动外形，后者驱动板件、支架和镍片。细部曲线还可在 `inside.py` 和 `routing.py` 中修改。
+2. Python 3.13 与 build123d 0.13.0 下执行 `python assembly.py` 生成 STEP、零件表、焊印表和原生建模所需的中间文件。刻字使用 Arial，缺少该字体时可能发生字体替换。
+3. 使用 FreeCAD 1.1.4 的 FreeCADCmd 依次运行 `native.py`、`gui.py`、`testfeatures.py`。第二步需要可用的 FreeCAD GUI 库。原生文档有 39 个草图与 77 个圆角特征，部分截面圆弧需改草图半径。修改参数后重新检查相邻实体与相切关系。
+4. 执行 `python check.py A3.step A3_marked.step` 和 `python sections.py`。另可用 `python seam.py` 导出贴合面，需 ezdxf、NumPy。
+5. [lettering.py](Source/lettering.py) 定义板面笔画，[artboards.py](Source/artboards.py) 生成两块板的图层。执行 `python surface.py` 生成 GLB，需 numpy、opencv-python、Pillow、resvg-py。再用 `npm ci` 和 `python packview.py` 创建独立查看器。Three.js 许可见 [Third-party notice](Source/ThreeJS-LICENSE.txt)。
+
+随附 [检测记录](Checks) 包括 STEP 重读、实体有效性和体积干涉、FreeCAD 参数回算、GLB 材质校验。[37 组界面间距](Report/fit_check.csv) 为导入几何的最短距离。[压印坐标表](Report/welds.csv) 标注各组依据。零间距只表示接触，不能证明导电、粘接或承载性能。
+
+## 公开参考
+
+影像结构参照[电芯拆解图集](https://xhslink.com/o/ASLTAi28mS0)、[两端与支架视频](https://xhslink.com/o/2jECtJOYjaQ)和[贴片拆除视频](https://xhslink.com/o/7DMFSJfIa2N)。电芯尺寸参照[松下工业电池目录](https://energy.panasonic.com/dam/master/pdf/eu/catalog/Panasonic_Industrial-Batteries-For-Professionals_Short-Form-Catalog.pdf#page=18)。压头外形可对照 [Branson 塑料铆接设计指南](https://www.branson.emerson.com/is/content/emerson/en/corporate/branson/documents/thermal-staking-design-guide-pgs.pdf#page=3)。
+
+本项目与哈苏没有隶属关系。产品名称及图形标识仅用于描述研究对象。

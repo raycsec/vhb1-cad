@@ -1,0 +1,32 @@
+{
+  "file": "Carrier.step",
+  "size_mm": [
+    6.7,
+    15.960000099999998,
+    64.66000000000001
+  ],
+  "solid_count": 1,
+  "parts": [
+    {
+      "part": "1",
+      "valid": true,
+      "faces": 103,
+      "closed": true,
+      "volume_mm3": 2704.97595,
+      "bbox": [
+        [
+          -3.35,
+          -8.100000099999999,
+          1.77
+        ],
+        [
+          3.35,
+          7.86,
+          66.43
+        ]
+      ]
+    }
+  ],
+  "interference_mm3": {},
+  "common_tests": 0
+}

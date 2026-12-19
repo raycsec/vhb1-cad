@@ -1,0 +1,1818 @@
+{
+  "file": "A3.step",
+  "size_mm": [
+    42.3000002,
+    21.8,
+    68.40000010000001
+  ],
+  "solid_count": 95,
+  "parts": [
+    {
+      "part": "01__Front_moulding__|__keyed_track",
+      "valid": true,
+      "faces": 212,
+      "closed": true,
+      "volume_mm3": 3700.63462,
+      "bbox": [
+        [
+          -21.1500001,
+          -10.9,
+          0.5999999
+        ],
+        [
+          21.150000100000003,
+          1.0000000062034484e-07,
+          68.40000010000001
+        ]
+      ]
+    },
+    {
+      "part": "02__Rear_moulding__|__DC_port",
+      "valid": true,
+      "faces": 120,
+      "closed": true,
+      "volume_mm3": 3981.26111,
+      "bbox": [
+        [
+          -21.1500001,
+          -1.0000000060021432e-07,
+          0.5999999
+        ],
+        [
+          21.150000100000003,
+          10.9,
+          68.40000010000001
+        ]
+      ]
+    },
+    {
+      "part": "03__Aluminium_cap_with_bond_allowance",
+      "valid": true,
+      "faces": 15,
+      "closed": true,
+      "volume_mm3": 486.39033,
+      "bbox": [
+        [
+          -21.15,
+          -10.9,
+          0.0
+        ],
+        [
+          21.15,
+          10.9,
+          0.6
+        ]
+      ]
+    },
+    {
+      "part": "04__Perimeter_seal",
+      "valid": true,
+      "faces": 10,
+      "closed": true,
+      "volume_mm3": 73.77382,
+      "bbox": [
+        [
+          -21.059015878782002,
+          -10.809015778781001,
+          1.1999998695215366
+        ],
+        [
+          21.059015878782002,
+          10.809015778782001,
+          1.9900001003778145
+        ]
+      ]
+    },
+    {
+      "part": "CL1__Steel_can_with_rolled_neck",
+      "valid": true,
+      "faces": 9,
+      "closed": true,
+      "volume_mm3": 16394.80667,
+      "bbox": [
+        [
+          -19.265048561569998,
+          -9.01504856157,
+          2.29
+        ],
+        [
+          -1.2349514384299998,
+          9.01504856157,
+          66.60087314312499
+        ]
+      ]
+    },
+    {
+      "part": "CL2__Heat_shrink_jacket",
+      "valid": true,
+      "faces": 17,
+      "closed": true,
+      "volume_mm3": 388.01996,
+      "bbox": [
+        [
+          -19.3700001,
+          -9.120000099999999,
+          2.182
+        ],
+        [
+          -1.1299999000000007,
+          9.1200001,
+          66.70063390281699
+        ]
+      ]
+    },
+    {
+      "part": "CL3__Bottom_disc",
+      "valid": true,
+      "faces": 5,
+      "closed": true,
+      "volume_mm3": 27.29787,
+      "bbox": [
+        [
+          -17.870000100000002,
+          -7.6200001,
+          66.59999990000001
+        ],
+        [
+          -2.6299999,
+          7.6200001,
+          66.7500001
+        ]
+      ]
+    },
+    {
+      "part": "CL4__Terminal_gasket",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 70.86511,
+      "bbox": [
+        [
+          -18.39,
+          -8.14,
+          1.83
+        ],
+        [
+          -2.1099999999999994,
+          8.14,
+          2.29
+        ]
+      ]
+    },
+    {
+      "part": "CL5__Pressed_terminal",
+      "valid": true,
+      "faces": 6,
+      "closed": true,
+      "volume_mm3": 28.94015,
+      "bbox": [
+        [
+          -14.35,
+          -4.1,
+          1.65
+        ],
+        [
+          -6.15,
+          4.1,
+          2.29
+        ]
+      ]
+    },
+    {
+      "part": "CL6__Rolled_lip",
+      "valid": true,
+      "faces": 5,
+      "closed": true,
+      "volume_mm3": 13.99562,
+      "bbox": [
+        [
+          -19.03,
+          -8.78,
+          1.83
+        ],
+        [
+          -1.47,
+          8.78,
+          2.29
+        ]
+      ]
+    },
+    {
+      "part": "CL7__Annular_end_insulator",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 27.06185,
+      "bbox": [
+        [
+          -18.78,
+          -8.53,
+          1.66
+        ],
+        [
+          -1.72,
+          8.53,
+          1.83
+        ]
+      ]
+    },
+    {
+      "part": "CL8__Jacket_end_return",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 5.15878,
+      "bbox": [
+        [
+          -18.66,
+          -8.41,
+          66.6
+        ],
+        [
+          -1.8399999999999999,
+          8.41,
+          66.738
+        ]
+      ]
+    },
+    {
+      "part": "CR1__Steel_can_with_rolled_neck",
+      "valid": true,
+      "faces": 9,
+      "closed": true,
+      "volume_mm3": 16394.80667,
+      "bbox": [
+        [
+          1.2349514384299998,
+          -9.01504856157,
+          1.7991268568749998
+        ],
+        [
+          19.26504856157,
+          9.01504856157,
+          66.11
+        ]
+      ]
+    },
+    {
+      "part": "CR2__Heat_shrink_jacket",
+      "valid": true,
+      "faces": 17,
+      "closed": true,
+      "volume_mm3": 388.01996,
+      "bbox": [
+        [
+          1.1300000000000008,
+          -9.12,
+          1.6993660971829998
+        ],
+        [
+          19.3700001,
+          9.120000099999999,
+          66.218
+        ]
+      ]
+    },
+    {
+      "part": "CR3__Bottom_disc",
+      "valid": true,
+      "faces": 5,
+      "closed": true,
+      "volume_mm3": 27.29787,
+      "bbox": [
+        [
+          2.6299999,
+          -7.6200001,
+          1.65
+        ],
+        [
+          17.870000100000002,
+          7.6200001,
+          1.8
+        ]
+      ]
+    },
+    {
+      "part": "CR4__Terminal_gasket",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 70.86511,
+      "bbox": [
+        [
+          2.1099999999999994,
+          -8.14,
+          66.11
+        ],
+        [
+          18.39,
+          8.14,
+          66.57
+        ]
+      ]
+    },
+    {
+      "part": "CR5__Pressed_terminal",
+      "valid": true,
+      "faces": 6,
+      "closed": true,
+      "volume_mm3": 28.94015,
+      "bbox": [
+        [
+          6.15,
+          -4.1,
+          66.11
+        ],
+        [
+          14.35,
+          4.1,
+          66.75
+        ]
+      ]
+    },
+    {
+      "part": "CR6__Rolled_lip",
+      "valid": true,
+      "faces": 5,
+      "closed": true,
+      "volume_mm3": 13.99562,
+      "bbox": [
+        [
+          1.4700000000000006,
+          -8.78,
+          66.11
+        ],
+        [
+          19.03,
+          8.78,
+          66.57
+        ]
+      ]
+    },
+    {
+      "part": "CR7__Annular_end_insulator",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 27.06185,
+      "bbox": [
+        [
+          1.7200000000000006,
+          -8.53,
+          66.57
+        ],
+        [
+          18.78,
+          8.53,
+          66.74
+        ]
+      ]
+    },
+    {
+      "part": "CR8__Jacket_end_return",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 5.15878,
+      "bbox": [
+        [
+          1.8399999999999999,
+          -8.41,
+          1.662
+        ],
+        [
+          18.66,
+          8.41,
+          1.8
+        ]
+      ]
+    },
+    {
+      "part": "P1__Round__|__d_11_665",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 1.48288,
+      "bbox": [
+        [
+          -2.67,
+          -8.440000000000001,
+          55.714999899999995
+        ],
+        [
+          -0.6299999999999999,
+          -7.8,
+          57.755000100000004
+        ]
+      ]
+    },
+    {
+      "part": "P2__Round__|__d_14_865",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 1.48288,
+      "bbox": [
+        [
+          -2.67,
+          -8.440000000000001,
+          52.51499989999999
+        ],
+        [
+          -0.6299999999999999,
+          -7.8,
+          54.5550001
+        ]
+      ]
+    },
+    {
+      "part": "P3__Oblong__|__d_8_265",
+      "valid": true,
+      "faces": 14,
+      "closed": true,
+      "volume_mm3": 3.34108,
+      "bbox": [
+        [
+          1.0299999999999998,
+          -8.440000000000001,
+          57.915
+        ],
+        [
+          3.0700000000000003,
+          -7.8,
+          62.355000000000004
+        ]
+      ]
+    },
+    {
+      "part": "P4__Oblong__|__d_18_265",
+      "valid": true,
+      "faces": 14,
+      "closed": true,
+      "volume_mm3": 3.34108,
+      "bbox": [
+        [
+          1.0299999999999998,
+          -8.440000000000001,
+          47.915
+        ],
+        [
+          3.0700000000000003,
+          -7.8,
+          52.355000000000004
+        ]
+      ]
+    },
+    {
+      "part": "F01__DJ27-CON-R0D_folded_FPC",
+      "valid": true,
+      "faces": 64,
+      "closed": true,
+      "volume_mm3": 82.53827,
+      "bbox": [
+        [
+          -3.95,
+          -7.8,
+          17.7
+        ],
+        [
+          3.5,
+          7.75,
+          62.58
+        ]
+      ]
+    },
+    {
+      "part": "F02__FR4_drilled_stiffener",
+      "valid": true,
+      "faces": 16,
+      "closed": true,
+      "volume_mm3": 183.45456,
+      "bbox": [
+        [
+          -3.500000000000008,
+          -7.65,
+          17.7
+        ],
+        [
+          3.5,
+          -7.05,
+          62.58
+        ]
+      ]
+    },
+    {
+      "part": "F05__Registration_dot",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.05671,
+      "bbox": [
+        [
+          -2.83,
+          -7.82,
+          45.309999999999995
+        ],
+        [
+          -0.9299999999999999,
+          -7.8,
+          47.21
+        ]
+      ]
+    },
+    {
+      "part": "F10__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.932,
+          -7.816,
+          59.588
+        ],
+        [
+          -1.6680000000000001,
+          -7.8,
+          59.852
+        ]
+      ]
+    },
+    {
+      "part": "F11__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.412,
+          -7.816,
+          59.588
+        ],
+        [
+          -1.1480000000000001,
+          -7.8,
+          59.852
+        ]
+      ]
+    },
+    {
+      "part": "F12__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -0.892,
+          -7.816,
+          59.588
+        ],
+        [
+          -0.628,
+          -7.8,
+          59.852
+        ]
+      ]
+    },
+    {
+      "part": "F13__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.932,
+          -7.816,
+          60.078
+        ],
+        [
+          -1.6680000000000001,
+          -7.8,
+          60.342
+        ]
+      ]
+    },
+    {
+      "part": "F14__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.412,
+          -7.816,
+          60.078
+        ],
+        [
+          -1.1480000000000001,
+          -7.8,
+          60.342
+        ]
+      ]
+    },
+    {
+      "part": "F15__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -0.892,
+          -7.816,
+          60.078
+        ],
+        [
+          -0.628,
+          -7.8,
+          60.342
+        ]
+      ]
+    },
+    {
+      "part": "F16__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.932,
+          -7.816,
+          60.568000000000005
+        ],
+        [
+          -1.6680000000000001,
+          -7.8,
+          60.832
+        ]
+      ]
+    },
+    {
+      "part": "F17__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.412,
+          -7.816,
+          60.568000000000005
+        ],
+        [
+          -1.1480000000000001,
+          -7.8,
+          60.832
+        ]
+      ]
+    },
+    {
+      "part": "F18__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -0.892,
+          -7.816,
+          60.568000000000005
+        ],
+        [
+          -0.628,
+          -7.8,
+          60.832
+        ]
+      ]
+    },
+    {
+      "part": "F19__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.932,
+          -7.816,
+          61.058
+        ],
+        [
+          -1.6680000000000001,
+          -7.8,
+          61.322
+        ]
+      ]
+    },
+    {
+      "part": "F20__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -1.412,
+          -7.816,
+          61.058
+        ],
+        [
+          -1.1480000000000001,
+          -7.8,
+          61.322
+        ]
+      ]
+    },
+    {
+      "part": "F21__Matrix_pad",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          -0.892,
+          -7.816,
+          61.058
+        ],
+        [
+          -0.628,
+          -7.8,
+          61.322
+        ]
+      ]
+    },
+    {
+      "part": "F22__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.068,
+          -7.816,
+          22.468
+        ],
+        [
+          1.3319999999999999,
+          -7.8,
+          22.732000000000003
+        ]
+      ]
+    },
+    {
+      "part": "F23__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.588,
+          -7.816,
+          22.468
+        ],
+        [
+          1.8519999999999999,
+          -7.8,
+          22.732000000000003
+        ]
+      ]
+    },
+    {
+      "part": "F24__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          2.108,
+          -7.816,
+          22.468
+        ],
+        [
+          2.3720000000000003,
+          -7.8,
+          22.732000000000003
+        ]
+      ]
+    },
+    {
+      "part": "F25__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.068,
+          -7.816,
+          22.958
+        ],
+        [
+          1.3319999999999999,
+          -7.8,
+          23.222
+        ]
+      ]
+    },
+    {
+      "part": "F26__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.588,
+          -7.816,
+          22.958
+        ],
+        [
+          1.8519999999999999,
+          -7.8,
+          23.222
+        ]
+      ]
+    },
+    {
+      "part": "F27__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          2.108,
+          -7.816,
+          22.958
+        ],
+        [
+          2.3720000000000003,
+          -7.8,
+          23.222
+        ]
+      ]
+    },
+    {
+      "part": "F28__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.068,
+          -7.816,
+          23.447999999999997
+        ],
+        [
+          1.3319999999999999,
+          -7.8,
+          23.712
+        ]
+      ]
+    },
+    {
+      "part": "F29__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.588,
+          -7.816,
+          23.447999999999997
+        ],
+        [
+          1.8519999999999999,
+          -7.8,
+          23.712
+        ]
+      ]
+    },
+    {
+      "part": "F30__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          2.108,
+          -7.816,
+          23.447999999999997
+        ],
+        [
+          2.3720000000000003,
+          -7.8,
+          23.712
+        ]
+      ]
+    },
+    {
+      "part": "F31__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.068,
+          -7.816,
+          23.938
+        ],
+        [
+          1.3319999999999999,
+          -7.8,
+          24.202
+        ]
+      ]
+    },
+    {
+      "part": "F32__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          1.588,
+          -7.816,
+          23.938
+        ],
+        [
+          1.8519999999999999,
+          -7.8,
+          24.202
+        ]
+      ]
+    },
+    {
+      "part": "F33__B_positive_via_array",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.00088,
+      "bbox": [
+        [
+          2.108,
+          -7.816,
+          23.938
+        ],
+        [
+          2.3720000000000003,
+          -7.8,
+          24.202
+        ]
+      ]
+    },
+    {
+      "part": "J1__Recessed_insulator",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 28.75206,
+      "bbox": [
+        [
+          -1.75,
+          6.05,
+          59.95
+        ],
+        [
+          1.75,
+          9.55,
+          67.55
+        ]
+      ]
+    },
+    {
+      "part": "J2__Bore_lining__|__reference",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 4.5868,
+      "bbox": [
+        [
+          -1.395,
+          6.404999999999999,
+          60.2
+        ],
+        [
+          1.395,
+          9.195,
+          66.55
+        ]
+      ]
+    },
+    {
+      "part": "J3__Centre_pin__|__reference",
+      "valid": true,
+      "faces": 4,
+      "closed": true,
+      "volume_mm3": 2.09553,
+      "bbox": [
+        [
+          -0.35000010000001425,
+          7.449999899999986,
+          60.2
+        ],
+        [
+          0.35000010000001425,
+          8.150000100000014,
+          65.7500001
+        ]
+      ]
+    },
+    {
+      "part": "D1__Flex_solder_fillet",
+      "valid": true,
+      "faces": 21,
+      "closed": true,
+      "volume_mm3": 2.07749,
+      "bbox": [
+        [
+          -3.96,
+          7.6,
+          39.004
+        ],
+        [
+          -1.42,
+          8.54,
+          40.936
+        ]
+      ]
+    },
+    {
+      "part": "D2__Flex_solder_fillet",
+      "valid": true,
+      "faces": 21,
+      "closed": true,
+      "volume_mm3": 2.07749,
+      "bbox": [
+        [
+          -3.96,
+          7.6,
+          36.644
+        ],
+        [
+          -1.42,
+          8.54,
+          38.576
+        ]
+      ]
+    },
+    {
+      "part": "D3__Flex_solder_fillet",
+      "valid": true,
+      "faces": 21,
+      "closed": true,
+      "volume_mm3": 2.07749,
+      "bbox": [
+        [
+          -3.96,
+          7.6,
+          34.284
+        ],
+        [
+          -1.42,
+          8.54,
+          36.216
+        ]
+      ]
+    },
+    {
+      "part": "D4__Flex_solder_fillet",
+      "valid": true,
+      "faces": 21,
+      "closed": true,
+      "volume_mm3": 2.07749,
+      "bbox": [
+        [
+          -3.96,
+          7.6,
+          31.924
+        ],
+        [
+          -1.42,
+          8.54,
+          33.856
+        ]
+      ]
+    },
+    {
+      "part": "D5__Flex_solder_fillet",
+      "valid": true,
+      "faces": 21,
+      "closed": true,
+      "volume_mm3": 2.07749,
+      "bbox": [
+        [
+          -3.96,
+          7.6,
+          29.564
+        ],
+        [
+          -1.42,
+          8.54,
+          31.496
+        ]
+      ]
+    },
+    {
+      "part": "M01__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.20187,
+      "bbox": [
+        [
+          -0.48,
+          7.6,
+          39.69155
+        ],
+        [
+          0.09072463768116,
+          8.03,
+          40.52555
+        ]
+      ]
+    },
+    {
+      "part": "M02__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.23933,
+      "bbox": [
+        [
+          -0.48,
+          7.6,
+          37.62935
+        ],
+        [
+          0.195652173913,
+          8.03,
+          38.46335
+        ]
+      ]
+    },
+    {
+      "part": "M03__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.19794,
+      "bbox": [
+        [
+          -0.48,
+          7.6,
+          35.7881
+        ],
+        [
+          0.07971014492754,
+          8.03,
+          36.6221
+        ]
+      ]
+    },
+    {
+      "part": "M04__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.18407,
+      "bbox": [
+        [
+          -0.48,
+          7.6,
+          33.65225
+        ],
+        [
+          0.0408695652174,
+          8.03,
+          34.48625
+        ]
+      ]
+    },
+    {
+      "part": "M05__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.18376,
+      "bbox": [
+        [
+          -0.48,
+          7.6,
+          32.03195
+        ],
+        [
+          0.04,
+          8.03,
+          32.86595
+        ]
+      ]
+    },
+    {
+      "part": "M06__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.34085,
+      "bbox": [
+        [
+          -3.7208695652170003,
+          7.6,
+          22.89935
+        ],
+        [
+          -2.760869565217,
+          8.03,
+          23.73335
+        ]
+      ]
+    },
+    {
+      "part": "M07__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.34085,
+      "bbox": [
+        [
+          -3.693043478261,
+          7.6,
+          21.13175
+        ],
+        [
+          -2.733043478261,
+          8.03,
+          21.96575
+        ]
+      ]
+    },
+    {
+      "part": "M08__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.34085,
+      "bbox": [
+        [
+          -3.73652173913,
+          7.6,
+          19.2905
+        ],
+        [
+          -2.7765217391299997,
+          8.03,
+          20.1245
+        ]
+      ]
+    },
+    {
+      "part": "M09__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.34085,
+      "bbox": [
+        [
+          -3.707536231884,
+          7.6,
+          17.44925
+        ],
+        [
+          -2.7475362318839998,
+          8.03,
+          18.28325
+        ]
+      ]
+    },
+    {
+      "part": "M10__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.34085,
+      "bbox": [
+        [
+          -3.318550724638,
+          7.6,
+          15.7553
+        ],
+        [
+          -2.358550724638,
+          8.03,
+          16.5893
+        ]
+      ]
+    },
+    {
+      "part": "M11__Visible_component_envelope",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 0.34085,
+      "bbox": [
+        [
+          -2.06,
+          7.6,
+          14.06135
+        ],
+        [
+          -1.1,
+          8.03,
+          14.89535
+        ]
+      ]
+    },
+    {
+      "part": "R01__DJ27-R0D_PCB",
+      "valid": true,
+      "faces": 50,
+      "closed": true,
+      "volume_mm3": 273.33052,
+      "bbox": [
+        [
+          -4.15,
+          5.27,
+          10.21
+        ],
+        [
+          4.15,
+          7.6,
+          66.44
+        ]
+      ]
+    },
+    {
+      "part": "R04__Fiducial",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.02053,
+      "bbox": [
+        [
+          -3.24,
+          7.6,
+          52.040000000000006
+        ],
+        [
+          -1.92,
+          7.615,
+          53.36
+        ]
+      ]
+    },
+    {
+      "part": "R05__Fiducial",
+      "valid": true,
+      "faces": 3,
+      "closed": true,
+      "volume_mm3": 0.02053,
+      "bbox": [
+        [
+          0.8099999999999999,
+          7.6,
+          21.09
+        ],
+        [
+          2.13,
+          7.615,
+          22.41
+        ]
+      ]
+    },
+    {
+      "part": "R07__DC_solder_rail",
+      "valid": true,
+      "faces": 10,
+      "closed": true,
+      "volume_mm3": 2.62018,
+      "bbox": [
+        [
+          -1.69,
+          5.85,
+          58.3
+        ],
+        [
+          1.69,
+          6.32,
+          59.95
+        ]
+      ]
+    },
+    {
+      "part": "R08__Shield_with_spring_tongue_and_side_rebates",
+      "valid": true,
+      "faces": 75,
+      "closed": true,
+      "volume_mm3": 83.25433,
+      "bbox": [
+        [
+          -2.6700000999999998,
+          5.85,
+          59.9499999
+        ],
+        [
+          2.6700000999999998,
+          9.7500001,
+          67.55000009999999
+        ]
+      ]
+    },
+    {
+      "part": "R09__Jack_solder_foot",
+      "valid": true,
+      "faces": 18,
+      "closed": true,
+      "volume_mm3": 1.24455,
+      "bbox": [
+        [
+          -2.2500001,
+          6.65,
+          56.81
+        ],
+        [
+          -1.4699999,
+          7.7100001,
+          59.950000100000004
+        ]
+      ]
+    },
+    {
+      "part": "R10__Jack_solder_foot",
+      "valid": true,
+      "faces": 18,
+      "closed": true,
+      "volume_mm3": 1.24455,
+      "bbox": [
+        [
+          1.4699999,
+          6.65,
+          56.81
+        ],
+        [
+          2.2500001,
+          7.7100001,
+          59.950000100000004
+        ]
+      ]
+    },
+    {
+      "part": "T01__PCB_inward_masked_area",
+      "valid": true,
+      "faces": 16,
+      "closed": true,
+      "volume_mm3": 122.28606,
+      "bbox": [
+        [
+          -2.63,
+          6.3,
+          18.48
+        ],
+        [
+          2.63,
+          7.0,
+          54.95
+        ]
+      ]
+    },
+    {
+      "part": "T02__PCB_partial_visible_cluster",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 4.94643,
+      "bbox": [
+        [
+          0.38,
+          6.3999999999999995,
+          14.68
+        ],
+        [
+          3.17,
+          7.0,
+          17.67
+        ]
+      ]
+    },
+    {
+      "part": "V01__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          57.48
+        ],
+        [
+          4.0,
+          7.632,
+          58.12
+        ]
+      ]
+    },
+    {
+      "part": "V02__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          56.75
+        ],
+        [
+          4.0,
+          7.632,
+          57.39
+        ]
+      ]
+    },
+    {
+      "part": "V03__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          56.02
+        ],
+        [
+          4.0,
+          7.632,
+          56.660000000000004
+        ]
+      ]
+    },
+    {
+      "part": "V04__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          55.29
+        ],
+        [
+          4.0,
+          7.632,
+          55.93
+        ]
+      ]
+    },
+    {
+      "part": "V05__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          54.56
+        ],
+        [
+          4.0,
+          7.632,
+          55.2
+        ]
+      ]
+    },
+    {
+      "part": "V06__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          53.83
+        ],
+        [
+          4.0,
+          7.632,
+          54.47
+        ]
+      ]
+    },
+    {
+      "part": "V07__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          53.1
+        ],
+        [
+          4.0,
+          7.632,
+          53.74
+        ]
+      ]
+    },
+    {
+      "part": "V08__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          52.37
+        ],
+        [
+          4.0,
+          7.632,
+          53.01
+        ]
+      ]
+    },
+    {
+      "part": "V09__Plated_barrel",
+      "valid": true,
+      "faces": 8,
+      "closed": true,
+      "volume_mm3": 0.0347,
+      "bbox": [
+        [
+          3.3600000000000003,
+          6.979,
+          51.64
+        ],
+        [
+          4.0,
+          7.632,
+          52.28
+        ]
+      ]
+    },
+    {
+      "part": "W01__Twin_saddle_with_four_flared_stakes",
+      "valid": true,
+      "faces": 103,
+      "closed": true,
+      "volume_mm3": 2704.97595,
+      "bbox": [
+        [
+          -3.35,
+          -8.100000099999999,
+          1.77
+        ],
+        [
+          3.35,
+          7.86,
+          66.43
+        ]
+      ]
+    },
+    {
+      "part": "L1__Slotted_series_bridge_with_B1_return",
+      "valid": true,
+      "faces": 63,
+      "closed": true,
+      "volume_mm3": 38.64399,
+      "bbox": [
+        [
+          -13.85,
+          -3.6,
+          46.06
+        ],
+        [
+          13.85,
+          8.93,
+          66.9
+        ]
+      ]
+    },
+    {
+      "part": "L2__Lower_positive_round_pad_and_L_return",
+      "valid": true,
+      "faces": 33,
+      "closed": true,
+      "volume_mm3": 14.09728,
+      "bbox": [
+        [
+          -13.600000000000001,
+          -7.75,
+          1.5
+        ],
+        [
+          1.9200688417280003,
+          3.3500000000000005,
+          8.94
+        ]
+      ]
+    },
+    {
+      "part": "L3__Lower_negative_round_pad_with_jog",
+      "valid": true,
+      "faces": 44,
+      "closed": true,
+      "volume_mm3": 20.07585,
+      "bbox": [
+        [
+          -1.3409220138400002,
+          -5.050000000000001,
+          1.5
+        ],
+        [
+          15.3,
+          7.75,
+          12.68
+        ]
+      ]
+    },
+    {
+      "part": "L4__B_positive_FPC_terminal",
+      "valid": true,
+      "faces": 14,
+      "closed": true,
+      "volume_mm3": 3.13075,
+      "bbox": [
+        [
+          -2.15,
+          -7.95,
+          15.129999999999999
+        ],
+        [
+          1.49,
+          -7.8,
+          20.91
+        ]
+      ]
+    },
+    {
+      "part": "L5__Positive_overlap",
+      "valid": true,
+      "faces": 10,
+      "closed": true,
+      "volume_mm3": 1.78183,
+      "bbox": [
+        [
+          -1.51,
+          -7.6,
+          5.84
+        ],
+        [
+          1.65,
+          -7.45,
+          9.61
+        ]
+      ]
+    },
+    {
+      "part": "L6__Covered_KT15_span_-_exterior_only",
+      "valid": true,
+      "faces": 26,
+      "closed": true,
+      "volume_mm3": 17.87561,
+      "bbox": [
+        [
+          -2.08,
+          -7.970000000000001,
+          9.61
+        ],
+        [
+          2.19,
+          -7.21,
+          15.13
+        ]
+      ]
+    }
+  ],
+  "interference_mm3": {},
+  "common_tests": 487
+}

@@ -1,0 +1,45 @@
+{
+  "glb_mesh_count": 95,
+  "textures_sha256": [
+    [
+      "Grain_Normal",
+      "c062840cae1ce4b2b514dba0771d3c594662465e05354df08b30e82fb0a3704e"
+    ],
+    [
+      "Grain_ORM",
+      "cd35c63baca8dc4d3a335ffc2869904ed038b696f373a7cc8b6eb84a5c36a19e"
+    ],
+    [
+      "Back_Albedo",
+      "fcf20ab6f300e4f0f2e388dea0aac77dc503eb4eddab099538d4af33299a28f0"
+    ],
+    [
+      "Back_Normal",
+      "3b5c9cc59b60ab92ff04e7c9de2b1f15109520134495ba8ffbbb0a3c8c443889"
+    ],
+    [
+      "Back_ORM",
+      "b6063e655aa90bd5024f44171f71a765a5cbe6176c689277478847e4ef16311b"
+    ],
+    [
+      "DJ27_PCB",
+      "bf2d7669ad45fb738693ee75a5c3fa0fb681f4e1aec0a4a6eae365428e21e745"
+    ],
+    [
+      "DJ27_FPC",
+      "59a31310b31f8ff274556245d8c4ef04a158543f7243738fdbbf6c4f106c6d2d"
+    ],
+    [
+      "GA",
+      "fa49c2e6b38c1cbb0adafe18c7543626027a151edee9e92d4a685181c981de4d"
+    ],
+    [
+      "KT15",
+      "97436d4777de407dc5dbcbd4d130d403fc758d87ce7aeb8d423aed7d67b5ddc1"
+    ]
+  ],
+  "embeddedGLBMatches": true,
+  "pcb_fpc_vector_glyphs": true,
+  "source_photographs_in_materials": 0,
+  "signal_traces_in_artwork": 0
+}

@@ -1,0 +1,32 @@
+{
+  "file": "Top_plate.step",
+  "size_mm": [
+    42.3,
+    21.8,
+    0.6
+  ],
+  "solid_count": 1,
+  "parts": [
+    {
+      "part": "1",
+      "valid": true,
+      "faces": 15,
+      "closed": true,
+      "volume_mm3": 486.39033,
+      "bbox": [
+        [
+          -21.15,
+          -10.9,
+          0.0
+        ],
+        [
+          21.15,
+          10.9,
+          0.6
+        ]
+      ]
+    }
+  ],
+  "interference_mm3": {},
+  "common_tests": 0
+}
