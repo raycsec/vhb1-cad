@@ -10,6 +10,14 @@
 
 
 
+## G16 双侧机械互锁与整机非线性瞬态
+
+[阻塞慢放](https://raycsec.github.io/vhb1-cad/g16/#jam) · [浅插慢放](https://raycsec.github.io/vhb1-cad/g16/#interlock) · [耦合机构时程](https://raycsec.github.io/vhb1-cad/g16/#impact) · [整机有限元](https://raycsec.github.io/vhb1-cad/g16/#fea) · [容屑槽](https://raycsec.github.io/vhb1-cad/g16/#dust)
+
+与 G15 相同的零件数，取消 D02 长尾及 C01 双臂。原钢叉两侧检查横向入位，背片检查轴向动作。200 mm/s 浅插时槽肩峰约 21.7 N，已扣合的三维缩减有限元算得约 27.2 N。阻尼、塑壳强度和污染后的复位余力仍须验证，仅供无电试制。
+
+[完整包](G16/G16-kit.zip) · [单仓](G16/G16_SOLO.step) · [三仓](G16/G16_HUB.step) · [卡位](G16/G16_BLOCK040.step) · [工程说明](G16/engineering.md) · [三维有限元](G16/G16_fea.zip) · [机构求解](G16/G16_dynamics.zip) · [粉尘与偏载](G16/G16_skin.zip)
+
 ## G15 浮动锁头、平片底垫与开缝导套
 
 [滑头慢放](https://raycsec.github.io/vhb1-cad/g15/#recoil) · [九组时程](https://raycsec.github.io/vhb1-cad/g15/#impact) · [挡舌](https://raycsec.github.io/vhb1-cad/g15/#gate) · [单仓](https://raycsec.github.io/vhb1-cad/g15/#solo) · [三仓](https://raycsec.github.io/vhb1-cad/g15/#hub)

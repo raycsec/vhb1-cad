@@ -1,0 +1,92 @@
+{
+ "G16_SOLO": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ]
+  ],
+  "solids": 65
+ },
+ "G16_HUB": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ]
+  ],
+  "solids": 187
+ },
+ "G16_HUB_CENTER_OUT": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ]
+  ],
+  "solids": 187
+ },
+ "G16_RELEASE": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ]
+  ],
+  "solids": 57
+ },
+ "G16_IMPACT": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ]
+  ],
+  "solids": 57
+ },
+ "G16_REST": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ]
+  ],
+  "solids": 57
+ },
+ "G16_SLIDE": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_captive_yoke",
+    []
+   ]
+  ],
+  "solids": 57
+ }
+}

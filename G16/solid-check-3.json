@@ -1,0 +1,35 @@
+{
+ "host": [
+  {
+   "bad": [],
+   "booleans": 72,
+   "parts": 30
+  },
+  {
+   "bad": [],
+   "booleans": 30,
+   "parts": 30
+  },
+  {
+   "bad": [],
+   "booleans": 30,
+   "parts": 30
+  }
+ ],
+ "G16_HUB": {
+  "count": 187,
+  "size": [
+   54.7,
+   89.45,
+   81.0
+  ]
+ },
+ "G16_HUB_CENTER_OUT": {
+  "count": 187,
+  "size": [
+   54.7,
+   89.45,
+   84.5
+  ]
+ }
+}
