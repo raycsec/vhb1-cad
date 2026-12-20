@@ -10,6 +10,14 @@
 
 
 
+## G15 浮动锁头、平片底垫与开缝导套
+
+[滑头慢放](https://raycsec.github.io/vhb1-cad/g15/#recoil) · [九组时程](https://raycsec.github.io/vhb1-cad/g15/#impact) · [挡舌](https://raycsec.github.io/vhb1-cad/g15/#gate) · [单仓](https://raycsec.github.io/vhb1-cad/g15/#solo) · [三仓](https://raycsec.github.io/vhb1-cad/g15/#hub)
+
+每仓较 G14 新增一个浮动滑头和一片开缝导套。取消密封要求，四个弧区共用一张模切底垫。代表性 150 g 倒置、直接回冲 600 mm/s 时，算得滑头压程 2.19 mm，槽肩峰值 40.08 N。钢叉版 200 mm/s 浅插反例约 125 N，且存在偏压、侧鼓、积尘卡滞风险。仅供无电试样研究。
+
+[完整包](G15/G15-kit.zip) · [单仓 STEP](G15/G15_SOLO.step) · [三仓 STEP](G15/G15_HUB.step) · [工程说明](G15/engineering.md) · [动力学](G15/G15_force.zip) · [塑料槽有限元](G15/G15_shell.zip) · [导套](G15/G15_strip.zip) · [针板](G15/G15_C01.zip) · [滑头](G15/G15_D02.zip) · [同形材料对比](G15/G15_mass.zip)
+
 ## G14 双腔减速、钢舌圆角和塑料卡槽仿真
 
 [仓底慢放](https://raycsec.github.io/vhb1-cad/g14/#recoil) · [反冲时程](https://raycsec.github.io/vhb1-cad/g14/#impact) · [锁舌圆角](https://raycsec.github.io/vhb1-cad/g14/#roots) · [单仓](https://raycsec.github.io/vhb1-cad/g14/#solo) · [三仓](https://raycsec.github.io/vhb1-cad/g14/#hub)
