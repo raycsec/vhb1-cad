@@ -1,0 +1,35 @@
+{
+ "host": [
+  {
+   "bad": [],
+   "booleans": 72,
+   "parts": 30
+  },
+  {
+   "bad": [],
+   "booleans": 30,
+   "parts": 30
+  },
+  {
+   "bad": [],
+   "booleans": 30,
+   "parts": 30
+  }
+ ],
+ "G13_HUB": {
+  "count": 178,
+  "size": [
+   54.7,
+   89.45,
+   81.0
+  ]
+ },
+ "G13_HUB_CENTER_OUT": {
+  "count": 178,
+  "size": [
+   54.7,
+   89.45,
+   84.5
+  ]
+ }
+}

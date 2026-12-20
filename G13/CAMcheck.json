@@ -1,0 +1,87 @@
+[
+ {
+  "part": "B01",
+  "assembly_pack_sha256": "050a9a7acb294dae87654baac7eb900560d40ae561867c7425768f5a2bf9de90",
+  "process_pack_sha256": "d5bc224262d6db60762701bbdf9b378ca94d78e5d0a31759e7abcc4ad674b65c",
+  "vertices_edges_faces": [
+   434,
+   654,
+   227
+  ],
+  "area_delta_mm2": 0.0,
+  "volume_delta_mm3": 0.0,
+  "points": [
+   106454,
+   106454
+  ],
+  "distance_mm": 0.0
+ },
+ {
+  "part": "A03",
+  "assembly_pack_sha256": "ce92dd82908522edb9f0ae51adcf9d770cb24db2519454a87ffe68f8959569dd",
+  "process_pack_sha256": "cf55e33ca93dd73e8f6b8839c4ca607184ffe027bccd22b86e1c94e80e37a6d5",
+  "vertices_edges_faces": [
+   32,
+   48,
+   18
+  ],
+  "area_delta_mm2": 0.0,
+  "volume_delta_mm3": 0.0,
+  "points": [
+   2416,
+   2416
+  ],
+  "distance_mm": 0.0
+ },
+ {
+  "part": "C01",
+  "assembly_pack_sha256": "9c6b93065682377f854e37c48c35bc9e9feba3a5b7404ede3baf74a8febe41cd",
+  "process_pack_sha256": "d3206c168031094d835f77394b9fb1bbaeb42c50e8ae72195f74d430abd644a9",
+  "vertices_edges_faces": [
+   80,
+   120,
+   42
+  ],
+  "area_delta_mm2": 0.0,
+  "volume_delta_mm3": 0.0,
+  "points": [
+   6040,
+   6040
+  ],
+  "distance_mm": 0.0
+ },
+ {
+  "part": "D01",
+  "assembly_pack_sha256": "31f886f9e68247c90ac715efe100456cc60004dd3c84d7d35a19877615152d5c",
+  "process_pack_sha256": "5dc2083cef9f412f9c74bae4901dc5a942cd8eb451d84c7f2f9a30b6c618f0d2",
+  "vertices_edges_faces": [
+   246,
+   395,
+   157
+  ],
+  "area_delta_mm2": 0.0,
+  "volume_delta_mm3": 0.0,
+  "points": [
+   181015,
+   181015
+  ],
+  "distance_mm": 0.0
+ },
+ {
+  "part": "A02_FREE",
+  "assembly_pack_sha256": "497f800e146374ea527feb9e5ac2a51be9864d54a0e5805f92452bc5eccdd147",
+  "process_pack_sha256": "98eff69feb8bd3d77ad7f394707bceb03985a09a9db571a12d65972c15f87b7c",
+  "vertices_edges_faces": [
+   150,
+   233,
+   88
+  ],
+  "area_delta_mm2": 0.0,
+  "volume_delta_mm3": 0.0,
+  "points": [
+   85593,
+   85593
+  ],
+  "distance_mm": 0.0
+ }
+]

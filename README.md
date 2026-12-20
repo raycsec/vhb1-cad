@@ -10,6 +10,14 @@
 
 
 
+## G13 快插、长导脚和弹簧座
+
+[快插剖面](https://raycsec.github.io/vhb1-cad/g13/#fast) · [抗俯仰](https://raycsec.github.io/vhb1-cad/g13/#catch) · [单仓](https://raycsec.github.io/vhb1-cad/g13/#solo) · [三仓拆装](https://raycsec.github.io/vhb1-cad/g13/#assembly) · [速度与摩擦](https://raycsec.github.io/vhb1-cad/g13/#speedtest)
+
+下移机械止挡 1.20 mm，越肩后的插入余程扩大至 1.66 mm。加长双导脚，背片保留加厚承压台、短柱及抗俯仰靠挡。H4 动端采用带圆角的长圆槽。独立零件数、外部尺寸和按键位置均未增加或改变。快插与回弹分别核算，尚未完成实物冲击、磨耗和载流试验。在线版复用 G11 相同网格，离线版直接打开 index.html。
+
+[完整包](G13/G13-kit.zip) · [单仓 STEP](G13/G13_SOLO.step) · [三仓 STEP](G13/G13_HUB.step) · [制造说明](G13/engineering.md) · [受力校核](G13/G13_force.md) · [背片双梁](G13/G13_A02.zip) · [一体锁舌](G13/G13_D01.zip) · [钢叉与平件](G13/G13_fab.zip)
+
 ## G12 背片双梁和偏置弹簧
 
 [联锁慢放](https://raycsec.github.io/vhb1-cad/g12/#start) · [弹簧位置](https://raycsec.github.io/vhb1-cad/g12/#spring) · [单仓](https://raycsec.github.io/vhb1-cad/g12/#solo) · [三仓拆装](https://raycsec.github.io/vhb1-cad/g12/#assembly) · [公差与按力](https://raycsec.github.io/vhb1-cad/g12/#test)
