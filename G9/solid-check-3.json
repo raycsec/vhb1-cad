@@ -1,0 +1,35 @@
+{
+ "host": [
+  {
+   "bad": [],
+   "booleans": 47,
+   "parts": 20
+  },
+  {
+   "bad": [],
+   "booleans": 34,
+   "parts": 20
+  },
+  {
+   "bad": [],
+   "booleans": 34,
+   "parts": 20
+  }
+ ],
+ "G9_HUB": {
+  "count": 173,
+  "size": [
+   54.7,
+   89.45,
+   81.0
+  ]
+ },
+ "G9_HUB_CENTER_OUT": {
+  "count": 173,
+  "size": [
+   54.7,
+   89.45,
+   84.5
+  ]
+ }
+}

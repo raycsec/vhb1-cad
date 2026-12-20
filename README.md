@@ -10,6 +10,14 @@
 
 
 
+## G9 双段导向钢叉和分体铝键帽
+
+[针板四耳](https://raycsec.github.io/vhb1-cad/g9/#guides) · [按键分解](https://raycsec.github.io/vhb1-cad/g9/#cap) · [背片固定](https://raycsec.github.io/vhb1-cad/g9/#keeper) · [摩擦对比](https://raycsec.github.io/vhb1-cad/g9/#test) · [完整包](G9/G9-kit.zip)
+
+保持 27.80 mm 模组厚度、原位键和 1.74 mm 键程。钢叉承压，铝键帽独立定位粘接。针板四耳增高至 2.40 mm，钢背片由四组螺钉与嵌件固定。滑头采用贯通圆柱。名义几何、局部有限元和弹簧动态已复算，摩擦、焊接、防转和循环寿命待实测。
+
+[单仓 STEP](G9/G9_SOLO.step) · [三仓 STEP](G9/G9_HUB.step) · [工艺与验证](G9/engineering.md) · [回位与冲击](G9/G9_force.md) · [锁头接合](G9/G9_slide.md)
+
 ## G8 沿电池槽回扣的底装电池座
 
 [同步运动演示](https://raycsec.github.io/vhb1-cad/g8/#play) · [三仓中键](https://raycsec.github.io/vhb1-cad/g8/#hub) · [装配与局限](G8/engineering.md) · [单仓 STEP](G8/G8_SOLO.step) · [三仓 STEP](G8/G8_HUB.step) · [完整项目](G8/G8-kit.zip)

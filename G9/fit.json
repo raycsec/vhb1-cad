@@ -1,0 +1,22 @@
+{
+  "G8": {
+    "rollZ_mrad": 7.3418,
+    "pitchX_mrad": 4.7463,
+    "y_positive_near_board": 0.15,
+    "y_negative_near_board": 0.14,
+    "yawY_mrad": 3.2231,
+    "x_shift_near_board": 0.1334549,
+    "opposed_tiltZ_diff_36p9_mm": 0.27091242,
+    "cam_tiltX_diff_mm": 0.05553171
+  },
+  "G9": {
+    "rollZ_mrad": 2.7889999999999997,
+    "pitchX_mrad": 2.0522,
+    "y_positive_near_board": 0.05,
+    "y_negative_near_board": 0.06,
+    "yawY_mrad": 1.2011999999999998,
+    "x_shift_near_board": 0.03,
+    "opposed_tiltZ_diff_36p9_mm": 0.1029141,
+    "cam_tiltX_diff_mm": 0.02790992
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "battery": [
+    {
+      "name": "retracted_insert",
+      "interference": [],
+      "clearance": 0.2049999999999983
+    },
+    {
+      "name": "locked",
+      "interference": [],
+      "clearance": 0.21000000000000085
+    },
+    {
+      "name": "ret_to_lock",
+      "interference": [],
+      "clearance": 0.21000000000000085
+    },
+    {
+      "name": "tip_1_fullstroke",
+      "interference": [],
+      "clearance": 0.17999999999999972
+    },
+    {
+      "name": "tip_2_fullstroke",
+      "interference": [],
+      "clearance": 0.17999999999999972
+    },
+    {
+      "name": "tip_3_fullstroke",
+      "interference": [],
+      "clearance": 0.17999999999999972
+    },
+    {
+      "name": "tip_4_fullstroke",
+      "interference": [],
+      "clearance": 0.17999999999999972
+    },
+    {
+      "name": "tip_5_fullstroke",
+      "interference": [],
+      "clearance": 0.17999999999999972
+    },
+    {
+      "name": "tip_6_fullstroke",
+      "interference": [],
+      "clearance": 0.17999999999999972
+    },
+    {
+      "name": "true_lock",
+      "interference": [],
+      "clearance": 0.21000000000000085
+    },
+    {
+      "name": "true_over",
+      "interference": [],
+      "clearance": 0.2049999999999983
+    }
+  ],
+  "pins": [
+    {
+      "t": 0.0,
+      "interference": [],
+      "parts": 20
+    },
+    {
+      "t": 0.1,
+      "interference": [],
+      "parts": 20
+    },
+    {
+      "t": 0.24,
+      "interference": [],
+      "parts": 20
+    },
+    {
+      "t": 0.38,
+      "interference": [],
+      "parts": 20
+    },
+    {
+      "t": 0.58,
+      "interference": [],
+      "parts": 20
+    }
+  ]
+}
