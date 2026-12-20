@@ -10,6 +10,14 @@
 
 
 
+## G11 一体直退锁舌和底部独立夹紧
+
+[动作和 STEP 切面](https://raycsec.github.io/vhb1-cad/g11/#play) · [预装与底部拆解](https://raycsec.github.io/vhb1-cad/g11/#assembly) · [摩擦与冲击](https://raycsec.github.io/vhb1-cad/g11/#test) · [支承台](https://raycsec.github.io/vhb1-cad/g11/#base)
+
+一体钢舌沿厚度方向退让，保留电池原槽。移除双曲槽和细柱。模块内四个独立运动件、七根弹簧。每仓四台承力、两枚内夹螺钉。保持原位按钮和 27.80 mm 模组厚度。按键总程 2.36 mm。网页可对照满载摩擦、局部减摩和反冲速度。仅供无电首件验证，仍需核查磨耗、接触时序、反跳、偏压和热循环。
+
+[完整包](G11/G11-kit.zip) · [单仓](G11/G11_SOLO.step) · [三仓](G11/G11_HUB.step) · [制造与复算](G11/engineering.md) · [直退锁舌](G11/G11_slide.md) · [受力与时序](G11/G11_force.md) · [底盖](G11/G11_host.md)
+
 ## G10 三段凸轮、滑头承托与底装外壳
 
 [三仓四面封闭](https://raycsec.github.io/vhb1-cad/g10/#housing) · [拆装动画](https://raycsec.github.io/vhb1-cad/g10/#assembly) · [支架定位](https://raycsec.github.io/vhb1-cad/g10/#base) · [动作](https://raycsec.github.io/vhb1-cad/g10/#play) · [计算对照](https://raycsec.github.io/vhb1-cad/g10/#test)
