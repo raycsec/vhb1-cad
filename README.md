@@ -10,6 +10,14 @@
 
 
 
+## G14 双腔减速、钢舌圆角和塑料卡槽仿真
+
+[仓底慢放](https://raycsec.github.io/vhb1-cad/g14/#recoil) · [反冲时程](https://raycsec.github.io/vhb1-cad/g14/#impact) · [锁舌圆角](https://raycsec.github.io/vhb1-cad/g14/#roots) · [单仓](https://raycsec.github.io/vhb1-cad/g14/#solo) · [三仓](https://raycsec.github.io/vhb1-cad/g14/#hub)
+
+A01 底部留两个独立气腔，每仓新增一片连体硅胶膜，复用 H1 顶簧孔。按 130 g 倒置、插入与反冲均 600 mm/s、101.325 kPa、即时脱唇估算，锁肩峰值 41.15 N，硬限位余程 0.267 mm。双腔漏气时仍撞限。原厂塑料承载和密封寿命待实测，当前仅供无电试制。
+
+[完整包](G14/G14-kit.zip) · [单仓 STEP](G14/G14_SOLO.step) · [三仓 STEP](G14/G14_HUB.step) · [工程说明](G14/engineering.md) · [动力学](G14/G14_force.zip) · [塑料槽有限元](G14/G14_shell.zip) · [钢舌工艺及有限元](G14/G14_D01.zip) · [首件检查](G14/G14_inspection.pdf)
+
 ## G13 快插、长导脚和弹簧座
 
 [快插剖面](https://raycsec.github.io/vhb1-cad/g13/#fast) · [抗俯仰](https://raycsec.github.io/vhb1-cad/g13/#catch) · [单仓](https://raycsec.github.io/vhb1-cad/g13/#solo) · [三仓拆装](https://raycsec.github.io/vhb1-cad/g13/#assembly) · [速度与摩擦](https://raycsec.github.io/vhb1-cad/g13/#speedtest)
