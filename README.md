@@ -10,6 +10,14 @@
 
 
 
+## G12 背片双梁和偏置弹簧
+
+[联锁慢放](https://raycsec.github.io/vhb1-cad/g12/#start) · [弹簧位置](https://raycsec.github.io/vhb1-cad/g12/#spring) · [单仓](https://raycsec.github.io/vhb1-cad/g12/#solo) · [三仓拆装](https://raycsec.github.io/vhb1-cad/g12/#assembly) · [公差与按力](https://raycsec.github.io/vhb1-cad/g12/#test)
+
+取消独立 E01 滑块，A02 背片切出双梁，H4 沿轴向直接复位。每仓三组刚体运动组件和七根压簧。原位按钮、2.36 mm 总行程和静态模组厚度 27.80 mm 不变。试制前要检查俯仰、快速回扣、端圈支承、挡边磨耗及首次导通时序。在线版复用 G11 的相同网格数据，完整包内的独立网页可直接离线打开。
+
+[完整包](G12/G12-kit.zip) · [单仓 STEP](G12/G12_SOLO.step) · [三仓 STEP](G12/G12_HUB.step) · [制造说明](G12/engineering.md) · [受力校核](G12/G12_force.md) · [背片双梁](G12/G12_A02.zip) · [一体锁舌](G12/G12_D01.zip) · [钢叉与平件](G12/G12_fab.zip)
+
 ## G11 一体直退锁舌和底部独立夹紧
 
 [动作和 STEP 切面](https://raycsec.github.io/vhb1-cad/g11/#play) · [预装与底部拆解](https://raycsec.github.io/vhb1-cad/g11/#assembly) · [摩擦与冲击](https://raycsec.github.io/vhb1-cad/g11/#test) · [支承台](https://raycsec.github.io/vhb1-cad/g11/#base)

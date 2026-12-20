@@ -1,0 +1,92 @@
+{
+ "G12_SOLO": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ]
+  ],
+  "solids": 62
+ },
+ "G12_HUB": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ]
+  ],
+  "solids": 178
+ },
+ "G12_HUB_CENTER_OUT": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ],
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ]
+  ],
+  "solids": 178
+ },
+ "G12_RELEASE": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ]
+  ],
+  "solids": 54
+ },
+ "G12_IMPACT": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ]
+  ],
+  "solids": 54
+ },
+ "G12_REST": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ]
+  ],
+  "solids": 54
+ },
+ "G12_SLIDE": {
+  "pairs": [
+   [
+    "B01_key_and_fork",
+    "D01_integral_direct_lock",
+    []
+   ]
+  ],
+  "solids": 54
+ }
+}

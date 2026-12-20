@@ -1,0 +1,35 @@
+{
+ "host": [
+  {
+   "bad": [],
+   "booleans": 70,
+   "parts": 30
+  },
+  {
+   "bad": [],
+   "booleans": 41,
+   "parts": 30
+  },
+  {
+   "bad": [],
+   "booleans": 41,
+   "parts": 30
+  }
+ ],
+ "G12_HUB": {
+  "count": 178,
+  "size": [
+   54.7,
+   89.45,
+   81.0
+  ]
+ },
+ "G12_HUB_CENTER_OUT": {
+  "count": 178,
+  "size": [
+   54.7,
+   89.45,
+   84.5
+  ]
+ }
+}

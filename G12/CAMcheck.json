@@ -1,0 +1,32 @@
+[
+ {
+  "part": "B01",
+  "assembly_pack_sha256": "98ed1a5eadd5cdbd933b251e2b5d0b7a4edc7e264d7283cbb1487a358e991223",
+  "process_pack_sha256": "b86976333e606ecd9487f8549a55deae51b159948b6004f4bcc02830f924e615",
+  "symmetric_difference_mm3": 0.0
+ },
+ {
+  "part": "A03",
+  "assembly_pack_sha256": "79e5f436f4775a406c5c6bb746e65d50fc96747047ebc633817c20a52390dc1c",
+  "process_pack_sha256": "50614cb72eda9b59f0fe78b85add9c660821172eb11575ae237367cdc6398037",
+  "symmetric_difference_mm3": 0.0
+ },
+ {
+  "part": "C01",
+  "assembly_pack_sha256": "2e6bba6c750f0138ac11df584031b447682b95690277aab9b9c16598b9d82d66",
+  "process_pack_sha256": "b7d46cd557182c9827ae84c5d190a9aa607943dd3e80e2987d42277a4fe585f5",
+  "symmetric_difference_mm3": 0.0
+ },
+ {
+  "part": "D01",
+  "assembly_pack_sha256": "4b9991184e33eec4dd7500f636d7fe7c21af0ece419366fe4e24a0db2b623ff2",
+  "process_pack_sha256": "b425323a832ab293b42d80496cfbaea180859000847c3d8dcdd813523aa3a13a",
+  "symmetric_difference_mm3": 0.0
+ },
+ {
+  "part": "A02_FREE",
+  "assembly_pack_sha256": "dec45cb9983eb6ab97bfa4cccfa52709c66c06dfae5c831ca115e0431906d164",
+  "process_pack_sha256": "feb2ba43519d10ff804707a7589689bf169f6523e224b4dd755fe0b3cfc3b6bb",
+  "symmetric_difference_mm3": 0.0
+ }
+]
