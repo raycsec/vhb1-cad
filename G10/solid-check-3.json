@@ -1,0 +1,35 @@
+{
+ "host": [
+  {
+   "bad": [],
+   "booleans": 60,
+   "parts": 25
+  },
+  {
+   "bad": [],
+   "booleans": 37,
+   "parts": 25
+  },
+  {
+   "bad": [],
+   "booleans": 37,
+   "parts": 25
+  }
+ ],
+ "G10_HUB": {
+  "count": 181,
+  "size": [
+   54.7,
+   89.45,
+   81.0
+  ]
+ },
+ "G10_HUB_CENTER_OUT": {
+  "count": 181,
+  "size": [
+   54.7,
+   89.45,
+   84.5
+  ]
+ }
+}

@@ -10,6 +10,14 @@
 
 
 
+## G10 三段凸轮、滑头承托与底装外壳
+
+[三仓四面封闭](https://raycsec.github.io/vhb1-cad/g10/#housing) · [拆装动画](https://raycsec.github.io/vhb1-cad/g10/#assembly) · [支架定位](https://raycsec.github.io/vhb1-cad/g10/#base) · [动作](https://raycsec.github.io/vhb1-cad/g10/#play) · [计算对照](https://raycsec.github.io/vhb1-cad/g10/#test)
+
+保持 27.80 mm 模组厚度与原位顶键。按键行程 2.06 mm，三段凸轮先退针，随后退锁。弹簧按独立 ±10% 筛查。双槽直段名义单侧偏摆 0.199°。一体承托肩分担锁头载荷。单、三仓均以底板定位、整垫预紧。高摩擦、冲击压痕、垫料曲线和长期磨损仍需无电样件验证。
+
+[离线完整包](G10/G10-kit.zip) · [单仓](G10/G10_SOLO.step) · [三仓](G10/G10_HUB.step) · [装配说明](G10/engineering.md) · [回位](G10/G10_force.md) · [滑头](G10/G10_slide.md) · [压垫验收](G10/supplement.md)
+
 ## G9 双段导向钢叉和分体铝键帽
 
 [针板四耳](https://raycsec.github.io/vhb1-cad/g9/#guides) · [按键分解](https://raycsec.github.io/vhb1-cad/g9/#cap) · [背片固定](https://raycsec.github.io/vhb1-cad/g9/#keeper) · [摩擦对比](https://raycsec.github.io/vhb1-cad/g9/#test) · [完整包](G9/G9-kit.zip)
