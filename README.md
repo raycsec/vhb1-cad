@@ -10,6 +10,16 @@
 
 
 
+## G8 沿电池槽回扣的底装电池座
+
+[同步运动演示](https://raycsec.github.io/vhb1-cad/g8/#play) · [三仓中键](https://raycsec.github.io/vhb1-cad/g8/#hub) · [装配与局限](G8/engineering.md) · [单仓 STEP](G8/G8_SOLO.step) · [三仓 STEP](G8/G8_HUB.step) · [完整项目](G8/G8-kit.zip)
+
+D01 在电池导槽内横移 3.80 mm 并抬升 1.15 mm。H5 推动回扣，槽肩回弹带动 D02 解开 E01 挡肩，针板接近铜块。按键先退针再退锁，行程 1.74 mm。保留 G7R 矩形针罩，未采用旧 R01 杠杆。独立模组厚 27.80 mm，五个独立运动件，八根弹簧。
+
+[同心导柱与摩擦](G8/G8_track.md) · [三张局部 DXF](G8/G8_DXF.zip) · [锁头受力](G8/G8_fea.md) · [186 个姿态](G8/checks.csv)
+
+按 A3 模型计算的几何与受力尚需实物验证。联锁回位对摩擦敏感，短榫接合强度、出针顺序及快速释放需实测。
+
 ## G7R 底装电池座
 
 [矩形针罩](https://raycsec.github.io/vhb1-cad/g7/#nose) · [A01、A03、C02 配套修订](docs/g7/G7_RECT.zip)
